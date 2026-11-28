@@ -1,0 +1,165 @@
+{
+ "title": "Les gens du Sabbat",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "pêché",
+  "interdit",
+  "singes",
+  "Al-A'raf",
+  "mur",
+  "révélé",
+  "mer",
+  "Ayla",
+  "pêche",
+  "samedi",
+  "sabbat",
+  "épreuve",
+  "poissons",
+  "fleur",
+  "éprouvions",
+  "ruse",
+  "filets",
+  "vendredi",
+  "dimanche",
+  "trois",
+  "désobéissaient",
+  "garde",
+  "taisaient",
+  "détruire",
+  "excuse",
+  "craindront",
+  "porte",
+  "bruit",
+  "grimpèrent",
+  "regardèrent",
+  "bornes",
+  "méprisés",
+  "proches",
+  "pleuraient",
+  "sauvés",
+  "punis",
+  "salut",
+  "tromper",
+  "jamais",
+  "excuses",
+  "tais",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Ils ont pêché le seul jour où c'était interdit… et ils ont été changés en singes.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-A'raf. Et le matin où tout s'est su, c'est un simple mur qui a tout révélé.",
+   "hold": 0.6
+  },
+  {
+   "id": "village",
+   "text": "Un village de fils d'Israël, au bord de la mer, Ayla selon les exégètes. Ils vivaient de la pêche. Allah ne leur avait interdit qu'une chose : pêcher le samedi, le jour du sabbat.",
+   "hold": 0.8
+  },
+  {
+   "id": "test",
+   "text": "Alors vint l'épreuve. Le Coran dit : « Le jour de leur sabbat, leurs poissons venaient à eux, à fleur d'eau. Et les autres jours, ils ne venaient pas. Ainsi les éprouvions-Nous. »",
+   "hold": 1.0
+  },
+  {
+   "id": "ruse",
+   "text": "Certains trouvèrent une ruse. Selon les exégètes, ils tendaient leurs filets le vendredi, et les relevaient le dimanche, pleins de poissons. « Nous n'avons pas pêché le samedi », disaient-ils.",
+   "hold": 0.9
+  },
+  {
+   "id": "groups",
+   "text": "Le village se divisa en trois. Ceux qui désobéissaient. Ceux qui les mettaient en garde. Et ceux qui se taisaient, en disant : « Pourquoi exhortez-vous des gens qu'Allah va détruire ? »",
+   "hold": 0.9
+  },
+  {
+   "id": "reply",
+   "text": "Ils répondirent : « Pour avoir une excuse devant votre Seigneur, et peut-être qu'ils Le craindront. » Selon les récits, ils bâtirent un mur pour se séparer d'eux.",
+   "hold": 0.9
+  },
+  {
+   "id": "wall",
+   "text": "Un matin, de l'autre côté du mur, aucune porte ne s'ouvrit. Pas un bruit, pas une voix. Alors ils grimpèrent sur le mur, et ils regardèrent.",
+   "hold": 1.4
+  },
+  {
+   "id": "apes",
+   "text": "Allah dit : « Quand ils dépassèrent les bornes, Nous leur dîmes : Soyez des singes méprisés. » Selon les récits, ils reconnaissaient encore leurs proches… et ils pleuraient.",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Le Coran dit que ceux qui mettaient en garde furent sauvés, et que les injustes furent saisis. Mais ceux qui se taisaient ? Sauvés ou punis ? Le Coran n'en dit rien. Ibn Abbas hésita, puis, selon les récits, il pencha pour leur salut.",
+   "hold": 0.6
+  },
+  {
+   "id": "lesson",
+   "text": "Ce n'est pas la mer qui les a perdus, c'est la ruse. On peut tromper les gens, jamais Allah : Il voit ce qu'il y a derrière nos excuses. Et devant le mal, ne te tais pas.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "village": 0.26,
+   "test": 0.24,
+   "ruse": 0.26,
+   "groups": 0.24,
+   "reply": 0.24,
+   "wall": 0.3,
+   "apes": 0.32,
+   "question": 0.24,
+   "lesson": 0.22,
+   "cta": 0.2,
+   "outro": 0.18
+  },
+  "thunder": {
+   "apes": 0.2
+  }
+ },
+ "pron": {
+  "Al-A'raf": "Al-A-râf (« les hauteurs »)",
+  "Ayla": "Aï-la (l'actuelle Aqaba / Eilat)",
+  "sabbat": "sa-ba (le samedi)",
+  "Ibn Abbas": "Ibn Ab-bâs",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "village": 0.55,
+  "test": 0.65,
+  "ruse": 0.6,
+  "groups": 0.6,
+  "reply": 0.7,
+  "wall": 0.8,
+  "apes": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
