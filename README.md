@@ -38,6 +38,12 @@ Ancienne méthode : `python3 tools/align_voice.py episodes/<ep> voix.mp3 <dossie
 (DTW contre une voix de synthèse du même texte + calage sur les vraies pauses), la découpe par scène et écrit
 `audio/NN_id.mp3/.json`. Mettre `"voice": "user"` dans script.json, puis lancer `make.sh`.
 
+## Modèle de construction : `episodes/29-kahf/` (demande d'Ange du 28/11/2026 — la vidéo la plus vue du compte)
+- Accroche = le fait le plus incroyable, tiré du Coran, concret ou chiffré, en une phrase coupée par « … » (« Ils se sont endormis dans une caverne… et réveillés 309 ans plus tard »).
+- Promesse = un détail concret (objet, geste, mot) annoncé tôt et payé dans une scène dédiée (la pièce de monnaie au marché).
+- Histoire connue, héros auquel on s'identifie, ordre chronologique, peu de lieux : un décor central revisité, un motif visuel récurrent, un repère qui avance (compteur 0 → 309).
+- Beaucoup de paroles du Coran entre « » avec la calligraphie ; une question au spectateur avant la leçon (« Combien étaient-ils ? 3, 5, 7 ? ») ; leçon courte qui lui parle directement ; puis l'appel à commenter.
+
 ## Épisode de référence : `episodes/06-hud/` (validé par Ange le 12/11/2026)
 Tout nouvel épisode prend 06-hud comme modèle : niveau de détail des décors et des personnages, mise en scène,
 synchro au mot, mixage et ambiance. Lire son `scenes.js`, son `script.json` et son `SCRIPT_VOIX_OFF.md` avant d'écrire.
