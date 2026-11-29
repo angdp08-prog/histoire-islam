@@ -1,0 +1,161 @@
+{
+ "title": "Les magiciens de Pharaon",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "vaincre",
+  "prosternés",
+  "Seigneur",
+  "Ta-Ha",
+  "basculer",
+  "cordes",
+  "Pharaon",
+  "magie",
+  "magiciens",
+  "fête",
+  "matinée",
+  "récompense",
+  "proches",
+  "Jetez",
+  "ensorcelèrent",
+  "ramper",
+  "crainte",
+  "peur",
+  "dessus",
+  "droite",
+  "bâton",
+  "serpent",
+  "engloutit",
+  "silence",
+  "disparaître",
+  "Harun",
+  "Moussa",
+  "furieux",
+  "châtiments",
+  "répondu",
+  "décides",
+  "pardonne",
+  "matin",
+  "martyrs",
+  "passé",
+  "sincérité",
+  "vie",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Ils étaient venus pour vaincre Moussa devant tout un peuple… et ils sont tombés prosternés devant son Seigneur.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Ta-Ha. Et ce qui les a fait basculer, en un instant… ce sont leurs propres cordes.",
+   "hold": 0.6
+  },
+  {
+   "id": "challenge",
+   "text": "Moussa, paix sur lui, avait montré ses signes à Pharaon. Pharaon cria : « C'est un magicien savant ! » Et il fit venir de tout le pays ses meilleurs magiciens. Le rendez-vous : le jour de la fête, en pleine matinée, devant tout le peuple.",
+   "hold": 0.8
+  },
+  {
+   "id": "reward",
+   "text": "Les magiciens demandèrent : « Aurons-nous une récompense, si nous sommes les vainqueurs ? » Pharaon répondit : « Oui, et vous serez alors de mes proches. »",
+   "hold": 0.7
+  },
+  {
+   "id": "throw",
+   "text": "« Ô Moussa, jettes-tu le premier, ou est-ce nous ? » « Jetez », dit-il. Ils jetèrent leurs cordes et leurs bâtons, et ensorcelèrent les yeux des gens. Tout semblait ramper sur le sable.",
+   "hold": 0.9
+  },
+  {
+   "id": "fear",
+   "text": "Moussa ressentit en lui une crainte. Allah lui dit : « N'aie pas peur, c'est toi qui auras le dessus. Jette ce qui est dans ta main droite. »",
+   "hold": 0.9
+  },
+  {
+   "id": "staff",
+   "text": "Moussa jeta son bâton… et il devint un vrai serpent, qui engloutit toutes leurs cordes, tout ce qu'ils avaient fabriqué.",
+   "hold": 1.4
+  },
+  {
+   "id": "ropes",
+   "text": "Puis le silence. Plus une seule corde sur le sable. Selon les exégètes, eux, les maîtres de la magie, l'ont compris aussitôt : aucune magie ne fait disparaître de vraies cordes.",
+   "hold": 1.4
+  },
+  {
+   "id": "bow",
+   "text": "Alors, devant Pharaon et tout le peuple, les magiciens tombèrent prosternés : « Nous croyons au Seigneur de Harun et de Moussa ! »",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Pharaon, furieux, les menaça des pires châtiments. Et toi, à leur place, qu'aurais-tu répondu ? Eux ont dit : « Décide ce que tu veux. Tu ne décides que pour cette vie d'ici-bas. Nous croyons en notre Seigneur, pour qu'Il nous pardonne nos fautes. »",
+   "hold": 0.9
+  },
+  {
+   "id": "lesson",
+   "text": "Selon Ibn Abbas, au matin, ils étaient magiciens… et le soir, ils étaient des martyrs. Ton passé ne décide pas de qui tu es : un seul instant de sincérité devant Allah peut changer toute une vie.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.26,
+   "challenge": 0.24,
+   "reward": 0.22,
+   "throw": 0.28,
+   "fear": 0.3,
+   "staff": 0.34,
+   "ropes": 0.2,
+   "bow": 0.3,
+   "question": 0.26,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  },
+  "thunder": {
+   "staff": 0.15
+  }
+ },
+ "pron": {
+  "Ta-Ha": "Tâ-Hâ (deux lettres arabes, h aspiré)",
+  "Moussa": "Mou-ssa (Moïse)",
+  "Harun": "Hâ-roun (Aaron)",
+  "Ibn Abbas": "Ibn A-bbâs",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "challenge": 0.55,
+  "reward": 0.55,
+  "throw": 0.7,
+  "fear": 0.75,
+  "staff": 0.9,
+  "ropes": 0.6,
+  "bow": 1.0,
+  "question": 0.7,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
