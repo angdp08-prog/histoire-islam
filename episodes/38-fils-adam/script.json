@@ -1,0 +1,160 @@
+{
+ "title": "Les deux fils d'Adam",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "offrande",
+  "premier",
+  "meurtre",
+  "Al-Ma'ida",
+  "corbeau",
+  "leçons",
+  "Habil",
+  "Qabil",
+  "troupeaux",
+  "terre",
+  "bélier",
+  "épis",
+  "feu",
+  "acceptée",
+  "jalousie",
+  "tuer",
+  "craignent",
+  "main",
+  "crains",
+  "facile",
+  "tua",
+  "sang",
+  "seul",
+  "gratter",
+  "ensevelir",
+  "malheur",
+  "incapable",
+  "remords",
+  "perdu",
+  "mort",
+  "perdants",
+  "part",
+  "sauve",
+  "tous",
+  "blesser",
+  "protéger",
+  "retenir",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Les deux fils d'Adam ont présenté une offrande à Allah… et ça s'est terminé par le tout premier meurtre de l'humanité.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-Ma'ida. Et après le crime, c'est un simple corbeau qui a donné au meurtrier la plus dure des leçons.",
+   "hold": 0.6
+  },
+  {
+   "id": "brothers",
+   "text": "Au début de l'humanité, Adam, paix sur lui, avait des fils. Selon les exégètes, deux d'entre eux s'appelaient Habil et Qabil. Habil gardait les troupeaux. Qabil cultivait la terre.",
+   "hold": 0.8
+  },
+  {
+   "id": "offering",
+   "text": "Chacun présenta une offrande à Allah. Selon les récits, Habil offrit son plus beau bélier, et Qabil, ses moins bons épis. Puis un feu descendit du ciel… et emporta l'offrande de Habil.",
+   "hold": 1.0
+  },
+  {
+   "id": "jealous",
+   "text": "Le Coran dit : « L'offrande de l'un fut acceptée, et celle de l'autre ne le fut pas. » Qabil, rongé par la jalousie, menaça : « Je vais te tuer ! » Habil répondit : « Allah n'accepte que de ceux qui Le craignent. »",
+   "hold": 0.9
+  },
+  {
+   "id": "hand",
+   "text": "Puis il ajouta : « Si tu étends ta main vers moi pour me tuer, moi, je n'étendrai pas ma main vers toi pour te tuer. Car je crains Allah, le Seigneur des mondes. »",
+   "hold": 1.6
+  },
+  {
+   "id": "deed",
+   "text": "Mais l'âme de Qabil lui rendit le crime facile. Et le Coran dit simplement : « Il le tua. » Le premier sang versé sur la terre.",
+   "hold": 1.6
+  },
+  {
+   "id": "crow",
+   "text": "Il resta là, seul avec le corps de son frère, sans savoir quoi faire. Alors Allah envoya un corbeau, qui se mit à gratter la terre, pour lui montrer comment ensevelir son frère.",
+   "hold": 1.0
+  },
+  {
+   "id": "regret",
+   "text": "Qabil s'écria : « Malheur à moi ! Suis-je incapable d'être comme ce corbeau ? » Et il devint de ceux que ronge le remords.",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Alors, qui a vraiment perdu ce jour-là ? Celui qui est mort… ou celui qui a tué ? Le Coran répond : « Il devint du nombre des perdants. » Et selon le Prophète, paix et bénédictions sur lui, chaque meurtre injuste lui ajoute une part, car il fut le premier à tuer.",
+   "hold": 0.8
+  },
+  {
+   "id": "lesson",
+   "text": "Allah dit : « Quiconque sauve une vie, c'est comme s'il avait sauvé tous les hommes. » Ta main peut blesser, ou protéger. Comme Habil, choisis de la retenir.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.26,
+   "brothers": 0.24,
+   "offering": 0.26,
+   "jealous": 0.28,
+   "hand": 0.26,
+   "deed": 0.34,
+   "crow": 0.24,
+   "regret": 0.26,
+   "question": 0.24,
+   "lesson": 0.22,
+   "cta": 0.2,
+   "outro": 0.18
+  },
+  "thunder": {
+   "deed": 0.2
+  }
+ },
+ "pron": {
+  "Al-Ma'ida": "Al-Mâ-i-da (« la table servie »)",
+  "Habil": "Hâ-bil (Abel)",
+  "Qabil": "Qâ-bil (Caïn, q guttural)",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "brothers": 0.55,
+  "offering": 0.7,
+  "jealous": 0.65,
+  "hand": 0.85,
+  "deed": 0.9,
+  "crow": 0.75,
+  "regret": 1.0,
+  "question": 0.7,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
