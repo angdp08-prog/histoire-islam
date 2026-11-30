@@ -1,0 +1,148 @@
+{
+ "title": "Ouf ! — Le respect de la mère",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Ouf",
+  "mère",
+  "Coran",
+  "interdit",
+  "assiette",
+  "bureau",
+  "revenir",
+  "tablette",
+  "fatiguée",
+  "aider",
+  "saoules",
+  "porte",
+  "larmes",
+  "cuisiné",
+  "préféré",
+  "reproche",
+  "verset",
+  "brusque",
+  "respectueuses",
+  "pire",
+  "pardon",
+  "maman",
+  "pardonné",
+  "cœur",
+  "remercié",
+  "miséricorde",
+  "tout petit",
+  "Prophète",
+  "trois",
+  "réparer",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a soufflé « Ouf ! » à sa mère… et le Coran interdit même ce tout petit mot.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et c'est une simple assiette, posée sur son bureau, qui l'a fait revenir vers elle.",
+   "hold": 0.6
+  },
+  {
+   "id": "tablet",
+   "text": "Ce soir-là, comme tous les soirs, Yanis jouait sur sa tablette. Sa mère, fatiguée par sa journée, lui demanda : « Yanis, viens m'aider à mettre la table, s'il te plaît. »",
+   "hold": 0.6
+  },
+  {
+   "id": "ouf",
+   "text": "Sans même lever les yeux de l'écran, il souffla : « Ouf ! Tu me saoules, laisse-moi ! » Puis il partit dans sa chambre… et claqua la porte.",
+   "hold": 1.2
+  },
+  {
+   "id": "mother",
+   "text": "Dans la cuisine, sa mère ne dit rien. Elle avait cuisiné tout l'après-midi pour lui. Elle posa doucement les assiettes… et ses yeux se remplirent de larmes.",
+   "hold": 1.6
+  },
+  {
+   "id": "plate",
+   "text": "Un peu plus tard, la porte s'ouvrit sans bruit. Elle déposa sur son bureau une assiette chaude, son plat préféré. Puis elle repartit, sans un seul reproche.",
+   "hold": 1.2
+  },
+  {
+   "id": "verse",
+   "text": "Yanis regarda l'assiette. Et il se souvint du verset appris à la mosquée : « Ne leur dis pas : Ouf ! Ne les brusque pas, et adresse-leur des paroles respectueuses. » Si même « Ouf » est interdit… alors ce qu'il avait dit était bien pire.",
+   "hold": 0.8
+  },
+  {
+   "id": "sorry",
+   "text": "Il se leva, alla dans la cuisine, et embrassa la main de sa mère. « Pardon, maman. Je n'aurais jamais dû te parler comme ça. Tu fais tout pour moi. »",
+   "hold": 1.4
+  },
+  {
+   "id": "hug",
+   "text": "Elle sourit à travers ses larmes, et le serra très fort contre elle. « Je t'ai déjà pardonné, mon cœur. Allez, viens manger. »",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi, quand as-tu remercié ta mère pour la dernière fois ? Le Coran nous apprend même quoi dire pour nos parents : « Seigneur, fais-leur miséricorde, comme ils m'ont élevé tout petit. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Quand on lui demanda qui mérite le plus notre bonté, le Prophète, paix et bénédictions sur lui, répondit : « Ta mère », trois fois. Un « Ouf » ne coûte rien à dire… mais un « pardon » peut tout réparer.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "tablet": 0.1,
+   "ouf": 0.1,
+   "mother": 0.1,
+   "plate": 0.1,
+   "verse": 0.1,
+   "sorry": 0.1,
+   "hug": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Yanis": "Ya-niss",
+  "Al-Isra": "Al-Is-râ"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "tablet": 0.5,
+  "ouf": 0.55,
+  "mother": 0.9,
+  "plate": 0.85,
+  "verse": 0.9,
+  "sorry": 0.95,
+  "hug": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
