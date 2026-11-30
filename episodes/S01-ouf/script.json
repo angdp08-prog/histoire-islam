@@ -1,6 +1,6 @@
 {
  "title": "Ouf ! — Le respect de la mère",
- "voice": "user",
+ "voice": "local",
  "lead_first": 0.3,
  "tail": 0.9,
  "outro": 3.0,
