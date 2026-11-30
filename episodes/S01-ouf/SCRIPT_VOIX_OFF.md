@@ -77,6 +77,51 @@ Exégèse : Ibn Kathir et al-Qurtubi expliquent que « Ouf » est la plus petite
 Hadith : Sahih al-Bukhari 5971, Sahih Muslim 2548 — un homme demanda : « Ô Messager d'Allah, qui mérite le plus ma bonne compagnie ? » Il répondit : « Ta mère. » — « Puis qui ? » — « Ta mère. » — « Puis qui ? » — « Ta mère. » — « Puis qui ? » — « Ton père. »
 Représentation : tous les personnages sont sans visage ; le Prophète Muhammad (paix et bénédictions sur lui) est seulement nommé, jamais représenté.
 
+### Voix séparées (une voix par personnage)
+
+Génère chaque réplique avec la voix de son personnage (ex. une voix posée pour le narrateur, une voix d'enfant pour Yanis, une voix de femme douce pour la mère). Envoie-moi soit un seul fichier déjà monté dans l'ordre, soit un fichier par réplique nommé avec son numéro (`01_narrateur.mp3`, `04_mere.mp3`, `06_yanis.mp3`…) : je les mets bout à bout dans l'ordre et je recale tout.
+
+**Dans l'ordre :**
+
+01. **NARRATEUR** — Il a soufflé « Ouf ! » à sa mère… et le Coran interdit même ce tout petit mot.
+02. **NARRATEUR** — C'est une situation de tous les jours. Et c'est une simple assiette, posée sur son bureau, qui l'a fait revenir vers elle.
+03. **NARRATEUR** — Ce soir-là, comme tous les soirs, Yanis jouait sur sa tablette. Sa mère, fatiguée par sa journée, lui demanda :
+04. **MÈRE** — Yanis, viens m'aider à mettre la table, s'il te plaît.
+05. **NARRATEUR** — Sans même lever les yeux de l'écran, il souffla :
+06. **YANIS** — Ouf ! Tu me saoules, laisse-moi !
+07. **NARRATEUR** — Puis il partit dans sa chambre… et claqua la porte. Dans la cuisine, sa mère ne dit rien. Elle avait cuisiné tout l'après-midi pour lui. Elle posa doucement les assiettes… et ses yeux se remplirent de larmes. Un peu plus tard, la porte s'ouvrit sans bruit. Elle déposa sur son bureau une assiette chaude, son plat préféré. Puis elle repartit, sans un seul reproche. Yanis regarda l'assiette. Et il se souvint du verset appris à la mosquée : « Ne leur dis pas : Ouf ! Ne les brusque pas, et adresse-leur des paroles respectueuses. » Si même « Ouf » est interdit… alors ce qu'il avait dit était bien pire. Il se leva, alla dans la cuisine, et embrassa la main de sa mère.
+08. **YANIS** — Pardon, maman. Je n'aurais jamais dû te parler comme ça. Tu fais tout pour moi.
+09. **NARRATEUR** — Elle sourit à travers ses larmes, et le serra très fort contre elle.
+10. **MÈRE** — Je t'ai déjà pardonné, mon cœur. Allez, viens manger.
+11. **NARRATEUR** — Et toi, quand as-tu remercié ta mère pour la dernière fois ? Le Coran nous apprend même quoi dire pour nos parents : « Seigneur, fais-leur miséricorde, comme ils m'ont élevé tout petit. » Quand on lui demanda qui mérite le plus notre bonté, le Prophète, paix et bénédictions sur lui, répondit : « Ta mère », trois fois. Un « Ouf » ne coûte rien à dire… mais un « pardon » peut tout réparer. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
+
+
+**NARRATEUR** (à copier-coller)
+
+```
+01. Il a soufflé « Ouf ! » à sa mère… et le Coran interdit même ce tout petit mot.
+02. C'est une situation de tous les jours. Et c'est une simple assiette, posée sur son bureau, qui l'a fait revenir vers elle.
+03. Ce soir-là, comme tous les soirs, Yanis jouait sur sa tablette. Sa mère, fatiguée par sa journée, lui demanda :
+05. Sans même lever les yeux de l'écran, il souffla :
+07. Puis il partit dans sa chambre… et claqua la porte. Dans la cuisine, sa mère ne dit rien. Elle avait cuisiné tout l'après-midi pour lui. Elle posa doucement les assiettes… et ses yeux se remplirent de larmes. Un peu plus tard, la porte s'ouvrit sans bruit. Elle déposa sur son bureau une assiette chaude, son plat préféré. Puis elle repartit, sans un seul reproche. Yanis regarda l'assiette. Et il se souvint du verset appris à la mosquée : « Ne leur dis pas : Ouf ! Ne les brusque pas, et adresse-leur des paroles respectueuses. » Si même « Ouf » est interdit… alors ce qu'il avait dit était bien pire. Il se leva, alla dans la cuisine, et embrassa la main de sa mère.
+09. Elle sourit à travers ses larmes, et le serra très fort contre elle.
+11. Et toi, quand as-tu remercié ta mère pour la dernière fois ? Le Coran nous apprend même quoi dire pour nos parents : « Seigneur, fais-leur miséricorde, comme ils m'ont élevé tout petit. » Quand on lui demanda qui mérite le plus notre bonté, le Prophète, paix et bénédictions sur lui, répondit : « Ta mère », trois fois. Un « Ouf » ne coûte rien à dire… mais un « pardon » peut tout réparer. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
+```
+
+**YANIS** (à copier-coller)
+
+```
+06. Ouf ! Tu me saoules, laisse-moi !
+08. Pardon, maman. Je n'aurais jamais dû te parler comme ça. Tu fais tout pour moi.
+```
+
+**MÈRE** (à copier-coller)
+
+```
+04. Yanis, viens m'aider à mettre la table, s'il te plaît.
+10. Je t'ai déjà pardonné, mon cœur. Allez, viens manger.
+```
+
 ### Texte intégral (à lire d'un trait)
 
 Il a soufflé « Ouf ! » à sa mère… et le Coran interdit même ce tout petit mot.
