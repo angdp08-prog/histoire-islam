@@ -1,0 +1,167 @@
+{
+ "title": "Moussa et le feu de la vallée sacrée",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "feu",
+  "famille",
+  "Allah",
+  "parlé",
+  "Ta-Ha",
+  "geste",
+  "sandales",
+  "Madyan",
+  "dix",
+  "nuit",
+  "froide",
+  "perdu",
+  "Tour",
+  "tison",
+  "guide",
+  "arbre",
+  "brûlait",
+  "Moussa",
+  "Seigneur",
+  "sacrée",
+  "Touwa",
+  "nus",
+  "divinité",
+  "prière",
+  "main",
+  "bâton",
+  "Jette-le",
+  "serpent",
+  "peur",
+  "Pharaon",
+  "poitrine",
+  "langue",
+  "demanderais",
+  "exaucée",
+  "lumière",
+  "vie",
+  "besoin",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il est parti chercher un peu de feu pour réchauffer sa famille… et c'est Allah qui lui a parlé.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Ta-Ha. Et avant d'approcher, un seul geste lui fut demandé : retirer ses sandales.",
+   "hold": 0.6
+  },
+  {
+   "id": "madyan",
+   "text": "Moussa, paix sur lui, avait fui l'Égypte. À Madyan, il épousa la fille d'un vieil homme et garda ses moutons pendant des années. Selon Ibn Abbas, il accomplit le terme le plus long : dix ans.",
+   "hold": 0.8
+  },
+  {
+   "id": "night",
+   "text": "Puis il reprit la route avec sa famille. Selon les exégètes, la nuit était froide et noire, et ils avaient perdu leur chemin.",
+   "hold": 0.9
+  },
+  {
+   "id": "fire",
+   "text": "Soudain, du côté du mont Tour, il aperçut un feu. Il dit aux siens : « Restez ici. Je vois un feu. Peut-être vous en rapporterai-je un tison, ou trouverai-je là-bas un guide. »",
+   "hold": 0.9
+  },
+  {
+   "id": "tree",
+   "text": "Il s'approcha. Selon les exégètes, la lumière brillait dans un arbre vert… et l'arbre ne brûlait pas.",
+   "hold": 1.4
+  },
+  {
+   "id": "call",
+   "text": "Alors il fut appelé : « Ô Moussa ! Je suis ton Seigneur. Retire tes sandales : tu es dans la vallée sacrée, Touwa. »",
+   "hold": 1.4
+  },
+  {
+   "id": "sandals",
+   "text": "Moussa ôta ses sandales, pieds nus sur la terre bénie. « C'est Moi, Allah. Point de divinité à part Moi. Adore-Moi, et accomplis la prière pour te souvenir de Moi. »",
+   "hold": 1.6
+  },
+  {
+   "id": "staff",
+   "text": "« Qu'y a-t-il dans ta main droite, ô Moussa ? » « C'est mon bâton. Je m'y appuie, et j'en fais tomber les feuilles pour mes moutons. » « Jette-le ! » Et ce fut un serpent qui rampait. « Saisis-le, et n'aie pas peur. »",
+   "hold": 1.0
+  },
+  {
+   "id": "mission",
+   "text": "Puis vint la mission : « Va vers Pharaon, il a dépassé les limites. » Moussa pria : « Seigneur, ouvre-moi ma poitrine, facilite-moi ma tâche, et dénoue ma langue, pour qu'ils comprennent ma parole. »",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi, à sa place, que demanderais-tu à Allah ? Lui reçut la réponse aussitôt : « Ta demande est exaucée, ô Moussa. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Il était parti chercher un peu de feu… et il est revenu avec une lumière pour toute sa vie. Va vers Allah, même pour un petit besoin : Il peut te donner bien plus que ce que tu cherchais.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.25,
+   "madyan": 0.22,
+   "night": 0.4,
+   "fire": 0.34,
+   "tree": 0.26,
+   "call": 0.22,
+   "sandals": 0.2,
+   "staff": 0.26,
+   "mission": 0.24,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Ta-Ha": "Tâ-Hâ (deux lettres arabes, h aspiré)",
+  "Moussa": "Mou-ssa (Moïse)",
+  "Madyan": "Mad-yane",
+  "Ibn Abbas": "Ibn A-bbâs",
+  "Tour": "Tour (le mont Sinaï)",
+  "Touwa": "Tou-wa",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "madyan": 0.55,
+  "night": 0.6,
+  "fire": 0.7,
+  "tree": 0.8,
+  "call": 0.9,
+  "sandals": 0.9,
+  "staff": 0.7,
+  "mission": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
