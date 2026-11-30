@@ -1,0 +1,161 @@
+{
+ "title": "Les deux jardins",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "jardins",
+  "jamais",
+  "mains",
+  "effondrées",
+  "Al-Kahf",
+  "mots",
+  "exemple",
+  "vignes",
+  "palmiers",
+  "ruisseau",
+  "frères",
+  "aumône",
+  "biens",
+  "hommes",
+  "injuste",
+  "périsse",
+  "l'Heure",
+  "Renies-tu",
+  "terre",
+  "goutte",
+  "Allah",
+  "Pourquoi",
+  "Mâ",
+  "châ'a",
+  "Llâh",
+  "quwwata",
+  "force",
+  "calamité",
+  "ciel",
+  "eau",
+  "anéantis",
+  "dépensé",
+  "Hélas",
+  "associé",
+  "émerveille",
+  "dis-tu",
+  "parure",
+  "bonnes",
+  "durent",
+  "donné",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il avait deux jardins si beaux qu'il croyait qu'ils ne périraient jamais… et il a fini par se tordre les mains devant ses vignes effondrées.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'une des quatre grandes histoires de la sourate Al-Kahf. Et tout tient en quelques mots qu'il n'a pas dits… des mots que tu connais sûrement.",
+   "hold": 0.6
+  },
+  {
+   "id": "gardens",
+   "text": "Allah donne l'exemple de deux hommes. À l'un d'eux, « Nous avions donné deux jardins de vignes, entourés de palmiers, avec des cultures entre les deux ». Les jardins donnaient tous leurs fruits, et un ruisseau coulait au milieu.",
+   "hold": 0.8
+  },
+  {
+   "id": "pride",
+   "text": "Selon certains exégètes, les deux hommes étaient frères : l'un acheta des terres, l'autre donna sa part en aumône. Un jour, le riche dit à son compagnon : « J'ai plus de biens que toi, et plus d'hommes pour me soutenir. »",
+   "hold": 0.8
+  },
+  {
+   "id": "enter",
+   "text": "Il entra dans son jardin, injuste envers lui-même, et dit : « Je ne pense pas que ceci périsse jamais. Et je ne pense pas que l'Heure arrivera. »",
+   "hold": 0.9
+  },
+  {
+   "id": "reply",
+   "text": "Son compagnon lui répondit : « Renies-tu Celui qui t'a créé de terre, puis d'une goutte ? Moi, je dis : c'est Allah, mon Seigneur, et je ne Lui associe personne. »",
+   "hold": 0.9
+  },
+  {
+   "id": "words",
+   "text": "« Pourquoi, en entrant dans ton jardin, n'as-tu pas dit : Mâ châ'a Llâh, lâ quwwata illâ billâh ? » Ce qu'Allah a voulu. Il n'y a de force que par Allah.",
+   "hold": 1.8
+  },
+  {
+   "id": "warning",
+   "text": "« Il se peut que mon Seigneur envoie sur ton jardin une calamité du ciel, ou que son eau s'enfonce dans la terre, et tu ne pourras plus la retrouver. »",
+   "hold": 1.0
+  },
+  {
+   "id": "ruin",
+   "text": "Et ses fruits furent anéantis. Il se mit à se tordre les mains, pour tout ce qu'il y avait dépensé, devant ses vignes effondrées. Il disait : « Hélas ! Si seulement je n'avais associé personne à mon Seigneur ! »",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Et toi, quand une chose t'émerveille, ta maison, ta réussite, tes enfants… que dis-tu ? Le Coran nous l'apprend : « Mâ châ'a Llâh. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "« Les biens et les enfants sont la parure de cette vie. Mais les bonnes œuvres qui durent sont meilleures auprès de ton Seigneur. » Tout ce que tu as, c'est Lui qui te l'a donné.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.25,
+   "gardens": 0.24,
+   "pride": 0.22,
+   "enter": 0.24,
+   "reply": 0.24,
+   "words": 0.22,
+   "warning": 0.32,
+   "ruin": 0.4,
+   "question": 0.24,
+   "lesson": 0.26,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Al-Kahf": "Al-Ka-hf (h aspiré, « la caverne »)",
+  "Mâ châ'a Llâh": "Mâ châ-a Llâh (« ce qu'Allah a voulu »)",
+  "lâ quwwata illâ billâh": "lâ qou-wa-ta il-lâ bil-lâh (« il n'y a de force que par Allah »)",
+  "Allah": "Al-lah",
+  "l'Heure": "l'Heure (le Jour dernier)"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "gardens": 0.6,
+  "pride": 0.55,
+  "enter": 0.6,
+  "reply": 0.7,
+  "words": 1.0,
+  "warning": 0.75,
+  "ruin": 1.0,
+  "question": 0.8,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
