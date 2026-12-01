@@ -1,0 +1,163 @@
+{
+ "title": "Le coffre sur le fleuve",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "bébé",
+  "coffre",
+  "fleuve",
+  "palais",
+  "Pharaon",
+  "Al-Qasas",
+  "sœur",
+  "changé",
+  "Égypte",
+  "trône",
+  "nouveau-nés",
+  "peur",
+  "Allaite-le",
+  "crains",
+  "rendrons",
+  "messager",
+  "Suis-le",
+  "rive",
+  "loin",
+  "recueillirent",
+  "joie",
+  "yeux",
+  "tuez",
+  "fils",
+  "cœur",
+  "vide",
+  "révéler",
+  "raffermi",
+  "refusait",
+  "nourrices",
+  "interdit",
+  "famille",
+  "bras",
+  "œil",
+  "réjouisse",
+  "promesse",
+  "vérité",
+  "sauvé",
+  "amour",
+  "lâché",
+  "confiance",
+  "rendu",
+  "perdu",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Une mère a déposé son bébé dans un coffre, sur le fleuve… et le fleuve l'a porté jusqu'au palais de Pharaon.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire de Moussa bébé, dans la sourate Al-Qasas. Et c'est une petite sœur, qui marchait de loin le long du fleuve, qui a tout changé.",
+   "hold": 0.6
+  },
+  {
+   "id": "decree",
+   "text": "En Égypte, Pharaon dominait le pays. Selon les exégètes, il craignait qu'un garçon des fils d'Israël ne lui prenne son trône. Alors il faisait tuer leurs nouveau-nés garçons. C'est dans cette peur que Moussa est né.",
+   "hold": 0.8
+  },
+  {
+   "id": "inspire",
+   "text": "Allah inspira à sa mère : « Allaite-le. Et si tu crains pour lui, jette-le dans le fleuve. Ne crains pas, ne t'attriste pas : Nous te le rendrons, et Nous ferons de lui un messager. »",
+   "hold": 1.0
+  },
+  {
+   "id": "river",
+   "text": "Alors, elle le déposa dans un coffre, et le confia au fleuve. Puis elle dit à sa sœur : « Suis-le. » Et la petite marcha le long de la rive, en l'observant de loin, sans que personne ne la remarque.",
+   "hold": 1.0
+  },
+  {
+   "id": "palace",
+   "text": "Le coffre arriva au palais, et les gens de Pharaon le recueillirent. Son épouse dit : « Il sera la joie de mes yeux et des tiens. Ne le tuez pas ! Il nous sera peut-être utile, ou nous l'adopterons comme fils. »",
+   "hold": 0.9
+  },
+  {
+   "id": "heart",
+   "text": "Pendant ce temps, le cœur de la mère de Moussa devint vide. Elle faillit tout révéler… si Allah n'avait pas raffermi son cœur.",
+   "hold": 1.6
+  },
+  {
+   "id": "nurses",
+   "text": "Au palais, le bébé refusait toutes les nourrices. Allah dit : « Nous lui avions interdit les nourrices. » Alors la sœur s'avança : « Voulez-vous que je vous indique une famille qui prendra soin de lui ? »",
+   "hold": 1.0
+  },
+  {
+   "id": "return",
+   "text": "Et Moussa revint dans les bras de sa mère, « pour que son œil se réjouisse, qu'elle ne s'attriste plus, et qu'elle sache que la promesse d'Allah est vérité. »",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Qui a vraiment sauvé ce bébé ? Sa mère, sa sœur, ou l'épouse de Pharaon ? Allah dit à Moussa : « J'ai répandu sur toi un amour venant de Moi. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Elle a lâché ce qu'elle aimait le plus, par confiance en Allah. Et Allah le lui a rendu. Ce que tu confies à Allah n'est jamais perdu.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.28,
+   "promise": 0.24,
+   "decree": 0.34,
+   "inspire": 0.26,
+   "river": 0.24,
+   "palace": 0.22,
+   "heart": 0.32,
+   "nurses": 0.22,
+   "return": 0.24,
+   "question": 0.24,
+   "lesson": 0.26,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Moussa": "Mou-ssa",
+  "Al-Qasas": "Al-Qa-ṣaṣ (« les récits »)",
+  "Allah": "Al-lah",
+  "Pharaon": "Pharaon"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "decree": 0.65,
+  "inspire": 0.8,
+  "river": 0.6,
+  "palace": 0.6,
+  "heart": 1.0,
+  "nurses": 0.6,
+  "return": 1.0,
+  "question": 0.8,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
