@@ -1,0 +1,144 @@
+{
+ "title": "Luqman et son fils",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "père",
+  "conseils",
+  "fils",
+  "Coran",
+  "toujours",
+  "Luqman",
+  "grain",
+  "moutarde",
+  "rocher",
+  "prophète",
+  "berger",
+  "sagesse",
+  "associe",
+  "injustice",
+  "énorme",
+  "parents",
+  "mère",
+  "faiblesse",
+  "reconnaissant",
+  "cieux",
+  "terre",
+  "échappe",
+  "prière",
+  "bien",
+  "mal",
+  "patience",
+  "arrogance",
+  "modeste",
+  "voix",
+  "l'âne",
+  "enfant",
+  "lequel",
+  "commentaire",
+  "amour"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Un père a donné quelques conseils à son fils… et Allah les a gardés dans le Coran, mot pour mot, pour toujours.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire de Luqman, dans la sourate qui porte son nom. Et l'un de ses conseils parle d'un tout petit grain de moutarde, caché au fond d'un rocher.",
+   "hold": 0.6
+  },
+  {
+   "id": "who",
+   "text": "Selon la plupart des savants, Luqman n'était pas un prophète. Selon les récits, c'était un homme simple, un berger, qui parlait peu et réfléchissait beaucoup. Mais Allah dit : « Nous avons donné à Luqman la sagesse. »",
+   "hold": 0.9
+  },
+  {
+   "id": "first",
+   "text": "Un jour, il dit à son fils, avec douceur : « Ô mon fils, n'associe rien à Allah. L'association est vraiment une injustice énorme. » Il commence par le plus important.",
+   "hold": 1.0
+  },
+  {
+   "id": "parents",
+   "text": "Et Allah ajoute : sois bon envers tes parents. Ta mère t'a porté, faiblesse sur faiblesse, et t'a allaité pendant deux ans. « Sois reconnaissant envers Moi, et envers tes parents. »",
+   "hold": 1.0
+  },
+  {
+   "id": "grain",
+   "text": "« Ô mon fils, même si c'était le poids d'un grain de moutarde, au fond d'un rocher, dans les cieux ou dans la terre, Allah le ferait venir. » Rien ne Lui échappe, même le plus petit de tes actes.",
+   "hold": 1.8
+  },
+  {
+   "id": "prayer",
+   "text": "« Ô mon fils, accomplis la prière, ordonne le bien, interdis le mal, et endure avec patience ce qui t'arrive. Cela demande une vraie résolution. »",
+   "hold": 1.0
+  },
+  {
+   "id": "humble",
+   "text": "« Ne détourne pas ton visage des gens, et ne marche pas sur terre avec arrogance : Allah n'aime pas l'orgueilleux. Sois modeste dans ta démarche, et baisse ta voix : la plus laide des voix, c'est celle de l'âne. »",
+   "hold": 1.0
+  },
+  {
+   "id": "question",
+   "text": "Et toi, si tu ne pouvais transmettre qu'un seul de ces conseils à ton enfant, lequel choisirais-tu ? Le premier ? Le grain de moutarde ? La voix basse ? Dis-le en commentaire.",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Luqman commençait chaque conseil par « Ô mon fils ». Les meilleurs conseils ne se crient pas : ils se donnent avec amour. Et le Coran les a préservés pour toi.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.28,
+   "promise": 0.24,
+   "who": 0.24,
+   "first": 0.24,
+   "parents": 0.24,
+   "grain": 0.24,
+   "prayer": 0.24,
+   "humble": 0.24,
+   "question": 0.24,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Luqman": "Lou-qmân",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "who": 0.6,
+  "first": 0.6,
+  "parents": 0.6,
+  "grain": 1.0,
+  "prayer": 0.6,
+  "humble": 0.6,
+  "question": 0.8,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "title": "Le croyant du palais de Pharaon",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Pharaon",
+  "foi",
+  "palais",
+  "défense",
+  "Moussa",
+  "Ghafir",
+  "phrase",
+  "peur",
+  "tuer",
+  "Seigneur",
+  "croyant",
+  "Allah",
+  "preuves",
+  "ment",
+  "mensonge",
+  "vrai",
+  "pouvoir",
+  "protégera",
+  "vois",
+  "Haman",
+  "tour",
+  "Dieu",
+  "chemin",
+  "passagère",
+  "au-delà",
+  "dure",
+  "salut",
+  "Feu",
+  "Seul",
+  "confie",
+  "sort",
+  "serviteurs",
+  "protégea",
+  "ruses",
+  "montagnes",
+  "châtiment",
+  "osé",
+  "vérité",
+  "injuste",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Un homme de la famille même de Pharaon cachait sa foi… et un jour, devant tout le palais, il a pris la défense de Moussa.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Ghafir. Et il a fini par une phrase que tu peux dire, toi aussi, chaque fois que tu as peur.",
+   "hold": 0.6
+  },
+  {
+   "id": "threat",
+   "text": "Pharaon voulait se débarrasser de Moussa, paix sur lui. Il dit à son conseil : « Laissez-moi tuer Moussa, et qu'il appelle donc son Seigneur ! »",
+   "hold": 0.9
+  },
+  {
+   "id": "stand",
+   "text": "Alors un homme se leva, un croyant de la famille de Pharaon, qui cachait sa foi : « Allez-vous tuer un homme parce qu'il dit : mon Seigneur est Allah ? Il vous a apporté des preuves évidentes. »",
+   "hold": 1.0
+  },
+  {
+   "id": "logic",
+   "text": "« S'il ment, son mensonge retombera sur lui. Et s'il dit vrai, une partie de ce dont il vous menace vous atteindra. Ô mon peuple, aujourd'hui le pouvoir est à vous… mais qui nous protégera d'Allah ? »",
+   "hold": 0.9
+  },
+  {
+   "id": "tower",
+   "text": "Pharaon répondit : « Je ne vous montre que ce que je vois. » Puis il ordonna, moqueur : « Haman, bâtis-moi une tour ! Peut-être verrai-je le Dieu de Moussa. »",
+   "hold": 1.0
+  },
+  {
+   "id": "appeal",
+   "text": "Le croyant insista : « Ô mon peuple, suivez-moi, je vous guiderai sur le bon chemin. Cette vie n'est qu'une jouissance passagère ; l'au-delà, c'est la demeure qui dure. »",
+   "hold": 0.9
+  },
+  {
+   "id": "alone",
+   "text": "« Comment se fait-il que je vous appelle au salut, alors que vous m'appelez au Feu ? » Seul, face à tout le palais, il dit alors : « Je confie mon sort à Allah. Allah voit parfaitement Ses serviteurs. »",
+   "hold": 2.0
+  },
+  {
+   "id": "protect",
+   "text": "Et Allah le protégea de leurs ruses. Selon les exégètes, il trouva refuge dans les montagnes. Et ce sont Pharaon et les siens que le châtiment encercla.",
+   "hold": 1.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi, aurais-tu osé parler, seul, devant Pharaon ? Le Prophète, paix et bénédictions sur lui, a dit : « Le meilleur combat, c'est une parole de vérité devant un dirigeant injuste. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Quand tu as peur, fais comme lui : dis la vérité, puis confie ton sort à Allah. Il voit tout.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.26,
+   "promise": 0.2,
+   "threat": 0.2,
+   "stand": 0.2,
+   "logic": 0.2,
+   "tower": 0.2,
+   "appeal": 0.2,
+   "alone": 0.2,
+   "protect": 0.38,
+   "question": 0.2,
+   "lesson": 0.2,
+   "cta": 0.18,
+   "outro": 0.16
+  }
+ },
+ "pron": {
+  "Ghafir": "Gâ-fir",
+  "Haman": "Hâ-mân",
+  "Moussa": "Mou-ssa",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "threat": 0.6,
+  "stand": 0.75,
+  "logic": 0.6,
+  "tower": 0.6,
+  "appeal": 0.6,
+  "alone": 1.0,
+  "protect": 0.9,
+  "question": 0.8,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
