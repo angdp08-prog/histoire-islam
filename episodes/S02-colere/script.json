@@ -1,0 +1,158 @@
+{
+ "title": "La colère — « Tu as tout gâché ! »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "frère",
+  "ruiner",
+  "semaine",
+  "crier",
+  "tache",
+  "orange",
+  "dessin",
+  "devenue",
+  "concours",
+  "mosquée",
+  "Rayan",
+  "jus",
+  "cours",
+  "tapis",
+  "renversa",
+  "colère",
+  "gâché",
+  "net",
+  "larmes",
+  "Prophète",
+  "fort",
+  "maîtrise",
+  "assit",
+  "respira",
+  "Pardon",
+  "exprès",
+  "grave",
+  "réparer",
+  "jaune",
+  "rayons",
+  "soleil",
+  "beau",
+  "sœur",
+  "retenu",
+  "Coran",
+  "Allah",
+  "bienfaisants",
+  "force",
+  "cri",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Son petit frère venait de ruiner une semaine de travail… et elle a choisi de ne pas crier.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et cette grande tache orange sur son dessin… attends de voir ce qu'elle est devenue.",
+   "hold": 0.6
+  },
+  {
+   "id": "drawing",
+   "text": "Depuis une semaine, Inès préparait un dessin pour le concours de l'école : une mosquée sous un grand ciel bleu. Ce soir-là, il ne manquait plus que quelques couleurs.",
+   "hold": 0.6
+  },
+  {
+   "id": "spill",
+   "text": "Son petit frère Rayan arriva en courant, un verre de jus à la main : « Inès, regarde comme je cours vite ! » Il se prit les pieds dans le tapis… et tout le jus se renversa sur le dessin.",
+   "hold": 1.2
+  },
+  {
+   "id": "anger",
+   "text": "Inès se leva d'un bond, le cœur battant de colère : « Tu as tout gâché ! Tu fais toujours n'importe… » Elle s'arrêta net. Rayan baissait la tête, les larmes aux yeux.",
+   "hold": 1.4
+  },
+  {
+   "id": "hadith",
+   "text": "Elle se souvint de ce que son père lui répétait. Le Prophète, paix et bénédictions sur lui, a dit : « Le fort n'est pas celui qui terrasse les gens. Le fort, c'est celui qui se maîtrise quand il est en colère. »",
+   "hold": 1.0
+  },
+  {
+   "id": "calm",
+   "text": "Alors elle s'assit, et respira lentement. Rayan murmura : « Pardon, Inès… je l'ai pas fait exprès. » Elle lui sourit : « C'est pas grave. Viens, on va le réparer ensemble. »",
+   "hold": 1.0
+  },
+  {
+   "id": "sun",
+   "text": "Elle prit un crayon jaune, et tout autour de la tache, elle traça des rayons. La grande tache orange devint… un soleil couchant au-dessus de la mosquée.",
+   "hold": 1.6
+  },
+  {
+   "id": "hug",
+   "text": "Rayan ouvrit de grands yeux : « Il est encore plus beau qu'avant ! » Et il serra sa grande sœur très fort.",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi, la dernière fois qu'on t'a énervé, tu as crié… ou tu t'es retenu ? Le Coran décrit ceux qu'Allah aime : « Ceux qui retiennent leur colère et pardonnent aux gens. Et Allah aime les bienfaisants. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "La colère, tout le monde la ressent. Mais la retenir, c'est ça, la vraie force. Un cri peut tout gâcher en une seconde… un pardon peut en faire un soleil.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "drawing": 0.1,
+   "spill": 0.1,
+   "anger": 0.1,
+   "hadith": 0.1,
+   "calm": 0.1,
+   "sun": 0.1,
+   "hug": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Inès": "I-nèss",
+  "Rayan": "Ra-yane",
+  "Al-Imran": "Âl-'Imrâne"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "drawing": 0.55,
+  "spill": 0.6,
+  "anger": 0.5,
+  "hadith": 0.85,
+  "calm": 0.9,
+  "sun": 1.0,
+  "hug": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
