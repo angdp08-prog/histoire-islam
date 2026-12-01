@@ -1,0 +1,153 @@
+{
+ "title": "Les quatre oiseaux d'Ibrahim",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Allah",
+  "morts",
+  "quatre",
+  "oiseaux",
+  "volant",
+  "Al-Baqara",
+  "phrase",
+  "Ibrahim",
+  "ciel",
+  "Seigneur",
+  "crois-tu",
+  "cœur",
+  "rassuré",
+  "doute",
+  "douter",
+  "voir",
+  "coq",
+  "paon",
+  "corbeau",
+  "colombe",
+  "montagne",
+  "sommets",
+  "appelle-les",
+  "hâte",
+  "appela",
+  "plumes",
+  "vivants",
+  "signe",
+  "yeux",
+  "Puissant",
+  "Sage",
+  "foi",
+  "aimer",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a demandé à Allah de lui montrer comment Il redonne vie aux morts… et quatre oiseaux sont revenus vers lui, en volant.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-Baqara. Et tout tient dans une seule phrase d'Ibrahim, que beaucoup de gens comprennent mal.",
+   "hold": 0.6
+  },
+  {
+   "id": "ask",
+   "text": "Un jour, selon les exégètes, Ibrahim, paix sur lui, vit une bête morte au bord de l'eau, dispersée par les animaux et les oiseaux. Il leva les yeux vers le ciel : « Seigneur, montre-moi comment Tu redonnes vie aux morts. »",
+   "hold": 0.9
+  },
+  {
+   "id": "reply",
+   "text": "Allah lui demanda : « Ne crois-tu donc pas ? » Ibrahim répondit : « Si ! Mais c'est pour que mon cœur soit rassuré. »",
+   "hold": 1.4
+  },
+  {
+   "id": "hadith",
+   "text": "Ce n'était pas un doute. Le Prophète, paix et bénédictions sur lui, a dit : « Nous aurions plus de raisons de douter qu'Ibrahim. » Il croyait déjà de tout son cœur… il voulait simplement voir.",
+   "hold": 1.0
+  },
+  {
+   "id": "birds",
+   "text": "Allah lui dit : « Prends quatre oiseaux, et rapproche-les de toi. » Selon Ibn Abbas, c'étaient un coq, un paon, un corbeau et une colombe. Ibrahim apprit à bien les reconnaître.",
+   "hold": 0.8
+  },
+  {
+   "id": "mountains",
+   "text": "« Puis place-en une partie sur chaque montagne. » Selon les exégètes, il les sacrifia, mêla leurs plumes, et déposa une part sur quatre sommets, un par un.",
+   "hold": 1.0
+  },
+  {
+   "id": "call",
+   "text": "« Puis appelle-les : ils viendront à toi en toute hâte. » Ibrahim redescendit, se tint au milieu des montagnes, et il les appela, l'un après l'autre.",
+   "hold": 0.9
+  },
+  {
+   "id": "miracle",
+   "text": "Alors, sur chaque sommet, les plumes rejoignirent les plumes, les os rejoignirent les os… et les quatre oiseaux revinrent vers lui, en volant, vivants. Ibrahim l'avait vu de ses propres yeux.",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Et toi, si tu pouvais voir un seul signe d'Allah de tes yeux, lequel choisirais-tu ? Dis-le en commentaire. Le verset se termine ainsi : « Sache qu'Allah est Puissant et Sage. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Ibrahim croyait déjà. Mais il a demandé plus, pour apaiser son cœur. Demander à Allah d'affermir ta foi, ce n'est pas douter : c'est L'aimer.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "ask": 0.24,
+   "reply": 0.24,
+   "hadith": 0.24,
+   "birds": 0.24,
+   "mountains": 0.34,
+   "call": 0.24,
+   "miracle": 0.32,
+   "question": 0.24,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Ibrahim": "I-bra-him",
+  "Al-Baqara": "Al-Ba-qa-ra (« la vache »)",
+  "Ibn Abbas": "Ibn A-bbâs",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "ask": 0.6,
+  "reply": 0.8,
+  "hadith": 0.8,
+  "birds": 0.6,
+  "mountains": 0.6,
+  "call": 0.6,
+  "miracle": 1.0,
+  "question": 0.8,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
