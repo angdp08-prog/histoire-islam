@@ -1,0 +1,162 @@
+{
+ "title": "La moquerie — « Elles tiennent avec du scotch ! »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "classe",
+  "rigolé",
+  "baskets",
+  "scotchées",
+  "pourquoi",
+  "scotch",
+  "gris",
+  "cour",
+  "fièrement",
+  "neuves",
+  "Sofiane",
+  "nouveau",
+  "rire",
+  "regardez",
+  "rigola",
+  "tête",
+  "soir",
+  "boulangerie",
+  "Nour",
+  "offertes",
+  "Maman",
+  "paire",
+  "Ilyès",
+  "rires",
+  "Prophète",
+  "mépriser",
+  "frère",
+  "lendemain",
+  "Pardon",
+  "nul",
+  "ricana",
+  "généreux",
+  "sourit",
+  "moqué",
+  "vivait",
+  "Coran",
+  "groupe",
+  "meilleurs",
+  "abîmées",
+  "cœur",
+  "vois",
+  "meilleur",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Toute la classe a rigolé de ses baskets scotchées… et personne ne savait pourquoi il les portait.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce scotch gris sur sa basket… attends de savoir pourquoi il est là.",
+   "hold": 0.6
+  },
+  {
+   "id": "yard",
+   "text": "Lundi matin, dans la cour de l'école. Ilyès montrait fièrement ses baskets neuves à ses copains, quand Sofiane, le nouveau de la classe, passa devant eux, son cartable sur le dos.",
+   "hold": 0.6
+  },
+  {
+   "id": "mock",
+   "text": "Ilyès éclata de rire : « Eh, regardez ses baskets ! Elles tiennent avec du scotch ! » Tout le monde rigola autour de lui. Sofiane ne répondit rien. Il baissa la tête et s'éloigna.",
+   "hold": 1.2
+  },
+  {
+   "id": "bakery",
+   "text": "Le soir, en rentrant chez lui, Ilyès passa devant la boulangerie du quartier. Sofiane était là, avec sa petite sœur Nour… qui portait des baskets toutes neuves.",
+   "hold": 0.8
+  },
+  {
+   "id": "reveal",
+   "text": "Nour sautillait : « Regarde, Ilyès ! C'est mon frère qui me les a offertes ! » Sofiane haussa les épaules : « Maman pouvait en acheter qu'une paire. J'ai dit : pour Nour. »",
+   "hold": 1.6
+  },
+  {
+   "id": "hadith",
+   "text": "Ilyès resta sans voix. Il repensa à ses rires du matin, et à la tête baissée de Sofiane. Le Prophète, paix et bénédictions sur lui, a dit : « Il suffit comme mal à quelqu'un de mépriser son frère musulman. »",
+   "hold": 1.2
+  },
+  {
+   "id": "sorry",
+   "text": "Le lendemain, dans la cour, Ilyès alla voir Sofiane devant tout le monde, le cœur battant : « Hier, j'ai rigolé de tes baskets. C'était nul. Pardon. »",
+   "hold": 1.2
+  },
+  {
+   "id": "peak",
+   "text": "Un copain ricana encore. Ilyès le coupa : « Arrête. C'est le gars le plus généreux que je connais. » Sofiane releva la tête… et sourit.",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi, tu t'es déjà moqué de quelqu'un… sans savoir ce qu'il vivait ? Le Coran répond : « Qu'un groupe ne se moque pas d'un autre groupe : ceux-ci sont peut-être meilleurs qu'eux. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Derrière des baskets abîmées, il y a parfois le plus grand cœur. Alors avant de rire de quelqu'un, demande-toi ce que tu ne vois pas. Peut-être qu'il est meilleur que toi.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "yard": 0.1,
+   "mock": 0.1,
+   "bakery": 0.1,
+   "reveal": 0.1,
+   "hadith": 0.1,
+   "sorry": 0.1,
+   "peak": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Ilyès": "I-lyèss",
+  "Sofiane": "So-fi-ane",
+  "Nour": "Nour",
+  "Al-Hujurat": "Al-Houjourâte"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "yard": 0.55,
+  "mock": 0.5,
+  "bakery": 0.6,
+  "reveal": 0.9,
+  "hadith": 0.85,
+  "sorry": 0.85,
+  "peak": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
