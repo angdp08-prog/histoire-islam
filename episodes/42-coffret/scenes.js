@@ -10140,9 +10140,9 @@ const SCENES = {
       quote42(c, 'LE COFFRE ARRIVA', 'AU PALAIS', a1 * (1 - ramp(t, tRe - 0.5, 0.25)), 530, 72, 92, ramp(t, tPa - 0.5, 0.3));
       const a1b = ramp(t, tRe - 0.3, 0.25) * (1 - ramp(t, tEp - 0.4, 0.25)); topShade(c, a1b * 1.4); arabic(c, 'فالتقطه آل فرعون', 240, a1b, 104);
       bigWord27(c, 'LES GENS DE PHARAON', 365, a1b, 70); bigWord27(c, 'LE RECUEILLIRENT', 445, a1b, 80, '#f6c453'); caption(c, 'Al-Qasas, verset 8', 510, a1b, 28);
-      const a2 = ramp(t, tEp - 0.3, 0.25) * (1 - ramp(t, tTu - 0.5, 0.25)); topShade(c, a2 * 1.5); arabic(c, 'قرت عين لي ولك', 240, a2 * ramp(t, tJo - 0.5, 0.3), 110);
-      bigWord27(c, 'SON ÉPOUSE DIT :', 365, a2 * (1 - ramp(t, tJo - 0.5, 0.25)), 70); bigWord27(c, '« LA JOIE DE MES YEUX', 365, a2 * ramp(t, tJo - 0.4, 0.25), 70);
-      bigWord27(c, 'ET DES TIENS »', 445, a2 * ramp(t, tTi - 0.5, 0.3), 80, '#f6c453'); caption(c, 'Assiya ouvre le coffre, selon les exégètes — Al-Qasas, verset 9', 510, a2 * ramp(t, tJo - 0.4, 0.3), 26);
+      const a2 = ramp(t, tEp - 0.3, 0.25) * (1 - ramp(t, tTu - 0.5, 0.25)); topShade(c, a2 * 1.5); bigWord27(c, 'SON ÉPOUSE DIT :', 220, a2, 52); arabic(c, 'قرت عين لي ولك', 310, a2 * ramp(t, tJo - 0.6, 0.3), 96);
+      bigWord27(c, '« LA JOIE DE MES YEUX', 405, a2 * ramp(t, tJo - 0.4, 0.25), 70);
+      bigWord27(c, 'ET DES TIENS »', 485, a2 * ramp(t, tTi - 0.5, 0.3), 80, '#f6c453'); caption(c, 'Assiya ouvre le coffre, selon les exégètes — Al-Qasas, verset 9', 550, a2 * ramp(t, tJo - 0.4, 0.3), 26);
       const a3 = ramp(t, tTu - 0.4, 0.25) * (1 - seg(t, d - 0.4, d)); topShade(c, a3 * 1.5); arabic(c, 'لا تقتلوه', 240, a3, 120);
       bigWord27(c, '« NE LE TUEZ PAS !', 365, a3, 80, '#f6c453'); bigWord27(c, 'IL NOUS SERA PEUT-ÊTRE UTILE,', 445, a3 * ramp(t, tUt - 0.5, 0.3), 52);
       bigWord27(c, 'OU NOUS L\'ADOPTERONS COMME FILS »', 515, a3 * ramp(t, tAd - 0.5, 0.3), 50); caption(c, 'Al-Qasas, verset 9', 580, a3, 28);
