@@ -1,0 +1,162 @@
+{
+ "title": "Le bâton de Soulayman",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "debout",
+  "bâton",
+  "djinns",
+  "compte",
+  "Soulayman",
+  "Saba",
+  "vérité",
+  "minuscule",
+  "bête",
+  "royaume",
+  "vent",
+  "mois",
+  "cuivre",
+  "permission",
+  "sanctuaires",
+  "bassins",
+  "marmites",
+  "reconnaissance",
+  "reconnaissants",
+  "décrétée",
+  "âme",
+  "debout",
+  "relâche",
+  "surveillait",
+  "jours",
+  "immobile",
+  "année",
+  "rongeait",
+  "termite",
+  "bois",
+  "creusait",
+  "céda",
+  "tomba",
+  "l'invisible",
+  "humiliant",
+  "l'avenir",
+  "oui",
+  "non",
+  "Allah",
+  "service",
+  "simple",
+  "prétendent",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il est mort debout, appuyé sur son bâton… et même les djinns ne s'en sont pas rendu compte.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire de Soulayman, paix sur lui, dans la sourate Saba. Et ce n'est ni un homme ni un djinn qui a découvert la vérité : c'est une minuscule bête de la terre.",
+   "hold": 0.6
+  },
+  {
+   "id": "kingdom",
+   "text": "Allah avait donné à Soulayman un royaume immense. Le vent lui obéissait : un mois de voyage le matin, un mois le soir. Et pour lui, Allah fit couler une source de cuivre fondu.",
+   "hold": 0.8
+  },
+  {
+   "id": "jinn",
+   "text": "Par la permission d'Allah, des djinns travaillaient pour lui. Ils bâtissaient des sanctuaires, des bassins grands comme des réservoirs, des marmites bien ancrées. « Œuvrez avec reconnaissance, ô famille de Dawud ! Et peu de Mes serviteurs sont reconnaissants. »",
+   "hold": 0.9
+  },
+  {
+   "id": "death",
+   "text": "Puis vint l'heure décrétée par Allah. Selon les exégètes, Soulayman se tenait debout dans son sanctuaire, appuyé sur son bâton, quand son âme fut reprise. Et son corps resta debout.",
+   "hold": 1.8
+  },
+  {
+   "id": "work",
+   "text": "Dehors, les djinns continuaient de travailler, durement, sans relâche. Ils le voyaient debout, et croyaient qu'il les surveillait encore.",
+   "hold": 0.9
+  },
+  {
+   "id": "time",
+   "text": "Les jours passèrent, puis les mois. Et lui, toujours debout, immobile, appuyé sur son bâton. Selon certains récits, près d'une année entière.",
+   "hold": 1.2
+  },
+  {
+   "id": "termite",
+   "text": "Allah dit : « Rien ne leur révéla sa mort, sauf la bête de la terre, qui rongeait son bâton. » Selon les exégètes, une termite, un insecte qui ronge le bois. Grain après grain, le bâton se creusait…",
+   "hold": 1.2
+  },
+  {
+   "id": "fall",
+   "text": "Et le bâton céda. Soulayman tomba. « Alors il apparut aux djinns que, s'ils avaient connu l'invisible, ils ne seraient pas restés dans ce châtiment humiliant. »",
+   "hold": 1.8
+  },
+  {
+   "id": "question",
+   "text": "Alors, à ton avis : les djinns connaissent-ils l'avenir ? Oui ou non ? Le Coran répond : « Nul ne connaît l'invisible, sauf Allah. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Un roi immense, des djinns à son service… et une simple termite a montré la vérité. Ne crois jamais ceux qui prétendent connaître ton avenir : seul Allah le connaît.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "kingdom": 0.38,
+   "jinn": 0.3,
+   "death": 0.2,
+   "work": 0.3,
+   "time": 0.32,
+   "termite": 0.18,
+   "fall": 0.3,
+   "question": 0.24,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Soulayman": "Sou-lay-mâne",
+  "Saba": "Sa-ba",
+  "Dawud": "Da-woud",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "kingdom": 0.7,
+  "jinn": 0.6,
+  "death": 1.0,
+  "work": 0.6,
+  "time": 0.85,
+  "termite": 0.7,
+  "fall": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
