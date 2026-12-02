@@ -1,0 +1,161 @@
+{
+ "title": "La coupe du roi",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "coupe",
+  "roi",
+  "sac",
+  "plus jeune",
+  "Yusuf",
+  "glissée",
+  "phrase",
+  "devant",
+  "famine",
+  "Égypte",
+  "grain",
+  "reconnut",
+  "frère",
+  "Benjamin",
+  "Canaan",
+  "Ya'qub",
+  "gardien",
+  "jurer",
+  "part",
+  "tout bas",
+  "triste",
+  "chameaux",
+  "coupe",
+  "crieur",
+  "voleurs",
+  "fouilla",
+  "un par un",
+  "dernier",
+  "volé",
+  "garda",
+  "sait mieux",
+  "Pourquoi",
+  "venger",
+  "plan",
+  "garder",
+  "tort",
+  "taire",
+  "force",
+  "blesse",
+  "arranger",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "On a retrouvé la coupe du roi dans le sac du plus jeune frère… et c'est Yusuf lui-même qui l'y avait glissée.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Yusuf. Et ce jour-là, ses frères ont dit sur lui une phrase terrible… sans savoir qu'il était juste devant eux.",
+   "hold": 0.6
+  },
+  {
+   "id": "famine",
+   "text": "Des années après le puits, la famine frappa tout le pays. Les frères de Yusuf, paix sur lui, vinrent en Égypte acheter du grain. Ils entrèrent chez lui : il les reconnut, mais eux ne le reconnurent pas.",
+   "hold": 0.8
+  },
+  {
+   "id": "condition",
+   "text": "Il leur donna leur grain, puis il dit : « Amenez-moi votre frère, du côté de votre père. Sinon, plus de grain pour vous. » C'était le plus jeune, que les exégètes appellent Benjamin.",
+   "hold": 0.8
+  },
+  {
+   "id": "father",
+   "text": "Au pays de Canaan, leur père Ya'qub, paix sur lui, hésita longtemps : « Allah est le meilleur gardien. » Puis il leur fit jurer de le ramener, et le leur confia.",
+   "hold": 0.9
+  },
+  {
+   "id": "secret",
+   "text": "En Égypte, Yusuf prit son frère à part, et lui confia tout bas : « Je suis ton frère. Ne sois plus triste de ce qu'ils faisaient. »",
+   "hold": 1.4
+  },
+  {
+   "id": "cup",
+   "text": "Puis, pendant qu'on chargeait les chameaux, il plaça la coupe du roi dans le sac de son frère. Et un crieur lança : « Ô caravane, vous êtes des voleurs ! »",
+   "hold": 1.0
+  },
+  {
+   "id": "search",
+   "text": "On fouilla les sacs, un par un. Le Coran le précise : il commença par leurs sacs, avant celui de son frère. Rien… rien… et dans le dernier sac, la coupe.",
+   "hold": 2.0
+  },
+  {
+   "id": "words",
+   "text": "Alors les frères dirent : « S'il a volé, un frère à lui a déjà volé avant. » Ils parlaient de Yusuf… devant Yusuf. Mais il garda cela en lui, sans rien leur montrer. Il pensa seulement : « Allah sait mieux ce que vous racontez. »",
+   "hold": 1.0
+  },
+  {
+   "id": "question",
+   "text": "Pourquoi Yusuf a-t-il caché la coupe ? Pour se venger de ses frères ? Le Coran répond : « Ainsi, Nous avons inspiré ce plan à Yusuf. » C'était le moyen de garder son frère près de lui.",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "On l'accusait à tort, devant lui, et il aurait pu répondre. Il a choisi de se taire. La vraie force, c'est de garder pour toi ce qui te blesse… et de laisser Allah arranger les choses.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "famine": 0.38,
+   "condition": 0.24,
+   "father": 0.3,
+   "secret": 0.22,
+   "cup": 0.28,
+   "search": 0.26,
+   "words": 0.24,
+   "question": 0.24,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Yusuf": "You-souf",
+  "Ya'qub": "Ya-coub",
+  "Benjamin": "Bin-ya-mine",
+  "Canaan": "Ka-na-an",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "famine": 0.65,
+  "condition": 0.65,
+  "father": 0.75,
+  "secret": 0.9,
+  "cup": 0.75,
+  "search": 0.9,
+  "words": 0.85,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
