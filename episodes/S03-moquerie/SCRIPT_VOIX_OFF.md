@@ -103,34 +103,34 @@ Génère chaque réplique avec la voix de son personnage (ex. une voix posée po
 **NARRATEUR** (à copier-coller)
 
 ```
-01. Toute la classe a rigolé de ses baskets scotchées… et personne ne savait pourquoi il les portait.
-02. C'est une situation de tous les jours. Et ce scotch gris sur sa basket… attends de savoir pourquoi il est là.
-03. Lundi matin, dans la cour de l'école. Ilyès montrait fièrement ses baskets neuves à ses copains, quand Sofiane, le nouveau de la classe, passa devant eux, son cartable sur le dos. Ilyès éclata de rire :
-05. Tout le monde rigola autour de lui. Sofiane ne répondit rien. Il baissa la tête et s'éloigna. Le soir, en rentrant chez lui, Ilyès passa devant la boulangerie du quartier. Sofiane était là, avec sa petite sœur Nour… qui portait des baskets toutes neuves. Nour sautillait :
-07. Sofiane haussa les épaules :
-09. Ilyès resta sans voix. Il repensa à ses rires du matin, et à la tête baissée de Sofiane. Le Prophète, paix et bénédictions sur lui, a dit : « Il suffit comme mal à quelqu'un de mépriser son frère musulman. » Le lendemain, dans la cour, Ilyès alla voir Sofiane devant tout le monde, le cœur battant :
-11. Un copain ricana encore. Ilyès le coupa :
-13. Sofiane releva la tête… et sourit. Et toi, tu t'es déjà moqué de quelqu'un… sans savoir ce qu'il vivait ? Le Coran répond : « Qu'un groupe ne se moque pas d'un autre groupe : ceux-ci sont peut-être meilleurs qu'eux. » Derrière des baskets abîmées, il y a parfois le plus grand cœur. Alors avant de rire de quelqu'un, demande-toi ce que tu ne vois pas. Peut-être qu'il est meilleur que toi. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
+Toute la classe a rigolé de ses baskets scotchées… et personne ne savait pourquoi il les portait.
+C'est une situation de tous les jours. Et ce scotch gris sur sa basket… attends de savoir pourquoi il est là.
+Lundi matin, dans la cour de l'école. Ilyès montrait fièrement ses baskets neuves à ses copains, quand Sofiane, le nouveau de la classe, passa devant eux, son cartable sur le dos. Ilyès éclata de rire :
+Tout le monde rigola autour de lui. Sofiane ne répondit rien. Il baissa la tête et s'éloigna. Le soir, en rentrant chez lui, Ilyès passa devant la boulangerie du quartier. Sofiane était là, avec sa petite sœur Nour… qui portait des baskets toutes neuves. Nour sautillait :
+Sofiane haussa les épaules :
+Ilyès resta sans voix. Il repensa à ses rires du matin, et à la tête baissée de Sofiane. Le Prophète, paix et bénédictions sur lui, a dit : « Il suffit comme mal à quelqu'un de mépriser son frère musulman. » Le lendemain, dans la cour, Ilyès alla voir Sofiane devant tout le monde, le cœur battant :
+Un copain ricana encore. Ilyès le coupa :
+Sofiane releva la tête… et sourit. Et toi, tu t'es déjà moqué de quelqu'un… sans savoir ce qu'il vivait ? Le Coran répond : « Qu'un groupe ne se moque pas d'un autre groupe : ceux-ci sont peut-être meilleurs qu'eux. » Derrière des baskets abîmées, il y a parfois le plus grand cœur. Alors avant de rire de quelqu'un, demande-toi ce que tu ne vois pas. Peut-être qu'il est meilleur que toi. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
 ```
 
 **ILYÈS** (à copier-coller)
 
 ```
-04. Eh, regardez ses baskets ! Elles tiennent avec du scotch !
-10. Hier, j'ai rigolé de tes baskets. C'était nul. Pardon.
-12. Arrête. C'est le gars le plus généreux que je connais.
+Eh, regardez ses baskets ! Elles tiennent avec du scotch !
+Hier, j'ai rigolé de tes baskets. C'était nul. Pardon.
+Arrête. C'est le gars le plus généreux que je connais.
 ```
 
 **NOUR** (à copier-coller)
 
 ```
-06. Regarde, Ilyès ! C'est mon frère qui me les a offertes !
+Regarde, Ilyès ! C'est mon frère qui me les a offertes !
 ```
 
 **SOFIANE** (à copier-coller)
 
 ```
-08. Maman pouvait en acheter qu'une paire. J'ai dit : pour Nour.
+Maman pouvait en acheter qu'une paire. J'ai dit : pour Nour.
 ```
 
 ### Texte intégral (à lire d'un trait)
