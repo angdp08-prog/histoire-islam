@@ -1,0 +1,161 @@
+{
+ "title": "Le mensonge — « Seize sur vingt ! »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "seize",
+  "six",
+  "famille",
+  "copie",
+  "pliée",
+  "cartable",
+  "finit",
+  "Adam",
+  "contrôle",
+  "maths",
+  "rouge",
+  "cacha",
+  "dîner",
+  "réfléchir",
+  "Bravo",
+  "Mamie",
+  "messages",
+  "Machallah",
+  "ventre",
+  "dormir",
+  "mentir",
+  "Prophète",
+  "vérité",
+  "bonté",
+  "mensonge",
+  "mal",
+  "déplia",
+  "tremblante",
+  "menti",
+  "silencieux",
+  "épaule",
+  "peine",
+  "fier",
+  "semaine",
+  "treize",
+  "frigo",
+  "travail",
+  "problèmes",
+  "Coran",
+  "véridiques",
+  "partout",
+  "libère",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a dit seize au lieu de six… et son père l'a annoncé à toute la famille.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et cette copie pliée en quatre au fond de son cartable… attends de voir où elle finit.",
+   "hold": 0.6
+  },
+  {
+   "id": "copy",
+   "text": "Mardi soir, Adam rentra de l'école avec son contrôle de maths : six sur vingt, entouré en rouge. Il plia la copie en quatre et la cacha tout au fond de son cartable.",
+   "hold": 0.6
+  },
+  {
+   "id": "lie",
+   "text": "Au dîner, son père lui demanda : « Alors, ce contrôle de maths ? » Adam répondit sans réfléchir : « Seize sur vingt ! » Son père se leva d'un bond : « Seize ? Bravo, mon fils ! »",
+   "hold": 0.6
+  },
+  {
+   "id": "phone",
+   "text": "Ravi, il appela Mamie, puis écrivit à toute la famille : « Adam a eu seize en maths ! » Les messages arrivaient : « Bravo ! », « Machallah ! » Adam sourit… mais son ventre se nouait.",
+   "hold": 0.6
+  },
+  {
+   "id": "night",
+   "text": "Cette nuit-là, il n'arrivait pas à dormir. Et si son père demandait à voir la copie ? Il faudrait encore mentir. Il se souvint de la parole du Prophète, paix et bénédictions sur lui : « La vérité mène à la bonté… et le mensonge mène au mal. »",
+   "hold": 0.6
+  },
+  {
+   "id": "confess",
+   "text": "Il se leva, prit la copie et alla au salon. Il la déplia devant son père, la voix tremblante : « Papa, j'ai menti. C'est pas seize. C'est six. »",
+   "hold": 1.4
+  },
+  {
+   "id": "peak",
+   "text": "Son père resta silencieux un long moment. Puis il posa la main sur son épaule : « Ton six me fait moins de peine que ton mensonge. Mais ce soir, tu m'as rendu fier. Merci de m'avoir dit la vérité. »",
+   "hold": 2.2
+  },
+  {
+   "id": "fridge",
+   "text": "Toute la semaine, ils révisèrent ensemble. Au contrôle suivant : treize sur vingt. Son père colla les deux copies sur le frigo, côte à côte : le six de la vérité, et le treize du travail.",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "Et toi, tu as déjà menti pour éviter les problèmes ? Le Coran dit : « Ô vous qui avez cru ! Craignez Allah, et soyez avec les véridiques. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Un mensonge te sauve cinq minutes… puis il te suit partout. La vérité fait peur cinq minutes… puis elle te libère.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "copy": 0.1,
+   "lie": 0.1,
+   "phone": 0.1,
+   "night": 0.1,
+   "confess": 0.1,
+   "peak": 0.1,
+   "fridge": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Adam": "A-dame",
+  "Machallah": "Mâ-châ-Allah",
+  "At-Tawba": "At-Tawba"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "copy": 0.55,
+  "lie": 0.55,
+  "phone": 0.6,
+  "night": 0.85,
+  "confess": 0.85,
+  "peak": 1.0,
+  "fridge": 0.9,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
