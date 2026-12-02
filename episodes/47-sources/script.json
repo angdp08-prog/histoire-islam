@@ -1,0 +1,161 @@
+{
+ "title": "Les douze sources",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "soif",
+  "désert",
+  "rocher",
+  "douze",
+  "sources",
+  "Al-Baqara",
+  "oignons",
+  "ciel",
+  "Moussa",
+  "ombre",
+  "nourriture",
+  "eau",
+  "nuage",
+  "manne",
+  "cailles",
+  "rosée",
+  "boire",
+  "bâton",
+  "frappa",
+  "jaillirent",
+  "fraîche",
+  "tribus",
+  "place",
+  "disputer",
+  "tribu",
+  "Mangez",
+  "buvez",
+  "désordre",
+  "jour",
+  "lassèrent",
+  "nourriture",
+  "légumes",
+  "concombres",
+  "l'ail",
+  "lentilles",
+  "échanger",
+  "meilleur",
+  "moins",
+  "ville",
+  "regardaient",
+  "plaindre",
+  "donné",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Tout un peuple avait soif, en plein désert… et d'un seul rocher, douze sources ont jailli.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-Baqara. Et pourtant, un jour, ce même peuple a préféré des oignons… à un repas venu du ciel.",
+   "hold": 0.6
+  },
+  {
+   "id": "desert",
+   "text": "Après la traversée de la mer, Moussa, paix sur lui, conduisit les fils d'Israël dans le désert. Selon les exégètes, il n'y avait là ni ombre, ni nourriture, ni eau, et le soleil brûlait.",
+   "hold": 0.8
+  },
+  {
+   "id": "cloud",
+   "text": "Allah dit : « Nous vous avons couverts de l'ombre du nuage, et fait descendre sur vous la manne et les cailles. » Selon les exégètes, la manne se posait chaque matin comme une rosée sucrée, et les cailles venaient d'elles-mêmes.",
+   "hold": 0.9
+  },
+  {
+   "id": "thirst",
+   "text": "Mais sous ce soleil, il leur fallait de l'eau, beaucoup d'eau. Le peuple vint trouver Moussa, et Moussa demanda à boire pour son peuple. Allah lui révéla : « Frappe le rocher avec ton bâton. »",
+   "hold": 0.9
+  },
+  {
+   "id": "springs",
+   "text": "Moussa leva son bâton, et frappa le rocher. Alors, de cette pierre sèche, jaillirent douze sources d'eau fraîche, en plein désert.",
+   "hold": 2.0
+  },
+  {
+   "id": "tribes",
+   "text": "Une source pour chacune des douze tribus, et chaque source à sa place. Personne n'avait à se disputer l'eau. Le Coran dit : « Chaque tribu sut où boire. »",
+   "hold": 1.2
+  },
+  {
+   "id": "blessing",
+   "text": "« Mangez et buvez de ce qu'Allah vous accorde, et ne semez pas le désordre sur la terre. » L'ombre, l'eau pure, un repas venu du ciel… jour après jour.",
+   "hold": 1.0
+  },
+  {
+   "id": "onions",
+   "text": "Mais avec le temps, ils se lassèrent. « Ô Moussa, nous ne supporterons plus une seule nourriture ! Demande à ton Seigneur des légumes, des concombres, de l'ail, des lentilles… et des oignons. »",
+   "hold": 1.2
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, qu'a répondu Moussa ? Le Coran le dit : « Voulez-vous échanger le meilleur contre le moins bon ? Descendez dans une ville, vous y trouverez ce que vous demandez. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Ils avaient l'ombre, l'eau pure et un repas venu du ciel… et ils ne regardaient que ce qu'ils n'avaient pas. Avant de te plaindre, regarde tout ce qu'Allah t'a déjà donné.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "desert": 0.4,
+   "cloud": 0.28,
+   "thirst": 0.36,
+   "springs": 0.3,
+   "tribes": 0.24,
+   "blessing": 0.24,
+   "onions": 0.26,
+   "question": 0.24,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Moussa": "Mous-sa",
+  "Al-Baqara": "Al-Ba-qa-ra",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "desert": 0.65,
+  "cloud": 0.7,
+  "thirst": 0.7,
+  "springs": 1.0,
+  "tribes": 0.85,
+  "blessing": 0.75,
+  "onions": 0.6,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
