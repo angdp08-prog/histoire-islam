@@ -1,0 +1,159 @@
+{
+ "title": "Rendre la monnaie — « Dix euros de trop »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "dix",
+  "trop",
+  "jamais",
+  "billet",
+  "rouge",
+  "attendait",
+  "Mamie",
+  "cinq",
+  "baguette",
+  "monnaie",
+  "boulangerie",
+  "queue",
+  "vendeuse",
+  "débordée",
+  "compter",
+  "quatre-vingts",
+  "trottoir",
+  "main",
+  "vitrine",
+  "paillettes",
+  "personne",
+  "retenait",
+  "Prophète",
+  "douter",
+  "demi-tour",
+  "porte",
+  "caisse",
+  "pâle",
+  "manque",
+  "premier",
+  "comptoir",
+  "sauver",
+  "Merci",
+  "serra",
+  "oublie",
+  "Coran",
+  "illicitement",
+  "biens",
+  "heureux",
+  "honnêteté",
+  "prix",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "La boulangère lui a rendu dix euros de trop… et personne ne l'aurait jamais su.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce billet rouge serré dans sa main… attends de savoir qui l'attendait vraiment.",
+   "hold": 0.6
+  },
+  {
+   "id": "errand",
+   "text": "Un soir, Mamie tendit un billet de cinq euros à Lina : « Une baguette, ma chérie. Et tu me rapportes la monnaie. » Lina prit le billet et fila à la boulangerie du coin.",
+   "hold": 0.6
+  },
+  {
+   "id": "shop",
+   "text": "Il y avait la queue, et une jeune vendeuse servait seule, débordée. Lina paya avec son billet de cinq. La vendeuse lui tendit la baguette, puis la monnaie, sans compter : trois euros quatre-vingts… et un billet de dix.",
+   "hold": 0.6
+  },
+  {
+   "id": "street",
+   "text": "Sur le trottoir, Lina ouvrit la main. Dix euros de trop ! Juste à côté, dans la vitrine, le carnet à paillettes dont elle rêvait. « Personne ne le saura », se dit-elle.",
+   "hold": 0.8
+  },
+  {
+   "id": "doubt",
+   "text": "Mais quelque chose la retenait. Mamie lui répétait souvent une parole du Prophète, paix et bénédictions sur lui : « Laisse ce qui te fait douter, pour ce qui ne te fait pas douter. »",
+   "hold": 0.8
+  },
+  {
+   "id": "back",
+   "text": "Lina fit demi-tour, le cœur battant, et poussa la porte. Derrière le comptoir, la vendeuse recomptait sa caisse, toute pâle : « Il me manque dix euros… C'est mon premier jour. »",
+   "hold": 1.2
+  },
+  {
+   "id": "peak",
+   "text": "Lina posa le billet sur le comptoir : « Vous m'en avez rendu trop. Il est à vous. » La vendeuse joignit les mains : « Tu viens de sauver ma journée. Merci ! »",
+   "hold": 2.2
+  },
+  {
+   "id": "home",
+   "text": "À la maison, Lina posa la baguette et raconta tout. Mamie la serra contre elle : « Le carnet, tu l'aurais oublié dans un mois. Mais ce que tu as fait ce soir, Allah ne l'oublie pas. »",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "Et toi, si on te rendait trop de monnaie… tu dirais quelque chose ? Le Coran dit : « Ne dévorez pas mutuellement et illicitement vos biens. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Ce qui n'est pas à toi ne te rendra jamais heureux. Dix euros, ce n'est pas grand-chose… mais ton honnêteté, elle, n'a pas de prix.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "errand": 0.1,
+   "shop": 0.1,
+   "street": 0.1,
+   "doubt": 0.1,
+   "back": 0.1,
+   "peak": 0.1,
+   "home": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Lina": "Li-na",
+  "Al-Baqara": "Al-Ba-qa-ra"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "errand": 0.55,
+  "shop": 0.55,
+  "street": 0.65,
+  "doubt": 0.85,
+  "back": 0.85,
+  "peak": 1.0,
+  "home": 0.9,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
