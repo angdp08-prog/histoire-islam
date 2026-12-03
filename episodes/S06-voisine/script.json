@@ -1,0 +1,166 @@
+{
+ "title": "Le voisin — « Tu peux m'aider ? »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "semblant",
+  "entendre",
+  "quatre-vingts",
+  "cadeau",
+  "sac",
+  "fleurs",
+  "cachait",
+  "Bilal",
+  "ascenseur",
+  "panne",
+  "Simone",
+  "cinquième",
+  "canne",
+  "aider",
+  "écouteurs",
+  "baissa",
+  "quatre",
+  "croisé",
+  "pauvre",
+  "rien",
+  "toc",
+  "marche",
+  "plus",
+  "rampe",
+  "trois",
+  "assise",
+  "souffle",
+  "Prophète",
+  "Jibril",
+  "voisin",
+  "hériter",
+  "dévala",
+  "Donnez",
+  "monte",
+  "porte",
+  "madeleines",
+  "toi",
+  "bonjour",
+  "Pardon",
+  "entendue",
+  "Coran",
+  "bonté",
+  "proche",
+  "lointain",
+  "inconnu",
+  "recommandé",
+  "enlever",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a fait semblant de ne pas entendre sa voisine de quatre-vingts ans… et au fond de son sac, il y avait un cadeau pour lui.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce sac à fleurs… attends de voir ce qu'il cachait.",
+   "hold": 0.6
+  },
+  {
+   "id": "lift",
+   "text": "Un mercredi, Bilal rentrait de l'école. Sur l'ascenseur, une affiche : « En panne ». Dans le hall, Madame Simone, sa voisine du cinquième, posait ses deux gros sacs de courses, appuyée sur sa canne.",
+   "hold": 0.6
+  },
+  {
+   "id": "ignore",
+   "text": "« Bilal, mon grand… tu peux m'aider ? » Il l'avait entendue, malgré ses écouteurs. Mais il baissa la tête et monta les marches quatre à quatre, comme s'il n'avait rien entendu.",
+   "hold": 0.8
+  },
+  {
+   "id": "home",
+   "text": "En haut, sa mère lui ouvrit : « Tu as croisé Madame Simone ? Avec l'ascenseur en panne, la pauvre… » Bilal ne répondit rien. Dans l'escalier, on entendait sa canne : toc… toc… marche après marche.",
+   "hold": 0.8
+  },
+  {
+   "id": "stop",
+   "text": "Puis, plus rien. Bilal se pencha par-dessus la rampe. Trois étages plus bas, Madame Simone était assise sur une marche, à bout de souffle, ses sacs à ses pieds.",
+   "hold": 1.2
+  },
+  {
+   "id": "hadith",
+   "text": "Il se rappela une parole du Prophète, paix et bénédictions sur lui : « Jibril n'a cessé de me recommander le voisin, au point que j'ai cru qu'il allait le faire hériter. »",
+   "hold": 1.0
+  },
+  {
+   "id": "run",
+   "text": "Bilal dévala l'escalier : « Donnez, Madame, je les monte ! » Il porta les deux sacs jusqu'au cinquième, et elle monta derrière lui, doucement.",
+   "hold": 0.8
+  },
+  {
+   "id": "peak",
+   "text": "Devant sa porte, elle sortit du sac à fleurs un paquet de madeleines : « Je les avais achetées pour toi. Tu me dis toujours bonjour. » Bilal baissa la tête : « Pardon, Madame… je vous avais entendue. »",
+   "hold": 1.8
+  },
+  {
+   "id": "question",
+   "text": "Et toi… tu as déjà fait semblant de ne pas voir quelqu'un qui avait besoin d'aide ? Le Coran dit : « Agissez avec bonté envers… le voisin proche et le voisin lointain. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Ton voisin, ce n'est pas un inconnu : Allah te l'a recommandé. Parfois, il suffit d'enlever ses écouteurs… et de dire : je vais vous aider.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "lift": 0.1,
+   "ignore": 0.1,
+   "home": 0.1,
+   "stop": 0.1,
+   "hadith": 0.1,
+   "run": 0.1,
+   "peak": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Bilal": "Bi-lal",
+  "Jibril": "Ji-bril",
+  "An-Nisa": "An-Ni-sa"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "lift": 0.55,
+  "ignore": 0.65,
+  "home": 0.75,
+  "stop": 0.85,
+  "hadith": 0.9,
+  "run": 0.85,
+  "peak": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
