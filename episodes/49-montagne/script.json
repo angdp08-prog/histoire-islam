@@ -1,0 +1,162 @@
+{
+ "title": "La montagne qui s'effondra",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "montagne",
+  "voir",
+  "effondrée",
+  "poussière",
+  "Al-A'raf",
+  "tablettes",
+  "toute chose",
+  "rendez-vous",
+  "trente",
+  "dix",
+  "Quarante",
+  "Harun",
+  "Remplace-moi",
+  "mont Tour",
+  "jeûnait",
+  "devancer",
+  "hâté",
+  "satisfait",
+  "parla",
+  "amour",
+  "montre-Toi",
+  "regarde",
+  "Tu ne Me verras pas",
+  "tient",
+  "manifesta",
+  "foudroyé",
+  "Gloire",
+  "reviens",
+  "premier",
+  "choisi",
+  "parole",
+  "exhortation",
+  "fermeté",
+  "Oui ou non",
+  "rayonnants",
+  "Leur Seigneur",
+  "pleine lune",
+  "Ici-bas",
+  "patiente",
+  "fidèle",
+  "rendez-vous",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Moussa a demandé à voir Allah… et la montagne, devant lui, s'est effondrée en poussière.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-A'raf. Et de ce rendez-vous, Moussa est redescendu avec, dans les mains, des tablettes où Allah avait écrit pour lui… « toute chose ».",
+   "hold": 0.6
+  },
+  {
+   "id": "rdv",
+   "text": "Après la traversée de la mer, Allah fixa à Moussa, paix sur lui, un rendez-vous de trente nuits, complétées par dix. Quarante nuits en tout. Il dit à son frère Harun : « Remplace-moi auprès de mon peuple, et agis en bien. »",
+   "hold": 0.8
+  },
+  {
+   "id": "nights",
+   "text": "Puis il monta seul vers le mont Tour. Selon les exégètes, il jeûnait. Et Allah lui demanda : « Qu'est-ce qui t'a fait devancer ton peuple ? » « Je me suis hâté vers Toi, Seigneur, pour que Tu sois satisfait. »",
+   "hold": 1.0
+  },
+  {
+   "id": "ask",
+   "text": "Au rendez-vous, son Seigneur lui parla. Alors Moussa, le cœur plein d'amour, demanda : « Seigneur, montre-Toi à moi, que je Te regarde ! »",
+   "hold": 1.2
+  },
+  {
+   "id": "answer",
+   "text": "Allah répondit : « Tu ne Me verras pas. Mais regarde la montagne. Si elle tient en place, alors tu Me verras. » Et Moussa tourna les yeux vers la montagne.",
+   "hold": 1.0
+  },
+  {
+   "id": "peak",
+   "text": "Et quand son Seigneur Se manifesta à la montagne, Il la réduisit en poussière. Et Moussa tomba, foudroyé, sans connaissance.",
+   "hold": 2.5
+  },
+  {
+   "id": "wake",
+   "text": "Quand il revint à lui, il dit : « Gloire à Toi ! Je reviens vers Toi, et je suis le premier des croyants. »",
+   "hold": 1.4
+  },
+  {
+   "id": "tablets",
+   "text": "Allah lui dit : « Ô Moussa, Je t'ai choisi par Mes messages et par Ma parole. » Et sur les Tablettes, Il écrivit pour lui une exhortation sur toute chose. « Prends-les avec fermeté. »",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "Alors… est-ce qu'on verra Allah un jour ? Oui ou non ? Le Coran répond : ce jour-là, des visages rayonnants regarderont leur Seigneur. Et le Prophète, paix et bénédictions sur lui, a dit : « Vous verrez votre Seigneur comme vous voyez la pleine lune. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Ici-bas, même une montagne n'a pas tenu. Mais celui qui patiente et reste fidèle… Le verra. Alors patiente : le plus beau des rendez-vous t'attend.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.34,
+   "promise": 0.24,
+   "rdv": 0.24,
+   "nights": 0.3,
+   "ask": 0.22,
+   "answer": 0.24,
+   "peak": 0.4,
+   "wake": 0.22,
+   "tablets": 0.24,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Moussa": "Mou-ssa",
+  "Harun": "Ha-roune",
+  "Al-A'raf": "Al-A-raf",
+  "Tour": "Tour",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.9,
+  "promise": 0.6,
+  "rdv": 0.6,
+  "nights": 0.75,
+  "ask": 0.85,
+  "answer": 0.8,
+  "peak": 1.0,
+  "wake": 0.85,
+  "tablets": 0.9,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
