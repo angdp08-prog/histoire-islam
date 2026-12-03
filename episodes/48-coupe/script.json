@@ -109,6 +109,7 @@
   }
  ],
  "voice_id": "nPczCjzI2devNBz1zQrb",
+ "voice_file": "voix_off.mp3",
  "model_id": "eleven_v3",
  "local_voice": "piper:fr_FR-miro-high",
  "local_speed": 1.12,
