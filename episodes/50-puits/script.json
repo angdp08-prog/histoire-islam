@@ -1,0 +1,158 @@
+{
+ "title": "Le puits de Madyan",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Égypte",
+  "seul",
+  "rien",
+  "ombre",
+  "toit",
+  "travail",
+  "épouse",
+  "Al-Qasas",
+  "huit",
+  "Madyan",
+  "tuer",
+  "nus",
+  "feuilles",
+  "bergers",
+  "femmes",
+  "vieillard",
+  "abreuva",
+  "dix",
+  "pierre",
+  "ombre",
+  "épuisé",
+  "faqîr",
+  "besoin",
+  "Aussitôt",
+  "pudeur",
+  "récompenser",
+  "peur",
+  "injustes",
+  "fort",
+  "confiance",
+  "famille",
+  "beau",
+  "Allah",
+  "Toi",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a fui l'Égypte, seul, affamé, sans rien… et quelques mots, à l'ombre d'un arbre, lui ont donné un toit, un travail et une épouse.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate Al-Qasas. Et ces mots, tu peux les dire toi aussi : huit mots arabes, que je vais te donner.",
+   "hold": 0.6
+  },
+  {
+   "id": "flight",
+   "text": "Moussa, paix sur lui, avait fui l'Égypte, où l'on voulait le tuer. Il marcha vers Madyan : « Peut-être mon Seigneur me guidera-t-Il sur le bon chemin. » Selon les exégètes, il marcha des jours, pieds nus, mangeant des feuilles.",
+   "hold": 0.8
+  },
+  {
+   "id": "well",
+   "text": "Au point d'eau de Madyan, une foule de bergers abreuvait ses bêtes. Et à l'écart, deux jeunes femmes retenaient leur troupeau. « Qu'avez-vous ? » « Nous n'abreuvons pas avant que les bergers ne repartent, et notre père est un vieillard très âgé. »",
+   "hold": 0.8
+  },
+  {
+   "id": "water",
+   "text": "Alors Moussa abreuva pour elles. Selon un récit cité par Ibn Kathir, il souleva seul la pierre du puits, que dix hommes soulevaient d'habitude. Puis, sans rien demander, il se retira à l'ombre.",
+   "hold": 1.0
+  },
+  {
+   "id": "dua",
+   "text": "Et là, épuisé, il dit ces huit mots : « Rabbi, innî limâ anzalta ilayya min khayrin faqîr. » Seigneur, j'ai grand besoin du bien que Tu feras descendre vers moi.",
+   "hold": 2.5
+  },
+  {
+   "id": "reply",
+   "text": "Aussitôt, l'une des deux revint vers lui, marchant avec pudeur : « Mon père t'invite, pour te récompenser d'avoir abreuvé pour nous. »",
+   "hold": 1.2
+  },
+  {
+   "id": "house",
+   "text": "Moussa raconta son histoire. Le vieil homme le rassura : « N'aie pas peur, tu as échappé aux gens injustes. » Sa fille dit : « Ô mon père, engage-le : le meilleur à engager, c'est le fort, le digne de confiance. »",
+   "hold": 1.0
+  },
+  {
+   "id": "contract",
+   "text": "Le père lui offrit d'épouser l'une de ses filles, contre huit années de travail : « Et si tu en fais dix, ce sera de ta part. » Arrivé sans rien, Moussa avait un toit, un travail et une famille.",
+   "hold": 1.4
+  },
+  {
+   "id": "question",
+   "text": "Alors, à ton avis : huit ans ou dix ans ? Selon Ibn Abbas, dans Al-Bukhari, il accomplit le terme le plus long et le plus beau : dix ans.",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Il a fait le bien sans rien attendre des gens… puis il a tout demandé à Allah. Quand tu n'as plus rien, dis-Lui : j'ai besoin de Toi.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "flight": 0.36,
+   "well": 0.24,
+   "water": 0.26,
+   "dua": 0.22,
+   "reply": 0.22,
+   "house": 0.18,
+   "contract": 0.2,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Moussa": "Mou-ssa",
+  "Madyan": "Mad-yane",
+  "Al-Qasas": "Al-Qa-sas",
+  "Ibn Kathir": "Ibn Ka-tir",
+  "Ibn Abbas": "Ibn A-bbas",
+  "Al-Bukhari": "Al-Bou-kha-ri",
+  "Rabbi, innî limâ anzalta ilayya min khayrin faqîr": "Rab-bi, in-ni li-ma an-zal-ta i-lay-ya min khay-rin fa-qir",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.9,
+  "promise": 0.6,
+  "flight": 0.7,
+  "well": 0.6,
+  "water": 0.75,
+  "dua": 1.0,
+  "reply": 0.8,
+  "house": 0.7,
+  "contract": 0.85,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
