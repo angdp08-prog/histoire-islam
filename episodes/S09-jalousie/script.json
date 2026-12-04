@@ -1,0 +1,165 @@
+{
+ "title": "La jalousie — « Pourquoi c'est toujours lui ? »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "jalouse",
+  "vélo",
+  "neuf",
+  "frère",
+  "cadeau",
+  "sonnette",
+  "dorée",
+  "guidon",
+  "rouge",
+  "samedi",
+  "Papa",
+  "ruban",
+  "bulletin",
+  "Ilyan",
+  "joie",
+  "dring",
+  "Hiba",
+  "vieux",
+  "bleu",
+  "rayé",
+  "moi",
+  "toujours",
+  "claqua",
+  "soir",
+  "marches",
+  "cœur",
+  "serrait",
+  "lui",
+  "lendemain",
+  "hall",
+  "net",
+  "brillait",
+  "papier",
+  "tournevis",
+  "enlevée",
+  "triste",
+  "contente",
+  "serra",
+  "Pardon",
+  "grand",
+  "côte",
+  "deux",
+  "toi",
+  "jaloux",
+  "Coran",
+  "convoitez",
+  "grâce",
+  "Prophète",
+  "dessous",
+  "bienfaits",
+  "envier",
+  "compte",
+  "donné",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Elle était jalouse du vélo neuf de son petit frère… et c'est lui qui lui a fait un cadeau.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et cette petite sonnette dorée, sur le guidon rouge… attends de voir où elle finit.",
+   "hold": 0.6
+  },
+  {
+   "id": "gift",
+   "text": "Un samedi, Papa rentra avec un vélo rouge tout neuf, un gros ruban sur le guidon : « Pour ton bulletin, Ilyan. Bravo, mon grand ! » Ilyan sauta de joie et fit sonner la sonnette : dring, dring !",
+   "hold": 0.7
+  },
+  {
+   "id": "jealous",
+   "text": "Hiba, elle, pensa à son vieux vélo bleu, tout rayé, qui grince à chaque tour de roue. « Et moi ? Moi aussi, j'ai bien travaillé ! Pourquoi c'est toujours lui ? » Et elle claqua la porte de sa chambre.",
+   "hold": 1.0
+  },
+  {
+   "id": "evening",
+   "text": "Le soir, assise sur les marches de l'immeuble, elle le regardait tourner dans la rue. Dring, dring… À chaque coup de sonnette, son cœur se serrait. Au fond d'elle, elle aurait voulu que ce vélo ne soit pas à lui.",
+   "hold": 1.0
+  },
+  {
+   "id": "morning",
+   "text": "Le lendemain matin, en descendant dans le hall, Hiba s'arrêta net. Sur le guidon de son vieux vélo bleu brillait… la petite sonnette dorée. Avec un papier plié : « Pour Hiba. »",
+   "hold": 1.2
+  },
+  {
+   "id": "peak",
+   "text": "Ilyan était derrière elle, un tournevis à la main : « Je l'ai enlevée du mien. T'étais triste… et moi, je préfère quand t'es contente. » Hiba s'agenouilla et le serra fort : « Pardon, Ilyan. Aujourd'hui, le plus grand, c'est toi. »",
+   "hold": 1.6
+  },
+  {
+   "id": "ride",
+   "text": "Ce soir-là, ils roulèrent côte à côte jusqu'au bout de la rue. Et c'est Hiba qui sonnait… pour deux.",
+   "hold": 1.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi… tu as déjà été jaloux de ce que quelqu'un d'autre avait ? Le Coran dit : « Ne convoitez pas ce qu'Allah a attribué aux uns d'entre vous plus qu'aux autres… Et demandez à Allah de Sa grâce. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Le Prophète, paix et bénédictions sur lui, a dit : « Regardez celui qui est en dessous de vous, et non celui qui est au-dessus de vous : c'est plus digne, pour ne pas mépriser les bienfaits d'Allah sur vous. » Alors avant d'envier quelqu'un, compte d'abord ce qu'Allah t'a déjà donné.",
+   "hold": 1.5
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "gift": 0.1,
+   "jealous": 0.1,
+   "evening": 0.1,
+   "morning": 0.1,
+   "peak": 0.1,
+   "ride": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Hiba": "I-ba",
+  "Ilyan": "I-li-anne",
+  "An-Nisa": "An-Nissâ"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "gift": 0.6,
+  "jealous": 0.7,
+  "evening": 0.8,
+  "morning": 0.85,
+  "peak": 1.0,
+  "ride": 0.9,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
