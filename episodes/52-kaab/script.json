@@ -1,0 +1,164 @@
+{
+ "title": "Ka'b et les cinquante jours de silence",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "cinquante",
+  "ville",
+  "parole",
+  "Allah",
+  "Coran",
+  "At-Tawba",
+  "lettre",
+  "feu",
+  "vraiment",
+  "Ka'b",
+  "Tabouk",
+  "dattes",
+  "demain",
+  "repoussait",
+  "partie",
+  "quatre-vingts",
+  "mensonges",
+  "vérité",
+  "excuse",
+  "vrai",
+  "interdit",
+  "saluait",
+  "personne",
+  "cousin",
+  "pleurant",
+  "Ghassan",
+  "épreuve",
+  "four",
+  "Quarante",
+  "étroite",
+  "refuge",
+  "cinquantième",
+  "Sal'",
+  "réjouis-toi",
+  "repentir",
+  "prosterné",
+  "toi",
+  "véridiques",
+  "mensonge",
+  "sauve",
+  "sauvé",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Pendant cinquante jours, toute une ville a refusé de lui adresser la parole… jusqu'à ce qu'Allah parle de lui dans le Coran.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate At-Tawba. Et c'est une simple lettre, jetée au feu, qui a montré qui il était vraiment.",
+   "hold": 0.6
+  },
+  {
+   "id": "heat",
+   "text": "Il s'appelait Ka'b ibn Malik, et son récit est rapporté par Al-Bukhari. Un été brûlant, le Prophète, paix et bénédictions sur lui, appela à partir pour Tabouk. Les dattes mûrissaient, et Ka'b se disait : « Je me préparerai demain. »",
+   "hold": 0.8
+  },
+  {
+   "id": "left",
+   "text": "Mais chaque jour, il repoussait. Et un matin, l'armée était partie sans lui. Au retour, plus de quatre-vingts hommes restés en arrière vinrent s'excuser… avec des mensonges.",
+   "hold": 0.9
+  },
+  {
+   "id": "truth",
+   "text": "Ka'b, lui, dit la vérité : « Je n'avais aucune excuse. Jamais je n'ai été aussi fort que ce jour-là. » Le Prophète dit : « Celui-là a dit vrai. Lève-toi, jusqu'à ce qu'Allah juge ton cas. »",
+   "hold": 1.0
+  },
+  {
+   "id": "silence",
+   "text": "Alors on interdit de leur parler, à lui et à deux autres. Ka'b saluait, personne ne répondait. Il escalada le mur du jardin de son cousin, qu'il aimait tant : pas un mot. Ka'b repartit en pleurant.",
+   "hold": 1.2
+  },
+  {
+   "id": "letter",
+   "text": "Un jour, au marché, un homme lui tendit une lettre du roi de Ghassan : « Ton compagnon t'a délaissé. Viens chez nous, nous te consolerons. » Ka'b dit : « Ça aussi, c'est une épreuve. » Et il la jeta dans le four.",
+   "hold": 1.2
+  },
+  {
+   "id": "narrow",
+   "text": "Quarante jours… puis cinquante. Le Coran le décrit : « La terre, toute vaste qu'elle soit, leur parut étroite. Et ils comprirent qu'il n'y a de refuge contre Allah qu'auprès de Lui. »",
+   "hold": 1.2
+  },
+  {
+   "id": "joy",
+   "text": "Le cinquantième matin, sur son toit, une voix cria du haut du mont Sal' : « Ô Ka'b ibn Malik, réjouis-toi ! » Allah avait accepté leur repentir. Ka'b tomba prosterné.",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Et toi, à sa place : une excuse inventée… ou la vérité ? Allah dit, juste après : « Ô vous qui croyez, craignez Allah, et soyez avec les véridiques. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Un mensonge peut t'arranger un jour. Mais c'est la vérité qui sauve. Ka'b l'a dit lui-même : « Allah m'a sauvé par la vérité. »",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "heat": 0.3,
+   "left": 0.34,
+   "truth": 0.18,
+   "silence": 0.3,
+   "letter": 0.22,
+   "narrow": 0.38,
+   "joy": 0.26,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Ka'b ibn Malik": "Kaab ibn Ma-lik (petit arrêt sur le « ' »)",
+  "At-Tawba": "At-Taw-ba",
+  "Tabouk": "Ta-bouk",
+  "Ghassan": "Ghas-sane (gh = r grasseyé)",
+  "Sal'": "Sal (petit arrêt à la fin)",
+  "Al-Bukhari": "Al-Bou-kha-ri",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "heat": 0.55,
+  "left": 0.65,
+  "truth": 0.7,
+  "silence": 0.85,
+  "letter": 0.7,
+  "narrow": 0.9,
+  "joy": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
