@@ -1,0 +1,153 @@
+{
+ "title": "Le jugement de la vigne",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "moutons",
+  "nuit",
+  "jugements",
+  "père",
+  "fils",
+  "Al-Anbiya",
+  "lait",
+  "vigne",
+  "grappes",
+  "dévastée",
+  "Dawud",
+  "propriétaire",
+  "témoin",
+  "Soulayman",
+  "onze",
+  "mieux",
+  "laine",
+  "agneaux",
+  "berger",
+  "rien",
+  "adopta",
+  "saison",
+  "raison",
+  "comprendre",
+  "sagesse",
+  "science",
+  "deux",
+  "récompenses",
+  "âge",
+  "jeunes",
+  "reconnaître",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Des moutons ont tout dévoré dans un champ, en une seule nuit… et deux prophètes, un père et son fils, ont rendu deux jugements différents.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate Al-Anbiya. Et le jugement du fils tenait dans un simple bol de lait.",
+   "hold": 0.6
+  },
+  {
+   "id": "vine",
+   "text": "Selon les exégètes, ce champ était une vigne. Ses grappes étaient sorties, lourdes et mûres, et son propriétaire attendait la récolte.",
+   "hold": 0.8
+  },
+  {
+   "id": "night",
+   "text": "Mais une nuit, dit le Coran, les moutons d'un autre peuple y entrèrent pour paître. Au matin, la vigne était dévastée : plus de feuilles, plus une seule grappe.",
+   "hold": 1.0
+  },
+  {
+   "id": "court",
+   "text": "Le propriétaire et le berger vinrent devant Dawud, paix sur lui, roi et prophète. Selon les exégètes, il jugea : « Les moutons iront au propriétaire de la vigne, pour réparer sa perte. »",
+   "hold": 0.8
+  },
+  {
+   "id": "son",
+   "text": "Le Coran dit : « Nous étions témoin de leur jugement. » Car son fils Soulayman, encore jeune, onze ans selon certains récits, dit avec respect : « Il y a mieux, ô prophète d'Allah. »",
+   "hold": 1.0
+  },
+  {
+   "id": "milk",
+   "text": "« Que le propriétaire garde les moutons, et profite de leur lait, de leur laine et de leurs agneaux. Et que le berger soigne la vigne, jusqu'à ce qu'elle redevienne comme avant. Puis chacun reprendra son bien. »",
+   "hold": 1.2
+  },
+  {
+   "id": "regrow",
+   "text": "Personne ne perdait rien : le propriétaire vivait du troupeau, et le berger retrouverait ses bêtes. Selon les récits, Dawud adopta le jugement de son fils. Et saison après saison, la vigne retrouva ses grappes.",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Alors, à ton avis : qui avait raison, le père ou le fils ? Allah dit : « Nous l'avons fait comprendre à Soulayman. Et à chacun, Nous avons donné la sagesse et la science. »",
+   "hold": 1.2
+  },
+  {
+   "id": "hadith",
+   "text": "Et le Prophète, paix et bénédictions sur lui, a dit, selon Al-Bukhari et Muslim : le juge qui cherche la vérité et tombe juste a deux récompenses. S'il se trompe, il en a une.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "La sagesse n'a pas d'âge. Écoute ceux qui sont plus jeunes que toi… et quand quelqu'un trouve mieux que toi, sois assez grand pour le reconnaître, comme Dawud.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "vine": 0.22,
+   "night": 0.36,
+   "court": 0.16,
+   "son": 0.16,
+   "milk": 0.2,
+   "regrow": 0.24,
+   "question": 0.22,
+   "hadith": 0.2,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Al-Anbiya": "Al-An-bi-ya",
+  "Dawud": "Da-woud",
+  "Soulayman": "Sou-lay-mane",
+  "Al-Bukhari": "Al-Bou-kha-ri",
+  "Muslim": "Mous-lim",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.9,
+  "promise": 0.6,
+  "vine": 0.65,
+  "night": 0.7,
+  "court": 0.6,
+  "son": 0.75,
+  "milk": 0.8,
+  "regrow": 1.0,
+  "question": 0.75,
+  "hadith": 0.85,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
