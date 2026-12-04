@@ -1,0 +1,163 @@
+{
+ "title": "La médisance — « Elle copie tout sur moi »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "mal",
+  "meilleure",
+  "amie",
+  "dos",
+  "lendemain",
+  "défendue",
+  "bracelet",
+  "rouge",
+  "poignet",
+  "même",
+  "Sara",
+  "lit",
+  "filles",
+  "Kenza",
+  "Maya",
+  "déléguée",
+  "hésita",
+  "Grave",
+  "copie",
+  "rires",
+  "jamais",
+  "devant",
+  "cour",
+  "platane",
+  "maligne",
+  "Stop",
+  "quand",
+  "reconnut",
+  "gorge",
+  "contraire",
+  "défendait",
+  "effaça",
+  "Pardon",
+  "silencieuse",
+  "main",
+  "face",
+  "bracelets",
+  "touchèrent",
+  "toi",
+  "Coran",
+  "médisez",
+  "chair",
+  "frère",
+  "mort",
+  "horreur",
+  "Prophète",
+  "médisance",
+  "déteste",
+  "vrai",
+  "écrire",
+  "dirais",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Elle a dit du mal de sa meilleure amie dans son dos… et le lendemain, c'est cette amie qui l'a défendue.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce petit bracelet rouge, noué à son poignet… attends de voir qui porte le même.",
+   "hold": 0.6
+  },
+  {
+   "id": "group",
+   "text": "Un soir, assise sur son lit, Sara discutait sur le groupe « Les filles ». Kenza écrivit : « Maya se la raconte trop depuis qu'elle est déléguée, non ? »",
+   "hold": 0.7
+  },
+  {
+   "id": "reply",
+   "text": "Sara hésita… puis elle tapa : « Grave ! Et en plus, elle copie tout sur moi. » Les rires arrivèrent un par un. Sara rit aussi… mais jamais elle ne l'aurait dit devant Maya.",
+   "hold": 1.0
+  },
+  {
+   "id": "yard",
+   "text": "Le lendemain matin, dans la cour, Sara arriva un peu en retard. Derrière le platane, elle entendit Kenza : « Et Sara, franchement, elle se croit plus maligne que tout le monde… »",
+   "hold": 0.8
+  },
+  {
+   "id": "defend",
+   "text": "Maya leva la main : « Stop. Sara, c'est ma meilleure amie. On ne parle pas d'elle quand elle n'est pas là. » Et à son poignet, Sara reconnut… le même bracelet rouge.",
+   "hold": 1.4
+  },
+  {
+   "id": "shame",
+   "text": "Derrière l'arbre, Sara sentit sa gorge se serrer. Hier soir, c'est elle qui parlait de Maya… et Maya, elle, la défendait. Elle ouvrit le groupe et effaça son message.",
+   "hold": 1.0
+  },
+  {
+   "id": "peak",
+   "text": "Elle s'avança : « Maya… hier, j'ai dit du mal de toi sur le groupe. Pardon. » Maya resta silencieuse… puis elle prit sa main : « Merci de me l'avoir dit en face. » Et les deux bracelets rouges se touchèrent.",
+   "hold": 1.4
+  },
+  {
+   "id": "question",
+   "text": "Et toi… tu as déjà écrit sur quelqu'un ce que tu n'oserais jamais lui dire en face ? Le Coran dit : « Ne médisez pas les uns des autres. L'un de vous aimerait-il manger la chair de son frère mort ? Vous en auriez horreur. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Le Prophète, paix et bénédictions sur lui, a dit que la médisance, c'est parler de ton frère d'une manière qu'il déteste… même si c'est vrai. Alors, avant d'écrire sur quelqu'un, demande-toi : est-ce que je le dirais devant lui ?",
+   "hold": 1.5
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "group": 0.1,
+   "reply": 0.1,
+   "yard": 0.1,
+   "defend": 0.1,
+   "shame": 0.1,
+   "peak": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Kenza": "Kène-za",
+  "Maya": "Ma-ya",
+  "Al-Hujurat": "Al-Houjourâte"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "group": 0.55,
+  "reply": 0.6,
+  "yard": 0.65,
+  "defend": 0.9,
+  "shame": 0.85,
+  "peak": 1.0,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
