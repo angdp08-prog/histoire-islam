@@ -12426,11 +12426,11 @@ function hero52(c, T, o = {}) { lane52(c, T, NX52(HERO52, { walkers: WALK52, fgW
 function hookTexts52(c, a) { if (a <= 0) return; quote2(c, '50 JOURS', 'SANS UN SEUL MOT', a, 260, 104, 70); seriesTag52(c, a); }
 
 // ---------- episode 52 scenes
-const DAYR52 = { sky: 'day', sunA: 0.8, sunX: 760, sunY: 620, lush: 1 };
+const DAYR52 = { sky: 'day', sunA: 0.8, sunA: 0, sunX: 820, sunY: 900, lush: 1 };
 const GOLDR52 = { sky: 'gold', sunA: 0.85, sunX: 860, sunY: 1000, lush: 1 };
 const NIGHTR52 = { sky: 'night', night: 1, moon: { x: 820, y: 520, r: 38, ph: 0.75 }, lamps: 1, lush: 0.5 };
 const DAWNR52 = { sky: 'dawn', sunA: 0.45, sunX: 900, sunY: 1200, haze: '#f0c8b0', lush: 0.6 };
-const LANEG52 = { sky: 'gold', sunA: 0.6, sunX: 250, sunY: 1050 };
+const LANEG52 = { sky: 'gold', sunA: 0, sunX: 250, sunY: 1050 };
 // the lane: Ka'b and the people who no longer answer him
 function laneKab52(T, o = {}) { return NX52(LANEG52, { walkers: WALK52, fgWalkers: FGW52, kab: { x: 540, y: 1700, dir: 1 } }, o); }
 const SCENES = {
@@ -12478,7 +12478,7 @@ const SCENES = {
       const tKa = at('heat', "ka'b", 0, 1.2), tRe = at('heat', 'recit', 0, 2.8), tBu = at('heat', 'al-bukhari', 0, 4.3), tEt = at('heat', 'ete', 0, 5.6), tBr = at('heat', 'brulant', 0, 5.8), tPr = at('heat', 'prophete', 0, 6.8),
         tAp = at('heat', 'appela', 1, 9.7), tTa = at('heat', 'tabouk', 0, 11.0), tDa = at('heat', 'dattes', 0, 12.1), tMu = at('heat', 'murissaient', 0, 12.6), tKa2 = at('heat', "ka'b", 1, 13.8), tDe = at('heat', 'demain', 0, 16.4);
       shots(c, t, [
-        [0, (cc, q) => lane52(cc, t, laneKab52(t, { z: lerp(1.7, 1.78, ease(seg(q, 0, tEt))), cx: 540, cy: 1400, sky: 'day', sunA: 0.6, sunX: 760, sunY: 700, greet: undefined }))],
+        [0, (cc, q) => lane52(cc, t, laneKab52(t, { z: lerp(1.7, 1.78, ease(seg(q, 0, tEt))), cx: 540, cy: 1400, sky: 'day', sunA: 0.6, sunA: 0, sunX: 820, sunY: 900, greet: undefined }))],
         [tEt - 0.3, (cc, q) => medina52(cc, t, NX52(DAYR52, { z: lerp(1.0, 1.07, ease(seg(q, 0, tAp - tEt))), cx: 540, cy: 1300, heat: 1, kab: { x: 470, y: 1730, dir: 1 } }))],
         [tAp - 0.3, (cc, q) => medina52(cc, t, NX52(DAYR52, { z: lerp(1.25, 1.32, ease(seg(q, 0, tDa - tAp))), cx: 980, cy: 1260, heat: 1, kab: { x: 470, y: 1730, dir: 1 }, dim: 0.25 }))],
         [tDa - 0.3, (cc, q) => medina52(cc, t, NX52(DAYR52, { z: lerp(2.9, 3.0, ease(seg(q, 0, tKa2 - tDa))), cx: lerp(240, 280, seg(q, 0, tKa2 - tDa)), cy: 1330, heat: 0.6 }))],
@@ -12502,10 +12502,10 @@ const SCENES = {
         tQu = at('left', 'quatre-vingts', 0, 7.6), tEx = at('left', "s'excuser", 0, 10.6), tMe = at('left', 'mensonges', 0, 12.3);
       const days = seg(t, 0, tMa);
       shots(c, t, [
-        [0, (cc, q) => medina52(cc, t, NX52({ sky: days < 0.5 ? 'day' : 'gold', to: days < 0.5 ? 'gold' : 'dusk', k: frac52(days * 2), sunA: 0.8, sunX: lerp(800, 160, frac52(days * 2)), sunY: 700 + 300 * frac52(days * 2), lush: 1 },
+        [0, (cc, q) => medina52(cc, t, NX52({ sky: days < 0.5 ? 'day' : 'gold', to: days < 0.5 ? 'gold' : 'dusk', k: frac52(days * 2), sunA: 0, sunX: lerp(800, 160, frac52(days * 2)), sunY: 900 + 200 * frac52(days * 2), lush: 1 },
           { z: lerp(1.6, 1.66, ease(seg(q, 0, tMa))), cx: 760, cy: 1500, shade: true, mat: false, kab: { x: 800, y: 1690, pose: 'sit', dir: -1 } }))],
         [tMa - 0.3, (cc, q) => medina52(cc, t, NX52(DAWNR52, { z: lerp(1.0, 1.1, ease(seg(q, 0, tRt - tMa))), cx: lerp(640, 760, seg(q, 0, tRt - tMa)), cy: 1300, army: 0.35 + 0.55 * seg(t, tMa - 0.3, tRt + 0.3), kab: { x: 470, y: 1730, dir: 1, reach: 0.5 * ramp(t, tSa - 0.4, 0.6) } }))],
-        [tRt - 0.3, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(1.25, 1.32, ease(seg(q, 0, tEx - tRt))), cx: 540, cy: 1380, sky: 'day', sunX: 800, sunY: 700,
+        [tRt - 0.3, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(1.25, 1.32, ease(seg(q, 0, tEx - tRt))), cx: 540, cy: 1380, sky: 'day', sunA: 0, sunX: 820, sunY: 900,
           walkers: [0, 1, 2, 3, 4, 5, 6].map(i => ({ who: MED52[i % MED52.length], x0: -350 - i * 130, x1: 1500 - i * 130, y: [1560, 1600, 1640, 1580, 1680, 1620, 1700][i], v: 40, ph: 0.3 })) }))],
         [tEx - 0.3, (cc, q) => mosque52(cc, t, { z: lerp(1.15, 1.22, ease(seg(q, 0, d - tEx))), cx: 640, cy: 1280, group: { reach: 0.7, armUp: 0.5 }, seated: true })],
       ]);
@@ -12573,10 +12573,10 @@ const SCENES = {
         tDe = at('letter', 'delaisse', 0, 6.8), tVi = at('letter', 'viens', 0, 7.8), tCn = at('letter', 'consolerons', 0, 9.5), tKa = at('letter', "ka'b", 0, 11.2), tEp = at('letter', 'epreuve', 0, 13.8), tJe = at('letter', 'jeta', 0, 15.8), tFo = at('letter', 'four', 0, 16.7);
       const dd = Math.min(Math.max(0, t) * 45, 140);
       shots(c, t, [
-        [0, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(1.3, 1.36, ease(seg(q, 0, tTe))), cx: 600, cy: 1400, sky: 'day', sunX: 760, sunY: 700, market: true, camelX: 1100,
+        [0, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(1.3, 1.36, ease(seg(q, 0, tTe))), cx: 600, cy: 1400, sky: 'day', sunA: 0, sunX: 820, sunY: 900, market: true, camelX: 1100,
           people: [[NAB52, { x: 840, y: 1660, dir: -1, reach: 0.6 * ramp(t, tTe - 0.4, 0.5) }]], kab: { x: 400 + dd, y: 1690, dir: 1, walk: dd < 140 ? stepOf(dd, hL52(1690)) : null }, walkers: WALK52.slice(0, 2) }))],
         [tTe - 0.3, (cc, q) => letterClose52(cc, t, { z: lerp(1.0, 1.05, ease(seg(q, 0, tKa - tTe))), give: ramp(t, tTe, 0.9), open: ramp(t, tLe + 0.4, 0.8), glow: 0.4 })],
-        [tKa - 0.3, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(2.0, 2.06, ease(seg(q, 0, tJe - tKa))), cx: 560, cy: 1440, sky: 'day', sunX: 760, sunY: 700, market: true, camelX: 1100,
+        [tKa - 0.3, (cc, q) => lane52(cc, t, NX52(LANEG52, { z: lerp(2.0, 2.06, ease(seg(q, 0, tJe - tKa))), cx: 560, cy: 1440, sky: 'day', sunA: 0, sunX: 820, sunY: 900, market: true, camelX: 1100,
           people: [[NAB52, { x: 840, y: 1660, dir: -1 }]], kab: { x: 540, y: 1690, dir: 1, reach: 0.3 }, fg: false }))],
         [tJe - 0.3, (cc, q) => tannur52(cc, t, { z: lerp(1.0, 1.08, ease(seg(q, 0, d - tJe))), hand: 1, drop: seg(t, tJe - 0.1, tFo + 0.3), burn: seg(t, tFo + 0.2, d + 0.6), ash: ramp(t, tFo + 0.8, 0.8) })],
       ]);
