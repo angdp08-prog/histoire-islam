@@ -1,0 +1,193 @@
+{
+ "title": "Pharaon et la mer",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "mer",
+  "refermée",
+  "Pharaon",
+  "souffle",
+  "crois",
+  "Yunus",
+  "corps",
+  "nuit",
+  "poursuivis",
+  "noir",
+  "Égypte",
+  "soldats",
+  "petite",
+  "soleil",
+  "rattrapa",
+  "devant",
+  "derrière",
+  "rattrapés",
+  "jamais",
+  "Seigneur",
+  "guider",
+  "frappe",
+  "bâton",
+  "fendit",
+  "montagne",
+  "douze",
+  "sec",
+  "ouverte",
+  "noyée",
+  "élança",
+  "referma",
+  "noyant",
+  "Israël",
+  "maintenant",
+  "désobéissais",
+  "aujourd'hui",
+  "sauver",
+  "signe",
+  "rivage",
+  "mort",
+  "pourquoi",
+  "acceptée",
+  "repentir",
+  "agonise",
+  "vagues",
+  "attends",
+  "respires",
+  "ouverte…",
+  "toujours",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "La mer s'est refermée sur Pharaon… et, à son dernier souffle, il a dit : « Je crois ! »",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate Yunus. Et ce qu'Allah a décidé ensuite pour son corps… personne ne s'y attendait.",
+   "hold": 0.6
+  },
+  {
+   "id": "night",
+   "text": "Allah révéla à Moussa : « Pars de nuit avec Mes serviteurs : vous serez poursuivis. » Alors, dans le noir, tout un peuple quitta l'Égypte.",
+   "hold": 0.8
+  },
+  {
+   "id": "army",
+   "text": "Pharaon rassembla ses soldats de toutes les villes : « Ce n'est qu'une petite bande ! » Et au lever du soleil, son armée les rattrapa.",
+   "hold": 0.8
+  },
+  {
+   "id": "trapped",
+   "text": "Devant eux, la mer. Derrière eux, l'armée. Les gens de Moussa crièrent : « Nous sommes rattrapés ! » Il répondit : « Jamais ! Mon Seigneur est avec moi, Il va me guider. »",
+   "hold": 1.0
+  },
+  {
+   "id": "split",
+   "text": "Allah lui révéla : « Frappe la mer avec ton bâton. » Elle se fendit, et chaque partie était comme une immense montagne. Selon les exégètes, douze chemins s'ouvrirent, un pour chaque tribu.",
+   "hold": 1.4
+  },
+  {
+   "id": "cross",
+   "text": "Ils traversèrent à pied sec, sans crainte d'être rattrapés ni de se noyer. Puis Allah dit à Moussa : « Laisse la mer ouverte. Ils sont une armée qui sera noyée. »",
+   "hold": 0.9
+  },
+  {
+   "id": "drown",
+   "text": "Pharaon s'élança derrière eux avec toute son armée. Alors, la mer se referma. Et en se noyant, il dit : « Je crois qu'il n'y a de dieu que Celui en qui croient les fils d'Israël. »",
+   "hold": 1.4
+  },
+  {
+   "id": "reply",
+   "text": "Il lui fut répondu : « Maintenant ? Alors qu'avant, tu désobéissais, et que tu semais la corruption ? »",
+   "hold": 2.0
+  },
+  {
+   "id": "body",
+   "text": "« Aujourd'hui, Nous allons sauver ton corps, pour que tu sois un signe pour ceux qui viendront après toi. » Selon les exégètes, la mer le rejeta sur le rivage, et les fils d'Israël virent qu'il était bien mort.",
+   "hold": 1.8
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, pourquoi sa foi n'a-t-elle pas été acceptée ? Le Prophète, paix et bénédictions sur lui, a dit : « Allah accepte le repentir de Son serviteur, tant qu'il n'agonise pas. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Pharaon a attendu les vagues pour croire. Toi, n'attends pas : tant que tu respires, la porte du retour vers Allah est ouverte… mais pas pour toujours.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.32,
+   "promise": 0.22,
+   "night": 0.24,
+   "army": 0.3,
+   "trapped": 0.34,
+   "split": 0.38,
+   "cross": 0.3,
+   "drown": 0.4,
+   "reply": 0.3,
+   "body": 0.24,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  },
+  "sea": {
+   "hook": 0.5,
+   "promise": 0.3,
+   "night": 0.0,
+   "army": 0.0,
+   "trapped": 0.45,
+   "split": 0.6,
+   "cross": 0.55,
+   "drown": 0.7,
+   "reply": 0.5,
+   "body": 0.45,
+   "question": 0.25,
+   "lesson": 0.4,
+   "cta": 0.3,
+   "outro": 0.3
+  }
+ },
+ "pron": {
+  "Pharaon": "Pha-ra-on",
+  "Moussa": "Mous-sa",
+  "Yunus": "You-nous (sourate Younous)",
+  "Israël": "Is-ra-ël",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "night": 0.6,
+  "army": 0.7,
+  "trapped": 0.8,
+  "split": 0.95,
+  "cross": 0.8,
+  "drown": 0.95,
+  "reply": 1.0,
+  "body": 1.0,
+  "question": 0.7,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
