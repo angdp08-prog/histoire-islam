@@ -1,0 +1,184 @@
+{
+ "title": "La grotte de Thawr",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "ennemis",
+  "entrée",
+  "grotte",
+  "pas",
+  "vus",
+  "At-Tawba",
+  "noir",
+  "cinq",
+  "toujours",
+  "complotaient",
+  "emprisonner",
+  "tuer",
+  "bannir",
+  "stratèges",
+  "encerclent",
+  "'Ali",
+  "vert",
+  "voient",
+  "Abou",
+  "sud",
+  "Thawr",
+  "trois",
+  "lait",
+  "effacent",
+  "traces",
+  "cent",
+  "chamelles",
+  "pisteurs",
+  "pieds",
+  "verrait",
+  "tahzan",
+  "ma'anâ",
+  "triste",
+  "avec",
+  "sérénité",
+  "invisibles",
+  "baissé",
+  "guide",
+  "Médine",
+  "joie",
+  "combien",
+  "deux",
+  "troisième",
+  "préparé",
+  "remis",
+  "part",
+  "peur",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Leurs ennemis se tenaient juste devant l'entrée de la grotte… et ils ne les ont pas vus.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate At-Tawba. Et là, dans le noir, le Prophète, paix et bénédictions sur lui, a murmuré cinq mots qu'Allah a gardés pour toujours.",
+   "hold": 0.6
+  },
+  {
+   "id": "plot",
+   "text": "À La Mecque, ses ennemis se réunissent en secret. Le Coran le dit : « Ils complotaient pour t'emprisonner, te tuer ou te bannir. Ils complotaient, et Allah déjouait leur complot. Allah est le meilleur des stratèges. »",
+   "hold": 0.8
+  },
+  {
+   "id": "night",
+   "text": "Cette nuit-là, des hommes encerclent sa maison. Selon les récits, 'Ali dort dans son lit, sous son manteau vert… et le Prophète sort, sans qu'ils le voient.",
+   "hold": 0.9
+  },
+  {
+   "id": "south",
+   "text": "Avec son compagnon Abou Bakr, il part vers le sud, à l'opposé de Médine, et se cache dans une grotte, tout en haut du mont Thawr.",
+   "hold": 0.8
+  },
+  {
+   "id": "sheep",
+   "text": "Ils y restent trois nuits. Chaque soir, un berger leur apporte du lait, et, selon les récits, ses brebis effacent leurs traces.",
+   "hold": 0.9
+  },
+  {
+   "id": "trackers",
+   "text": "Quraysh promet cent chamelles pour chacun d'eux. Les pisteurs fouillent les montagnes… et remontent jusqu'à la grotte.",
+   "hold": 0.9
+  },
+  {
+   "id": "feet",
+   "text": "Abou Bakr lève la tête… et voit leurs pieds. Il murmure : « Ô Messager d'Allah, si l'un d'eux regardait à ses pieds, il nous verrait. »",
+   "hold": 1.8
+  },
+  {
+   "id": "words",
+   "text": "Et le Prophète lui répond par ces cinq mots, gardés dans le Coran : « Lâ tahzan, inna Llâha ma'anâ. » Ne sois pas triste, Allah est avec nous.",
+   "hold": 2.2
+  },
+  {
+   "id": "sakina",
+   "text": "Allah fit descendre sur lui Sa sérénité, et le soutint par des soldats invisibles. Et les pisteurs repartent… sans avoir baissé les yeux.",
+   "hold": 1.4
+  },
+  {
+   "id": "medina",
+   "text": "Le troisième matin, le guide arrive avec deux chamelles. Et à Médine, tout un peuple, qui l'attendait chaque matin, crie de joie.",
+   "hold": 1.2
+  },
+  {
+   "id": "question",
+   "text": "Alors, dis-moi : dans cette grotte, ils étaient combien ? Deux… ou trois ? Le Prophète a répondu : « Que penses-tu de deux, dont Allah est le troisième ? »",
+   "hold": 1.4
+  },
+  {
+   "id": "lesson",
+   "text": "Ils avaient tout préparé : le guide, la grotte, les traces. Puis ils s'en sont remis à Allah. Fais ta part… et quand tu as peur, dis-toi : Allah est avec nous.",
+   "hold": 2.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.26,
+   "plot": 0.24,
+   "night": 0.3,
+   "south": 0.32,
+   "sheep": 0.26,
+   "trackers": 0.34,
+   "feet": 0.36,
+   "words": 0.2,
+   "sakina": 0.22,
+   "medina": 0.26,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Thawr": "Tha-our (th anglais doux, comme « think »)",
+  "At-Tawba": "At-Taw-ba",
+  "Abou Bakr": "A-bou Bakr",
+  "'Ali": "Ali (petit arrêt au début)",
+  "Quraysh": "Qou-raych",
+  "Lâ tahzan, inna Llâha ma'anâ": "Lâ tah-zane, in-na Llâ-ha ma-'a-nâ",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "plot": 0.6,
+  "night": 0.7,
+  "south": 0.65,
+  "sheep": 0.6,
+  "trackers": 0.75,
+  "feet": 0.9,
+  "words": 1.0,
+  "sakina": 0.9,
+  "medina": 0.85,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
