@@ -1,0 +1,168 @@
+{
+ "title": "Le gaspillage — « Beurk, j'aime pas les légumes ! »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "assiette",
+  "pleine",
+  "poubelle",
+  "lendemain",
+  "grand-mère",
+  "jeter",
+  "baguette",
+  "sec",
+  "devenir",
+  "Mamie",
+  "Nassim",
+  "couscous",
+  "sept",
+  "légumes",
+  "Beurk",
+  "repousse",
+  "pédale",
+  "glisse",
+  "caillou",
+  "Attends",
+  "vu",
+  "crie",
+  "doucement",
+  "serre",
+  "village",
+  "seul",
+  "pain",
+  "journée",
+  "morceaux",
+  "rien",
+  "Pardon",
+  "secret",
+  "cannelle",
+  "poêle",
+  "perdu",
+  "doré",
+  "hier",
+  "miette",
+  "petite",
+  "finit",
+  "toi",
+  "jeté",
+  "Coran",
+  "excès",
+  "Prophète",
+  "bouchée",
+  "ramasse",
+  "bénédiction",
+  "cadeau",
+  "manger",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il a vidé son assiette pleine dans la poubelle… et le lendemain, sa grand-mère lui a servi ce qu'il voulait jeter.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce bout de baguette sec, oublié sur le comptoir… attends de voir ce qu'il va devenir.",
+   "hold": 0.6
+  },
+  {
+   "id": "dinner",
+   "text": "Ce soir-là, Mamie garde Nassim. Elle a cuisiné tout l'après-midi : un couscous aux sept légumes. Nassim goûte une bouchée et repousse l'assiette : « Beurk, j'aime pas les légumes. »",
+   "hold": 0.7
+  },
+  {
+   "id": "bin",
+   "text": "Dès que Mamie tourne le dos, il appuie sur la pédale de la poubelle et penche son assiette. Tout glisse dedans. Puis il attrape le bout de pain sec : « Et ça aussi, c'est dur comme un caillou ! »",
+   "hold": 0.9
+  },
+  {
+   "id": "mamie",
+   "text": "« Attends, mon fils. » Mamie a tout vu. Elle ne crie pas. Elle prend doucement le pain de sa main et le serre contre son cœur.",
+   "hold": 1.2
+  },
+  {
+   "id": "memory",
+   "text": "Sur le canapé, elle raconte : « Quand j'avais ton âge, au village, on avait un seul pain pour toute la journée. Ma mère le coupait en sept morceaux, un pour chacun. Et certains soirs… il n'y avait rien du tout. »",
+   "hold": 1.6
+  },
+  {
+   "id": "sorry",
+   "text": "Nassim regarde la poubelle, et sa gorge se serre : « Pardon, Mamie… Je savais pas. » Elle sourit : « Demain, je vais te montrer un secret. »",
+   "hold": 1.0
+  },
+  {
+   "id": "morning",
+   "text": "Le lendemain matin, une odeur de cannelle le réveille. Dans la poêle, le bout de pain sec est devenu… du pain perdu, doré et sucré. « Tu vois ? Le pain d'hier, c'est le petit-déjeuner d'aujourd'hui. »",
+   "hold": 1.4
+  },
+  {
+   "id": "finish",
+   "text": "Nassim mange tout, jusqu'à la dernière miette. Et ce soir-là, il se sert une petite part… et finit son assiette.",
+   "hold": 1.2
+  },
+  {
+   "id": "question",
+   "text": "Et toi… combien de fois tu as jeté à manger sans même y penser ? Le Coran dit : « Mangez et buvez, et ne commettez pas d'excès. Il n'aime pas ceux qui commettent des excès. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Le Prophète, paix et bénédictions sur lui, a dit : « Si l'un de vous laisse tomber une bouchée, qu'il la ramasse, la nettoie et la mange… car il ne sait pas où se trouve la bénédiction dans sa nourriture. » Chaque assiette est un cadeau d'Allah : sers-toi ce que tu peux manger… et finis-la.",
+   "hold": 1.5
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "dinner": 0.1,
+   "bin": 0.1,
+   "mamie": 0.1,
+   "memory": 0.1,
+   "sorry": 0.1,
+   "morning": 0.1,
+   "finish": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Nassim": "Na-ssim",
+  "Al-A'raf": "Al-A'râf"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "dinner": 0.6,
+  "bin": 0.7,
+  "mamie": 0.85,
+  "memory": 1.0,
+  "sorry": 0.9,
+  "morning": 0.85,
+  "finish": 0.9,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
