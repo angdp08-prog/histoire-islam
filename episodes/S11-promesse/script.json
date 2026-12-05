@@ -1,0 +1,172 @@
+{
+ "title": "La promesse — « Promis. Demain, au parc. »",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "promis",
+  "sœur",
+  "parc",
+  "attendu",
+  "cerf-volant",
+  "rouge",
+  "écrit",
+  "Vendredi",
+  "Safa",
+  "Amine",
+  "fabriqué",
+  "voler",
+  "Promis",
+  "quatorze",
+  "Samedi",
+  "vibre",
+  "Match",
+  "foot",
+  "manteau",
+  "ballon",
+  "Plus",
+  "tard",
+  "referme",
+  "marque",
+  "heures",
+  "quinze",
+  "dix-sept",
+  "fenêtre",
+  "nuit",
+  "endormie",
+  "serré",
+  "retourne",
+  "feutre",
+  "grand",
+  "frère",
+  "main",
+  "gorge",
+  "réveille",
+  "promesse",
+  "monte",
+  "rire",
+  "toi",
+  "parole",
+  "Coran",
+  "engagement",
+  "interrogé",
+  "Prophète",
+  "hypocrite",
+  "promet",
+  "enfant",
+  "compte",
+  "tenir",
+  "tiens-la",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il avait promis à sa petite sœur de l'emmener au parc… et elle l'a attendu tout l'après-midi, son cerf-volant dans les bras.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une situation de tous les jours. Et ce cerf-volant rouge… attends de voir ce qu'elle avait écrit dessus.",
+   "hold": 0.6
+  },
+  {
+   "id": "friday",
+   "text": "Vendredi soir, Safa, six ans, montre à son grand frère le cerf-volant qu'elle a fabriqué. « Amine, tu m'apprends à le faire voler ? » Il sourit : « Promis. Demain, quatorze heures, au parc. »",
+   "hold": 0.7
+  },
+  {
+   "id": "phone",
+   "text": "Samedi midi, son téléphone vibre. Ses copains : « Match de foot à quatorze heures, t'es là ? » Amine regarde Safa, déjà en manteau, le cerf-volant à la main… puis il attrape son ballon.",
+   "hold": 0.8
+  },
+  {
+   "id": "door",
+   "text": "« On y va, Amine ? » Il ne la regarde même pas : « Plus tard, Safa. Juste un match, promis. » Et la porte se referme.",
+   "hold": 1.2
+  },
+  {
+   "id": "wait",
+   "text": "Au parc, Amine court et marque avec ses copains. À la maison, les heures passent : quatorze heures… quinze heures… dix-sept heures. Safa ne quitte pas la fenêtre.",
+   "hold": 1.2
+  },
+  {
+   "id": "asleep",
+   "text": "Quand Amine rentre, il fait nuit. Sur le canapé, Safa s'est endormie dans son manteau, le cerf-volant serré contre elle.",
+   "hold": 1.2
+  },
+  {
+   "id": "kite",
+   "text": "Il le prend doucement, et le retourne. Au dos, au feutre, elle avait écrit : « Samedi, avec mon grand frère. » Avec deux bonshommes qui se tiennent la main. Amine sent sa gorge se serrer.",
+   "hold": 1.8
+  },
+  {
+   "id": "morning",
+   "text": "Le lendemain matin, c'est lui qui la réveille : « Viens, Safa. Une promesse, c'est une promesse. » Au parc, le cerf-volant monte, monte… et Safa éclate de rire.",
+   "hold": 1.5
+  },
+  {
+   "id": "question",
+   "text": "Et toi… combien de fois tu as dit « promis »… sans tenir ta parole ? Le Coran dit : « Et remplissez l'engagement, car on sera interrogé sur les engagements. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Le Prophète, paix et bénédictions sur lui, a cité parmi les signes de l'hypocrite : « Quand il promet, il ne tient pas sa promesse. » Une promesse, même à un enfant, ça compte. Ne promets que ce que tu peux tenir… et tiens-la.",
+   "hold": 1.0
+  },
+  {
+   "id": "cta",
+   "text": "Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model_id": "eleven_v3",
+ "local_voice": "piper:fr_FR-miro-high",
+ "local_speed": 1.12,
+ "ambience": {
+  "wind": {
+   "hook": 0.1,
+   "promise": 0.1,
+   "friday": 0.1,
+   "phone": 0.1,
+   "door": 0.1,
+   "wait": 0.1,
+   "asleep": 0.1,
+   "kite": 0.1,
+   "morning": 0.1,
+   "question": 0.1,
+   "lesson": 0.1,
+   "cta": 0.1,
+   "outro": 0.1
+  }
+ },
+ "pron": {
+  "Safa": "Sa-fa",
+  "Amine": "A-mine",
+  "Al-Isra": "Al-Isrâ"
+ },
+ "ambience_gain": 0.5,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.8,
+  "promise": 0.6,
+  "friday": 0.6,
+  "phone": 0.65,
+  "door": 0.8,
+  "wait": 0.85,
+  "asleep": 0.9,
+  "kite": 1.0,
+  "morning": 0.95,
+  "question": 0.75,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
