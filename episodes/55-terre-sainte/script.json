@@ -1,0 +1,166 @@
+{
+ "title": "Les portes de la Terre sainte",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "portes",
+  "Terre sainte",
+  "quarante",
+  "erré",
+  "désert",
+  "phrase",
+  "mot",
+  "mer",
+  "prescrite",
+  "revenez",
+  "douze",
+  "murailles",
+  "immenses",
+  "peur",
+  "géants",
+  "entrerons",
+  "deux",
+  "porte",
+  "vainqueurs",
+  "assis",
+  "ici",
+  "combattez",
+  "mains",
+  "moi-même",
+  "frère",
+  "sépare-nous",
+  "interdite",
+  "erreront",
+  "même",
+  "endroit",
+  "mourut",
+  "jet",
+  "pierre",
+  "génération",
+  "Youcha'",
+  "enfin",
+  "qui",
+  "levés",
+  "confiance",
+  "rond",
+  "fait",
+  "passer",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Ils étaient arrivés aux portes de la Terre sainte… et ils ont erré quarante ans dans le désert.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate Al-Ma'ida. Et tout s'est joué sur une seule phrase… que le Coran a gardée mot pour mot.",
+   "hold": 0.6
+  },
+  {
+   "id": "enter",
+   "text": "Après la mer, Moussa, paix sur lui, mena les fils d'Israël jusqu'à cette terre. Il leur dit : « Ô mon peuple, entrez dans la Terre sainte qu'Allah vous a prescrite. Et ne revenez pas sur vos pas. »",
+   "hold": 0.8
+  },
+  {
+   "id": "scouts",
+   "text": "Selon les exégètes, douze éclaireurs virent de hautes murailles et des hommes immenses. La peur gagna le camp : « Ô Moussa, il y a là un peuple de géants. Nous n'y entrerons pas tant qu'ils n'en seront pas sortis. »",
+   "hold": 0.9
+  },
+  {
+   "id": "two",
+   "text": "Alors deux hommes qui craignaient Allah se levèrent : « Entrez par la porte ! Dès que vous y entrerez, vous serez vainqueurs. »",
+   "hold": 1.0
+  },
+  {
+   "id": "phrase",
+   "text": "Mais le peuple répondit, avec la phrase que le Coran a gardée : « Va donc, toi et ton Seigneur, et combattez tous les deux. Nous, nous restons assis ici. »",
+   "hold": 2.0
+  },
+  {
+   "id": "dua",
+   "text": "Moussa leva les mains : « Seigneur, je ne possède que moi-même et mon frère. Sépare-nous de ce peuple pervers. »",
+   "hold": 1.6
+  },
+  {
+   "id": "forty",
+   "text": "Allah dit : « Cette terre leur sera interdite pendant quarante ans. Ils erreront sur la terre. » Selon les exégètes, ils marchaient tout le jour… et le soir, ils se retrouvaient au même endroit.",
+   "hold": 1.4
+  },
+  {
+   "id": "grave",
+   "text": "Moussa, paix sur lui, mourut avant d'y entrer. Le Prophète, paix et bénédictions sur lui, raconte qu'il demanda à Allah de le rapprocher de la Terre sainte… à un jet de pierre.",
+   "hold": 2.2
+  },
+  {
+   "id": "gen",
+   "text": "Dans le désert, une nouvelle génération grandit. Et selon les exégètes, c'est l'un des deux hommes, Youcha', qui la mena enfin… par la porte.",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "Et toi, dans ce camp, tu aurais été avec qui ? Les deux qui se sont levés… ou ceux restés assis ? Le Coran a gardé la fin de leur parole : « C'est en Allah qu'il faut placer votre confiance, si vous êtes croyants. »",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "La peur fait tourner en rond pendant des années. La confiance en Allah fait passer la porte.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.22,
+   "enter": 0.26,
+   "scouts": 0.3,
+   "two": 0.28,
+   "phrase": 0.34,
+   "dua": 0.3,
+   "forty": 0.4,
+   "grave": 0.3,
+   "gen": 0.26,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.18
+  }
+ },
+ "pron": {
+  "Moussa": "Mous-sa",
+  "Youcha'": "You-cha",
+  "Al-Ma'ida": "Al-Mâ-i-da",
+  "Israël": "Is-ra-ël",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "enter": 0.65,
+  "scouts": 0.75,
+  "two": 0.85,
+  "phrase": 0.95,
+  "dua": 1.0,
+  "forty": 0.9,
+  "grave": 1.0,
+  "gen": 1.0,
+  "question": 0.7,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
