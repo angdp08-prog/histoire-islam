@@ -1,0 +1,172 @@
+{
+ "title": "La naissance de Maryam",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "naissance",
+  "offerte",
+  "seule",
+  "femme",
+  "nommée",
+  "Al-Imran",
+  "calames",
+  "fleuve",
+  "voué",
+  "ventre",
+  "accepte-le",
+  "garçon",
+  "fille",
+  "Maryam",
+  "protection",
+  "Satan",
+  "exauça",
+  "sauf",
+  "fils",
+  "accueil",
+  "Temple",
+  "tous",
+  "Torah",
+  "Jourdain",
+  "emporta",
+  "un",
+  "Zakariya",
+  "mihrab",
+  "croissance",
+  "nourriture",
+  "fruits",
+  "hiver",
+  "d'où",
+  "Allah",
+  "sans",
+  "compter",
+  "anges",
+  "choisie",
+  "purifiée",
+  "mondes",
+  "combien",
+  "Trente-quatre",
+  "sourate",
+  "cher",
+  "confies",
+  "perdre",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Avant même sa naissance, sa mère l'avait offerte à Allah… et cette enfant est devenue la seule femme nommée dans le Coran.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, sourate Al-Imran. Et pour savoir qui l'élèverait, des hommes ont jeté leurs calames dans un fleuve.",
+   "hold": 0.6
+  },
+  {
+   "id": "vow",
+   "text": "La femme d'Imran attendait un enfant. Elle pria : « Seigneur, je T'ai voué ce qui est dans mon ventre, pour Te servir. Accepte-le de moi. » Selon les exégètes, elle espérait un garçon.",
+   "hold": 0.9
+  },
+  {
+   "id": "birth",
+   "text": "Mais elle mit au monde une fille. « Seigneur, le garçon n'est pas comme la fille. Je l'ai nommée Maryam, et je la place sous Ta protection, elle et sa descendance, contre Satan le banni. »",
+   "hold": 1.2
+  },
+  {
+   "id": "shield",
+   "text": "Et Allah l'exauça. Le Prophète, paix et bénédictions sur lui, a dit : tout nouveau-né est touché par Satan à sa naissance… sauf Maryam et son fils.",
+   "hold": 1.4
+  },
+  {
+   "id": "accept",
+   "text": "Allah l'accueillit d'un bel accueil. Selon les exégètes, sa mère l'emmena au Temple de Jérusalem, auprès des hommes de prière. Et tous voulaient s'occuper d'elle.",
+   "hold": 0.8
+  },
+  {
+   "id": "pens",
+   "text": "Alors ils jetèrent leurs calames, ceux qui écrivaient la Torah. Selon les récits, dans le Jourdain : le courant les emporta tous… sauf un, qui lui tint tête. Celui de Zakariya.",
+   "hold": 1.4
+  },
+  {
+   "id": "zak",
+   "text": "Zakariya, paix sur lui, la prit en charge. Il lui réserva le mihrab, une pièce du Temple. Et Allah la fit grandir d'une belle croissance.",
+   "hold": 0.9
+  },
+  {
+   "id": "food",
+   "text": "Chaque fois qu'il entrait chez elle, il trouvait de la nourriture. Des fruits d'été en plein hiver, disent les exégètes. « Ô Maryam, d'où te vient cela ? » « Cela vient d'Allah. Il donne à qui Il veut, sans compter. »",
+   "hold": 1.4
+  },
+  {
+   "id": "angels",
+   "text": "Puis les anges l'appelèrent : « Ô Maryam, Allah t'a choisie et purifiée. Il t'a choisie au-dessus des femmes des mondes. »",
+   "hold": 2.2
+  },
+  {
+   "id": "question",
+   "text": "Selon toi, combien de fois son nom revient-il dans le Coran ? Cinq ? Dix ? Trente ? Trente-quatre fois. Et une sourate entière porte son nom.",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Sa mère avait offert à Allah ce qu'elle avait de plus cher. Ce que tu confies à Allah, Il ne le laisse jamais se perdre.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.24,
+   "promise": 0.2,
+   "vow": 0.22,
+   "birth": 0.2,
+   "shield": 0.24,
+   "accept": 0.22,
+   "pens": 0.3,
+   "zak": 0.2,
+   "food": 0.22,
+   "angels": 0.28,
+   "question": 0.2,
+   "lesson": 0.22,
+   "cta": 0.18,
+   "outro": 0.16
+  }
+ },
+ "pron": {
+  "Maryam": "Mar-yam",
+  "Imran": "Im-rane",
+  "Al-Imran": "Âl-Im-rane",
+  "Zakariya": "Za-ka-ri-ya",
+  "mihrab": "mih-rab",
+  "Jourdain": "Jour-dain",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "vow": 0.75,
+  "birth": 0.85,
+  "shield": 0.9,
+  "accept": 0.7,
+  "pens": 0.85,
+  "zak": 0.75,
+  "food": 0.9,
+  "angels": 1.0,
+  "question": 0.7,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
