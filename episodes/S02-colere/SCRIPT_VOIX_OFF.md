@@ -103,29 +103,29 @@ Génère chaque réplique avec la voix de son personnage (ex. une voix posée po
 **NARRATEUR** (à copier-coller)
 
 ```
-01. Son petit frère venait de ruiner une semaine de travail… et elle a choisi de ne pas crier.
-02. C'est une situation de tous les jours. Et cette grande tache orange sur son dessin… attends de voir ce qu'elle est devenue.
-03. Depuis une semaine, Inès préparait un dessin pour le concours de l'école : une mosquée sous un grand ciel bleu. Ce soir-là, il ne manquait plus que quelques couleurs. Son petit frère Rayan arriva en courant, un verre de jus à la main :
-05. Il se prit les pieds dans le tapis… et tout le jus se renversa sur le dessin. Inès se leva d'un bond, le cœur battant de colère :
-07. Elle s'arrêta net. Rayan baissait la tête, les larmes aux yeux. Elle se souvint de ce que son père lui répétait. Le Prophète, paix et bénédictions sur lui, a dit : « Le fort n'est pas celui qui terrasse les gens. Le fort, c'est celui qui se maîtrise quand il est en colère. » Alors elle s'assit, et respira lentement. Rayan murmura :
-09. Elle lui sourit :
-11. Elle prit un crayon jaune, et tout autour de la tache, elle traça des rayons. La grande tache orange devint… un soleil couchant au-dessus de la mosquée. Rayan ouvrit de grands yeux :
-13. Et il serra sa grande sœur très fort. Et toi, la dernière fois qu'on t'a énervé, tu as crié… ou tu t'es retenu ? Le Coran décrit ceux qu'Allah aime : « Ceux qui retiennent leur colère et pardonnent aux gens. Et Allah aime les bienfaisants. » La colère, tout le monde la ressent. Mais la retenir, c'est ça, la vraie force. Un cri peut tout gâcher en une seconde… un pardon peut en faire un soleil. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
+Son petit frère venait de ruiner une semaine de travail… et elle a choisi de ne pas crier.
+C'est une situation de tous les jours. Et cette grande tache orange sur son dessin… attends de voir ce qu'elle est devenue.
+Depuis une semaine, Inès préparait un dessin pour le concours de l'école : une mosquée sous un grand ciel bleu. Ce soir-là, il ne manquait plus que quelques couleurs. Son petit frère Rayan arriva en courant, un verre de jus à la main :
+Il se prit les pieds dans le tapis… et tout le jus se renversa sur le dessin. Inès se leva d'un bond, le cœur battant de colère :
+Elle s'arrêta net. Rayan baissait la tête, les larmes aux yeux. Elle se souvint de ce que son père lui répétait. Le Prophète, paix et bénédictions sur lui, a dit : « Le fort n'est pas celui qui terrasse les gens. Le fort, c'est celui qui se maîtrise quand il est en colère. » Alors elle s'assit, et respira lentement. Rayan murmura :
+Elle lui sourit :
+Elle prit un crayon jaune, et tout autour de la tache, elle traça des rayons. La grande tache orange devint… un soleil couchant au-dessus de la mosquée. Rayan ouvrit de grands yeux :
+Et il serra sa grande sœur très fort. Et toi, la dernière fois qu'on t'a énervé, tu as crié… ou tu t'es retenu ? Le Coran décrit ceux qu'Allah aime : « Ceux qui retiennent leur colère et pardonnent aux gens. Et Allah aime les bienfaisants. » La colère, tout le monde la ressent. Mais la retenir, c'est ça, la vraie force. Un cri peut tout gâcher en une seconde… un pardon peut en faire un soleil. Quelle situation veux-tu voir dans le prochain épisode ? Dis-le en commentaire.
 ```
 
 **INÈS** (à copier-coller)
 
 ```
-06. Tu as tout gâché ! Tu fais toujours n'importe…
-10. C'est pas grave. Viens, on va le réparer ensemble.
+Tu as tout gâché ! Tu fais toujours n'importe…
+C'est pas grave. Viens, on va le réparer ensemble.
 ```
 
 **RAYAN** (à copier-coller)
 
 ```
-04. Inès, regarde comme je cours vite !
-08. Pardon, Inès… je l'ai pas fait exprès.
-12. Il est encore plus beau qu'avant !
+Inès, regarde comme je cours vite !
+Pardon, Inès… je l'ai pas fait exprès.
+Il est encore plus beau qu'avant !
 ```
 
 ### Texte intégral (à lire d'un trait)
