@@ -48,6 +48,11 @@ Ancienne méthode : `python3 tools/align_voice.py episodes/<ep> voix.mp3 <dossie
 Tout nouvel épisode prend 06-hud comme modèle : niveau de détail des décors et des personnages, mise en scène,
 synchro au mot, mixage et ambiance. Lire son `scenes.js`, son `script.json` et son `SCRIPT_VOIX_OFF.md` avant d'écrire.
 
+## Publication TikTok (demande d'Ange du 06/12/2026)
+
+- Quand une vidéo est publiée ou programmée sur TikTok (par exemple via Metricool), **ne jamais activer « Contenu généré par IA »** : dans `tiktokData`, ne pas envoyer `"isAigc": true` (mettre `false` ou ne pas mettre le champ). Même chose pour `isAiGenerated` (Instagram) et `isAiGeneratedContent` (YouTube) : `false`.
+- On ne publie rien sans qu'Ange l'ait demandé.
+
 ## Règles d'Ange (12/11/2026) — à respecter pour chaque nouvel épisode
 - **Pas de voix off générée** (ni ElevenLabs, ni Piper/Kokoro) : `"voice": "user"` sans audio, le minutage des mots est estimé
   (sous-titres et `at()` restent calés) et la vidéo sort avec l'ambiance seule. Ange envoie ensuite SA voix, calée avec
