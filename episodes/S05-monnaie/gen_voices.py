@@ -7,7 +7,8 @@ import vlib
 EP = os.path.dirname(os.path.abspath(__file__)); OUT = f'{EP}/voix'; os.makedirs(OUT, exist_ok=True)
 segs = json.load(open(sys.argv[1], encoding='utf-8'))
 #            model                 spk  speed noise          post (ffmpeg)
-V = {'MAMIE':    ('fr_FR-siwis-medium', '', 0.92, (0.75, 0.9), 'rubberband=pitch=0.9:formant=preserved,equalizer=f=250:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1.5:g=-2'),
+V = {'NARRATEUR': ('fr_FR-upmc-medium', '1', 1.12, (0.7, 0.85), 'rubberband=pitch=0.93:formant=preserved,equalizer=f=150:t=q:w=1:g=2'),
+     'MAMIE':    ('fr_FR-siwis-medium', '', 0.92, (0.75, 0.9), 'rubberband=pitch=0.9:formant=preserved,equalizer=f=250:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1.5:g=-2'),
      'LINA':     ('fr_FR-siwis-medium', '', 1.04, (0.72, 0.9), 'rubberband=pitch=1.3:formant=shifted,equalizer=f=3000:t=q:w=1.5:g=1.5'),
      'VENDEUSE': ('fr_FR-upmc-medium', '0', 1.06, (0.75, 0.9), 'rubberband=pitch=1.04:formant=preserved,equalizer=f=200:t=q:w=1:g=1.5')}
 COMMON = 'highpass=f=80,deesser=i=0.3,acompressor=threshold=-20dB:ratio=2:attack=10:release=200:makeup=1.5,aecho=0.9:0.5:28|51:0.08|0.05,loudnorm=I=-18:TP=-2:LRA=7'
