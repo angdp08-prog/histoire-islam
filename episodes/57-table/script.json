@@ -1,0 +1,160 @@
+{
+ "title": "La Table servie",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Issa",
+  "table",
+  "ciel",
+  "descendre",
+  "Al-Ma'ida",
+  "condition",
+  "trembler",
+  "apôtres",
+  "croyons",
+  "soumis",
+  "Seigneur",
+  "Craignez",
+  "insistèrent",
+  "manger",
+  "cœurs",
+  "vrai",
+  "témoins",
+  "mains",
+  "pleurant",
+  "fête",
+  "signe",
+  "Oui",
+  "mécroira",
+  "châtierai",
+  "monde",
+  "vraiment",
+  "nuages",
+  "miséricorde",
+  "épreuve",
+  "consigne",
+  "trahir",
+  "lendemain",
+  "cachèrent",
+  "châtia",
+  "pain",
+  "fruits",
+  "poisson",
+  "viande",
+  "part",
+  "remercie",
+  "confiance",
+  "demain",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Ils ont demandé à Issa une table servie, descendue du ciel… et Allah a répondu : « Je vais la faire descendre. »",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-Ma'ida, « la Table servie ». Mais cette réponse cachait une condition… une seule phrase, qui fait trembler.",
+   "hold": 0.6
+  },
+  {
+   "id": "apostles",
+   "text": "Issa, fils de Maryam, paix sur lui, avait des compagnons fidèles : les apôtres. Ils lui avaient dit : « Nous croyons. Sois témoin que nous sommes soumis à Allah. »",
+   "hold": 0.8
+  },
+  {
+   "id": "ask",
+   "text": "Un jour, ils lui demandèrent : « Ô Issa, ton Seigneur peut-Il faire descendre sur nous, du ciel, une table servie ? » Issa répondit : « Craignez Allah, si vous êtes croyants. »",
+   "hold": 0.9
+  },
+  {
+   "id": "reasons",
+   "text": "Ils insistèrent : « Nous voulons en manger, rassurer nos cœurs, savoir que tu nous as dit vrai, et en être les témoins. »",
+   "hold": 0.9
+  },
+  {
+   "id": "dua",
+   "text": "Alors Issa leva les mains. Selon les exégètes, il pria longtemps, en pleurant : « Ô Allah, notre Seigneur, fais descendre sur nous, du ciel, une table servie : une fête pour le premier d'entre nous comme pour le dernier, et un signe venant de Toi. »",
+   "hold": 1.6
+  },
+  {
+   "id": "answer",
+   "text": "Allah répondit : « Oui, Je vais la faire descendre sur vous. Mais celui d'entre vous qui mécroira ensuite, Je le châtierai d'un châtiment dont Je ne châtierai personne au monde. »",
+   "hold": 2.0
+  },
+  {
+   "id": "descent",
+   "text": "Selon la plupart des exégètes, comme Ibn Kathir, elle descendit vraiment, entre deux nuages, sous leurs yeux. Et Issa demanda qu'elle soit une miséricorde, et non une épreuve.",
+   "hold": 2.2
+  },
+  {
+   "id": "rule",
+   "text": "Selon un récit attribué au compagnon Ammar, une consigne l'accompagnait : ne pas trahir, et ne rien garder pour le lendemain. Mais certains en cachèrent… et Allah les châtia.",
+   "hold": 1.4
+  },
+  {
+   "id": "question",
+   "text": "Et selon toi, qu'y avait-il sur cette table ? Du pain ? Des fruits ? Du poisson ? Le Coran ne le dit pas. Les récits parlent de pain et de poisson, ou de pain et de viande. Allah sait mieux.",
+   "hold": 1.2
+  },
+  {
+   "id": "lesson",
+   "text": "Eux ont reçu un repas venu du ciel. Toi, chaque jour, Allah t'envoie ta part. Mange, remercie… et fais-Lui confiance pour demain.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.26,
+   "promise": 0.22,
+   "apostles": 0.24,
+   "ask": 0.22,
+   "reasons": 0.22,
+   "dua": 0.26,
+   "answer": 0.34,
+   "descent": 0.28,
+   "rule": 0.24,
+   "question": 0.2,
+   "lesson": 0.22,
+   "cta": 0.18,
+   "outro": 0.16
+  }
+ },
+ "pron": {
+  "Issa": "I-ssa",
+  "Maryam": "Mar-yam",
+  "Al-Ma'ida": "Al-Mâ-i-da",
+  "Ammar": "Am-mâr",
+  "Ibn Kathir": "Ibn Ka-thîr",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "apostles": 0.6,
+  "ask": 0.65,
+  "reasons": 0.7,
+  "dua": 0.9,
+  "answer": 0.95,
+  "descent": 1.0,
+  "rule": 0.7,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
