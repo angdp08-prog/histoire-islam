@@ -1,0 +1,156 @@
+{
+ "title": "Le Fossé : la nuit du vent",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "mille",
+  "Médine",
+  "vent",
+  "fuir",
+  "rocher",
+  "briser",
+  "Coalisés",
+  "Salman",
+  "fossé",
+  "creusent",
+  "terre",
+  "au-delà",
+  "faim",
+  "sable",
+  "armée",
+  "stupéfaits",
+  "regards",
+  "gorges",
+  "promis",
+  "foi",
+  "déroute",
+  "hiver",
+  "marmites",
+  "feux",
+  "tentes",
+  "armées",
+  "vide",
+  "combat",
+  "seul",
+  "trois",
+  "encercler",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Dix mille hommes encerclaient Médine… et, en une seule nuit, un vent les a fait fuir.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Al-Ahzab, « les Coalisés ». Mais avant ce vent, il y eut un rocher… que personne n'arrivait à briser.",
+   "hold": 0.6
+  },
+  {
+   "id": "idea",
+   "text": "En l'an cinq de l'Hégire, Quraysh et plusieurs tribus s'allient pour écraser Médine. Selon les récits, Salman le Perse propose une idée inconnue des Arabes : creuser un fossé.",
+   "hold": 0.8
+  },
+  {
+   "id": "dig",
+   "text": "Au nord de la ville, dans le froid et la faim, les compagnons creusent jour et nuit. Le Prophète, paix et bénédictions sur lui, porte la terre avec eux. Et ils chantent : « Ô Allah, la vraie vie, c'est celle de l'au-delà. »",
+   "hold": 0.6
+  },
+  {
+   "id": "rock",
+   "text": "Soudain, un rocher immense bloque la tranchée. Aucune pioche n'en vient à bout. On va chercher le Prophète. Il a faim, une pierre attachée sur le ventre. Il prend la pioche, frappe… et le rocher s'effondre comme du sable.",
+   "hold": 1.2
+  },
+  {
+   "id": "arrive",
+   "text": "Puis l'armée arrive : dix mille hommes, selon les récits. Devant le fossé, ils s'arrêtent, stupéfaits : ils n'avaient jamais vu ça.",
+   "hold": 1.0
+  },
+  {
+   "id": "fear",
+   "text": "Le siège commence. Le Coran décrit ces jours : « Les regards se troublèrent, et les cœurs remontèrent aux gorges. »",
+   "hold": 1.2
+  },
+  {
+   "id": "faith",
+   "text": "Mais les croyants disent : « Voilà ce qu'Allah et Son messager nous avaient promis. » Et leur foi ne fait qu'augmenter. Le Prophète invoque : « Ô Allah, mets en déroute les coalisés. »",
+   "hold": 1.0
+  },
+  {
+   "id": "wind",
+   "text": "Alors, une nuit d'hiver, Allah envoie le vent. Selon les récits, il renverse les marmites, éteint les feux, arrache les tentes. « Nous avons envoyé contre eux un vent, et des armées que vous ne voyiez pas. »",
+   "hold": 2.0
+  },
+  {
+   "id": "dawn",
+   "text": "Au matin, la plaine est vide. « Allah a épargné aux croyants le combat. » Et le Prophète répète : « Il a vaincu les coalisés, Lui seul. »",
+   "hold": 1.8
+  },
+  {
+   "id": "question",
+   "text": "Et selon toi, face à ces dix mille, combien étaient les croyants ? Mille ? Trois mille ? Cinq mille ? Selon les récits, environ trois mille.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "Quand tout semble t'encercler, souviens-toi : Allah a des armées que tu ne vois pas.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.5,
+   "promise": 0.3,
+   "idea": 0.26,
+   "dig": 0.28,
+   "rock": 0.26,
+   "arrive": 0.32,
+   "fear": 0.34,
+   "faith": 0.3,
+   "wind": 0.75,
+   "dawn": 0.22,
+   "question": 0.2,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.3
+  }
+ },
+ "pron": {
+  "Médine": "Mé-dine",
+  "Al-Ahzab": "Al-Ah-zâb",
+  "Hégire": "Hé-gire",
+  "Quraysh": "Qou-raych",
+  "Salman": "Sal-mâne",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "idea": 0.6,
+  "dig": 0.7,
+  "rock": 0.85,
+  "arrive": 0.7,
+  "fear": 0.8,
+  "faith": 0.9,
+  "wind": 1.0,
+  "dawn": 0.95,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
