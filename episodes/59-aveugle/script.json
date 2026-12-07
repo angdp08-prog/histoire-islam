@@ -1,0 +1,154 @@
+{
+ "title": "L'aveugle et la sourate 'Abasa",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "aveugle",
+  "Guide-moi",
+  "défense",
+  "voix",
+  "Médine",
+  "aube",
+  "premiers",
+  "poignée",
+  "chefs",
+  "Quraysh",
+  "insiste",
+  "sourcils",
+  "visage",
+  "vu",
+  "renfrogné",
+  "détourné",
+  "purifier",
+  "empressement",
+  "rappel",
+  "Bienvenue",
+  "reproche",
+  "muezzin",
+  "jeûne",
+  "écouté",
+  "noble",
+  "pieux",
+  "rang",
+  "ignore",
+  "proche",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Un aveugle est venu demander : « Guide-moi »… et c'est Allah Lui-même qui a pris sa défense, dans le Coran.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire de la sourate 'Abasa. Et des années plus tard, c'est la voix de cet aveugle que toute Médine attendait, chaque nuit, avant l'aube.",
+   "hold": 0.6
+  },
+  {
+   "id": "who",
+   "text": "Il s'appelait Abdallah ibn Umm Maktoum. Il ne voyait pas, mais il fut parmi les premiers à croire, à La Mecque, quand les croyants n'étaient qu'une poignée.",
+   "hold": 0.8
+  },
+  {
+   "id": "council",
+   "text": "Un jour, le Prophète, paix et bénédictions sur lui, parlait avec des chefs de Quraysh. Il espérait tant qu'ils croient, et tout leur peuple avec eux.",
+   "hold": 0.8
+  },
+  {
+   "id": "arrive",
+   "text": "C'est alors que l'aveugle arrive. Il ne sait pas qu'ils sont occupés, et il insiste, encore et encore : « Ô Messager d'Allah, guide-moi ! »",
+   "hold": 1.0
+  },
+  {
+   "id": "frown",
+   "text": "Le Prophète fronce les sourcils, et se tourne vers les chefs. L'aveugle, lui, ne voit rien de ce visage. Mais Allah a tout vu.",
+   "hold": 1.2
+  },
+  {
+   "id": "reveal",
+   "text": "Alors Allah révèle : « Il s'est renfrogné et il s'est détourné, parce que l'aveugle est venu à lui. Qui te dit qu'il ne cherchait pas à se purifier ? »",
+   "hold": 2.0
+  },
+  {
+   "id": "verses",
+   "text": "« Celui qui se suffit à lui-même, tu vas au-devant de lui. Et celui qui vient à toi avec empressement, plein de crainte, tu t'en détournes ? Non ! Ceci est un rappel. »",
+   "hold": 1.4
+  },
+  {
+   "id": "honor",
+   "text": "Selon les exégètes, le Prophète l'accueillait ensuite en disant : « Bienvenue à celui pour qui mon Seigneur m'a fait un reproche. » Et plusieurs fois, quand il partait, il lui confia Médine et la prière.",
+   "hold": 1.2
+  },
+  {
+   "id": "adhan",
+   "text": "À Médine, il devint muezzin. Le Prophète disait : « Mangez et buvez jusqu'à l'appel d'Ibn Umm Maktoum. » Les jours de jeûne, toute la ville attendait la voix d'un aveugle.",
+   "hold": 2.0
+  },
+  {
+   "id": "question",
+   "text": "Et toi, si tu avais été là : qui aurais-tu écouté en premier ? Les chefs… ou l'aveugle ? Le Coran répond : « Le plus noble d'entre vous auprès d'Allah, c'est le plus pieux. »",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "Ne juge personne sur son rang ni sur son apparence : celui que tout le monde ignore est peut-être le plus proche d'Allah.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "who": 0.22,
+   "council": 0.22,
+   "arrive": 0.24,
+   "frown": 0.28,
+   "reveal": 0.34,
+   "verses": 0.3,
+   "honor": 0.22,
+   "adhan": 0.26,
+   "question": 0.2,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.26
+  }
+ },
+ "pron": {
+  "'Abasa": "A-ba-sa",
+  "Abdallah": "Ab-dal-lah",
+  "Umm Maktoum": "Oum-Mak-toum",
+  "Médine": "Mé-dine",
+  "Quraysh": "Qou-raych",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "who": 0.6,
+  "council": 0.65,
+  "arrive": 0.75,
+  "frown": 0.8,
+  "reveal": 1.0,
+  "verses": 0.95,
+  "honor": 0.85,
+  "adhan": 1.0,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
