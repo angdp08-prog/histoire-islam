@@ -52,7 +52,7 @@ synchro au mot, mixage et ambiance. Lire son `scenes.js`, son `script.json` et s
 
 - Quand une vidéo est publiée ou programmée sur TikTok (par exemple via Metricool), **ne jamais activer « Contenu généré par IA »** : dans `tiktokData`, ne pas envoyer `"isAigc": true` (mettre `false` ou ne pas mettre le champ). Même chose pour `isAiGenerated` (Instagram) et `isAiGeneratedContent` (YouTube) : `false`.
 - On ne publie rien sans qu'Ange l'ait demandé.
-- **12 hashtags MAXIMUM** dans chaque description TikTok (demande d'Ange du 06/12/2026, remplace l'ancienne consigne « 25 à 30 hashtags ») : dans le texte posté ET dans la description prête à coller envoyée à Ange. Choisis les 12 plus pertinents : 4-5 sur le thème précis (prophète, personnages, sourate ou référence du hadith), 4 de la niche islam francophone (#histoiresducoran ou #hadith, #rappelislam, #musulman, #islamfrance…), 3 généraux (#islam, #coran, #pourtoi…).
+- **5 à 7 hashtags MAXIMUM** dans chaque description TikTok (demande d'Ange du 08/12/2026, remplace « 12 hashtags maximum » du 06/12 et l'ancienne consigne « 25 à 30 hashtags ») : dans le texte posté ET dans la description prête à coller envoyée à Ange. Choisis les 5 à 7 plus pertinents : 2-3 sur le thème précis (prophète, personnages, sourate ou référence du hadith), 2 de la niche islam francophone (#histoiresducoran ou #hadith, #rappelislam…), 1-2 généraux (#islam, #coran, #pourtoi…).
 
 ## Règles d'Ange (12/11/2026) — à respecter pour chaque nouvel épisode
 - **Pas de voix off générée** (ni ElevenLabs, ni Piper/Kokoro) : `"voice": "user"` sans audio, le minutage des mots est estimé
