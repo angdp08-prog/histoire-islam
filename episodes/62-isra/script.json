@@ -1,0 +1,150 @@
+{
+ "title": "Le Voyage nocturne : de La Mecque au septième ciel",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "nuit",
+  "Jérusalem",
+  "septième",
+  "ciel",
+  "Muhammad",
+  "cadeau",
+  "cinq",
+  "tristesse",
+  "Khadija",
+  "Jibril",
+  "Bouraq",
+  "regard",
+  "Gloire",
+  "lointaine",
+  "prophètes",
+  "guida",
+  "Adam",
+  "Ibrahim",
+  "Lotus",
+  "merveilles",
+  "prière",
+  "alléger",
+  "honte",
+  "aube",
+  "moqua",
+  "décrivit",
+  "vrai",
+  "cinquante",
+  "rendez-vous",
+  "manque",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "En une seule nuit… il est allé de La Mecque à Jérusalem, et il est monté jusqu'au septième ciel.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est le voyage nocturne du Prophète Muhammad, paix et bénédictions sur lui. Et il en a rapporté un cadeau… que tu reçois encore aujourd'hui, cinq fois par jour.",
+   "hold": 0.8
+  },
+  {
+   "id": "sorrow",
+   "text": "Selon les historiens, c'était après l'année de la tristesse : il avait perdu Khadija, son épouse, et Abu Talib, son oncle. Une nuit, il dormait près de la Kaaba. L'ange Jibril vint le chercher.",
+   "hold": 0.9
+  },
+  {
+   "id": "buraq",
+   "text": "Selon les hadiths authentiques, on lui amena Al-Bouraq, une monture blanche dont chaque pas allait aussi loin que porte le regard. « Gloire à Celui qui a fait voyager de nuit Son serviteur, de la Mosquée sacrée à la Mosquée la plus lointaine. »",
+   "hold": 1.0
+  },
+  {
+   "id": "aqsa",
+   "text": "À Jérusalem, les prophètes étaient réunis. Et c'est lui qui les guida dans la prière.",
+   "hold": 1.5
+  },
+  {
+   "id": "heavens",
+   "text": "Puis il monta, de ciel en ciel. Il y rencontra Adam, Issa et Yahya, Youssouf, Idris, Harun, Moussa… et au septième ciel, Ibrahim, paix sur eux.",
+   "hold": 1.2
+  },
+  {
+   "id": "sidra",
+   "text": "Il arriva au Lotus de la limite. « Quand le lotus fut couvert de ce qui le couvrait, la vue ne s'est pas détournée. Il a vu certaines des plus grandes merveilles de son Seigneur. »",
+   "hold": 2.2
+  },
+  {
+   "id": "gift",
+   "text": "C'est là qu'Allah prescrivit la prière. En redescendant, Moussa lui dit : « Retourne vers ton Seigneur, demande-Lui d'alléger. » Il remonta, encore et encore… jusqu'à dire : « J'ai honte devant mon Seigneur. »",
+   "hold": 1.4
+  },
+  {
+   "id": "morning",
+   "text": "Avant l'aube, il était de retour. Au matin, Qouraych se moqua : « Jérusalem, en une nuit ? » Mais Allah lui fit voir la ville, et il la décrivit, détail après détail. Selon les récits, Abu Bakr dit : « S'il l'a dit, alors c'est vrai. »",
+   "hold": 1.0
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, au tout début, combien de prières par jour avaient été prescrites ? Dix ? Trente ? Cinquante ? C'était cinquante. Et il en est resté cinq… qui valent cinquante.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "Il est monté jusqu'au ciel, et il t'en a rapporté la prière. Chaque prière, c'est ton rendez-vous avec Allah. Ne le manque pas.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.24,
+   "promise": 0.22,
+   "sorrow": 0.22,
+   "buraq": 0.3,
+   "aqsa": 0.22,
+   "heavens": 0.28,
+   "sidra": 0.24,
+   "gift": 0.24,
+   "morning": 0.22,
+   "question": 0.2,
+   "lesson": 0.22,
+   "cta": 0.2,
+   "outro": 0.22
+  }
+ },
+ "pron": {
+  "Isra": "Is-râ",
+  "Al-Bouraq": "Al-Bou-râq",
+  "Jibril": "Jib-ril",
+  "Qouraych": "Qou-raych",
+  "Abu Bakr": "A-bou Bakr",
+  "Khadija": "Kha-dî-ja",
+  "Abu Talib": "A-bou Tâ-lib",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.65,
+  "sorrow": 0.7,
+  "buraq": 0.85,
+  "aqsa": 0.9,
+  "heavens": 0.95,
+  "sidra": 1.0,
+  "gift": 0.85,
+  "morning": 0.7,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
