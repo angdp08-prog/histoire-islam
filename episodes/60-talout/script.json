@@ -1,0 +1,165 @@
+{
+ "title": "Talout et l'épreuve du fleuve",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "roi",
+  "fleuve",
+  "bu",
+  "Talout",
+  "gorgée",
+  "main",
+  "richesse",
+  "science",
+  "coffre",
+  "anges",
+  "sérénité",
+  "éprouver",
+  "miens",
+  "creux",
+  "volonté",
+  "soif",
+  "Jalout",
+  "immense",
+  "force",
+  "petite",
+  "troupe",
+  "endurance",
+  "victoire",
+  "déroute",
+  "Dawud",
+  "Mille",
+  "trois",
+  "Badr",
+  "nombre",
+  "refuser",
+  "endurants",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Un roi a interdit à toute son armée de boire au fleuve… et presque tous ont bu.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire de Talout, le roi que personne n'attendait. Et tout s'est joué sur une simple gorgée d'eau… dans le creux d'une main.",
+   "hold": 0.6
+  },
+  {
+   "id": "ask",
+   "text": "Après Moussa, les fils d'Israël avaient perdu leurs terres. Ils dirent à leur prophète : « Désigne-nous un roi, et nous combattrons dans le sentier d'Allah. »",
+   "hold": 0.8
+  },
+  {
+   "id": "king",
+   "text": "Il répondit : « Allah vous a envoyé Talout comme roi. » Ils protestèrent : « Comment serait-il roi ? Il n'a même pas beaucoup de richesse ! » « Allah l'a choisi, et l'a doté de plus de science et de force. »",
+   "hold": 0.8
+  },
+  {
+   "id": "ark",
+   "text": "Le signe de sa royauté : un coffre allait leur revenir, porté par les anges, plein de sérénité, avec des reliques de la famille de Moussa et de Haroun.",
+   "hold": 1.4
+  },
+  {
+   "id": "test",
+   "text": "Talout partit avec ses soldats : « Allah va vous éprouver par un fleuve. Celui qui en boira ne sera plus des miens… sauf celui qui puisera une gorgée, dans le creux de sa main. »",
+   "hold": 1.2
+  },
+  {
+   "id": "drink",
+   "text": "Au fleuve, presque tous se jetèrent sur l'eau et burent à volonté. Seul un petit groupe se contenta d'une gorgée. Selon les exégètes, ceux qui avaient tout bu eurent encore plus soif.",
+   "hold": 1.6
+  },
+  {
+   "id": "jalut",
+   "text": "Ceux-là traversèrent. En face se dressait Jalout, avec une armée immense. Certains dirent : « Nous n'avons aucune force aujourd'hui contre Jalout. »",
+   "hold": 0.8
+  },
+  {
+   "id": "few",
+   "text": "D'autres répondirent : « Combien de fois une petite troupe a vaincu une grande troupe, par la permission d'Allah ! »",
+   "hold": 1.0
+  },
+  {
+   "id": "dua",
+   "text": "Et ils levèrent les mains : « Seigneur, déverse sur nous l'endurance, affermis nos pas, et donne-nous la victoire. »",
+   "hold": 2.0
+  },
+  {
+   "id": "victory",
+   "text": "« Ils les mirent en déroute, par la permission d'Allah. Et Dawud tua Jalout. » Un jeune homme de leurs rangs, qui deviendra prophète et roi.",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, combien ont traversé le fleuve ? Mille ? Cinq cents ? Trois cents ? Selon un hadith de Bukhari, un peu plus de trois cents… autant que les croyants de Badr.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "La victoire ne vient pas du nombre. Parfois, elle tient à ce que tu sais refuser. « Et Allah est avec les endurants. »",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.3,
+   "promise": 0.24,
+   "ask": 0.22,
+   "king": 0.22,
+   "ark": 0.26,
+   "test": 0.28,
+   "drink": 0.3,
+   "jalut": 0.34,
+   "few": 0.3,
+   "dua": 0.3,
+   "victory": 0.36,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.26
+  }
+ },
+ "pron": {
+  "Talout": "Ta-lout",
+  "Jalout": "Dja-lout",
+  "Dawud": "Da-woud",
+  "Haroun": "Ha-roun",
+  "Moussa": "Mous-sa",
+  "Badr": "Badr",
+  "Bukhari": "Bou-kha-ri",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.6,
+  "ask": 0.6,
+  "king": 0.65,
+  "ark": 0.9,
+  "test": 0.75,
+  "drink": 0.85,
+  "jalut": 0.85,
+  "few": 0.9,
+  "dua": 1.0,
+  "victory": 1.0,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
