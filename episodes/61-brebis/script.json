@@ -1,0 +1,159 @@
+{
+ "title": "Dawud et les deux plaideurs : les 99 brebis",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "quatre-vingt-dix-neuf",
+  "seule",
+  "brebis",
+  "juge",
+  "prosterné",
+  "prosternation",
+  "Dawud",
+  "roi",
+  "sagesse",
+  "mihrab",
+  "gardée",
+  "escaladèrent",
+  "mur",
+  "peur",
+  "plaideurs",
+  "équité",
+  "une",
+  "confie-la-moi",
+  "injuste",
+  "ajouter",
+  "peu",
+  "éprouver",
+  "lui",
+  "pardon",
+  "pardonné",
+  "retour",
+  "calife",
+  "vérité",
+  "passion",
+  "repentir",
+  "reconnaissance",
+  "anges",
+  "awwab",
+  "sans",
+  "Reviens",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Il avait quatre-vingt-dix-neuf brebis… et il voulait encore la seule brebis de son frère.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est une histoire du Coran, dans la sourate Sad. Et à la fin, c'est le juge lui-même qui tomba prosterné… une prosternation que les musulmans refont encore aujourd'hui.",
+   "hold": 0.8
+  },
+  {
+   "id": "king",
+   "text": "Dawud, paix sur lui, était prophète et roi. Allah lui avait donné la sagesse et l'art de trancher. Selon les exégètes, il gardait des jours pour l'adoration, seul dans son mihrab, la porte bien gardée.",
+   "hold": 0.8
+  },
+  {
+   "id": "wall",
+   "text": "Ce jour-là, deux hommes escaladèrent le mur et entrèrent auprès de lui. Dawud prit peur. « N'aie pas peur ! Nous sommes deux plaideurs. Juge entre nous avec équité. »",
+   "hold": 0.9
+  },
+  {
+   "id": "sheep",
+   "text": "L'un d'eux dit : « Voici mon frère. Il a quatre-vingt-dix-neuf brebis, et moi, une seule. Il m'a dit : confie-la-moi. Et il l'a emporté sur moi dans la discussion. »",
+   "hold": 1.2
+  },
+  {
+   "id": "verdict",
+   "text": "Dawud répondit : « Il a été injuste envers toi, en demandant d'ajouter ta brebis à ses brebis. Beaucoup d'associés se font du tort, sauf ceux qui croient… et ils sont si peu. »",
+   "hold": 1.0
+  },
+  {
+   "id": "test",
+   "text": "Et soudain, Dawud comprit : celui qu'Allah venait d'éprouver… c'était lui.",
+   "hold": 1.6
+  },
+  {
+   "id": "sujud",
+   "text": "Il demanda pardon à son Seigneur, tomba prosterné, et revint vers Lui. « Nous lui avons pardonné. Il aura auprès de Nous une place proche, et un beau retour. »",
+   "hold": 2.2
+  },
+  {
+   "id": "caliph",
+   "text": "« Ô Dawud, Nous avons fait de toi un calife sur terre. Juge donc entre les gens avec vérité, et ne suis pas la passion. »",
+   "hold": 1.2
+  },
+  {
+   "id": "sajda",
+   "text": "Ce verset est un verset de prosternation. Le Prophète, paix et bénédictions sur lui, se prosternait en le récitant. Il a dit : « Dawud l'a faite par repentir. Nous la faisons par reconnaissance. »",
+   "hold": 1.6
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, qui étaient ces deux hommes ? De vrais plaideurs… ou deux anges ? Le Coran ne le dit pas. Selon beaucoup d'exégètes : deux anges, venus l'éprouver.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "Le Coran appelle Dawud « awwab » : celui qui revient sans cesse vers Allah. Quand tu te trompes, ne cherche pas d'excuse. Reviens vers Lui.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.26,
+   "promise": 0.24,
+   "king": 0.22,
+   "wall": 0.3,
+   "sheep": 0.26,
+   "verdict": 0.24,
+   "test": 0.3,
+   "sujud": 0.26,
+   "caliph": 0.24,
+   "sajda": 0.22,
+   "question": 0.22,
+   "lesson": 0.24,
+   "cta": 0.2,
+   "outro": 0.24
+  }
+ },
+ "pron": {
+  "Dawud": "Da-woud",
+  "Sad": "Sâd",
+  "mihrab": "mih-rab",
+  "awwab": "aw-wâb",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.65,
+  "king": 0.6,
+  "wall": 0.8,
+  "sheep": 0.7,
+  "verdict": 0.75,
+  "test": 0.9,
+  "sujud": 1.0,
+  "caliph": 0.85,
+  "sajda": 0.95,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
