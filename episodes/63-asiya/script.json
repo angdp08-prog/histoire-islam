@@ -1,0 +1,141 @@
+{
+ "title": "Asiya, la femme de Pharaon : une maison auprès d'Allah",
+ "voice": "user",
+ "lead_first": 0.3,
+ "tail": 0.9,
+ "outro": 3.0,
+ "keywords": [
+  "Pharaon",
+  "maison",
+  "Paradis",
+  "Asiya",
+  "mot",
+  "dieu",
+  "nouveau-nés",
+  "coffre",
+  "joie",
+  "Moussa",
+  "secret",
+  "refusa",
+  "choisi",
+  "soleil",
+  "Seigneur",
+  "auprès",
+  "proche",
+  "sourit",
+  "exemple",
+  "perfection",
+  "deux",
+  "Maryam",
+  "palais",
+  "d'abord",
+  "commentaire"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Elle vivait dans le palais de Pharaon, entourée d'or… et elle a supplié Allah de lui bâtir une seule maison : au Paradis.",
+   "hold": 1.0
+  },
+  {
+   "id": "promise",
+   "text": "C'est l'histoire d'Asiya, la femme de Pharaon, dans la sourate At-Tahrim. Et dans sa prière, il y a un petit mot, juste avant le mot « maison »… qui dit tout de son cœur.",
+   "hold": 0.8
+  },
+  {
+   "id": "palace",
+   "text": "Son mari se prenait pour un dieu. Il proclamait : « Je suis votre seigneur, le très-haut. » Il faisait tuer les nouveau-nés des fils d'Israël, et toute l'Égypte tremblait devant lui.",
+   "hold": 0.8
+  },
+  {
+   "id": "baby",
+   "text": "Un jour, le Nil apporta au palais un coffre, avec un bébé à l'intérieur. Selon les exégètes, Pharaon voulut le tuer. Mais elle dit : « Il sera la joie de mes yeux et des tiens. Ne le tuez pas ! » Ce bébé, c'était Moussa, paix sur lui.",
+   "hold": 0.9
+  },
+  {
+   "id": "faith",
+   "text": "Des années plus tard, Moussa revint avec le message d'Allah. Selon les exégètes, quand les magiciens crurent en lui, Asiya crut aussi… en secret, au cœur même du palais.",
+   "hold": 1.0
+  },
+  {
+   "id": "refuse",
+   "text": "Mais Pharaon l'apprit. Selon les récits, il lui ordonna de renier son Seigneur. Elle refusa : elle avait choisi Allah. Alors il la fit punir sous le soleil brûlant.",
+   "hold": 1.2
+  },
+  {
+   "id": "dua",
+   "text": "Seule, elle leva les mains : « Seigneur, bâtis-moi, auprès de Toi, une maison au Paradis, sauve-moi de Pharaon et de ses œuvres, et sauve-moi du peuple injuste. »",
+   "hold": 1.8
+  },
+  {
+   "id": "word",
+   "text": "Tu as remarqué ? Avant de dire « maison », elle a dit « auprès de Toi ». Selon les savants, elle a voulu être proche d'Allah, avant même la maison.",
+   "hold": 1.6
+  },
+  {
+   "id": "vision",
+   "text": "Selon les récits, Allah lui montra sa maison au Paradis… et, au milieu de la souffrance, elle sourit. « Et Allah a cité en exemple, pour ceux qui croient, la femme de Pharaon. »",
+   "hold": 2.4
+  },
+  {
+   "id": "question",
+   "text": "À ton avis, combien de femmes ont atteint la perfection, selon le Prophète, paix et bénédictions sur lui ? Une ? Deux ? Quatre ? Il en a cité deux : Maryam… et Asiya.",
+   "hold": 1.0
+  },
+  {
+   "id": "lesson",
+   "text": "Elle avait un palais sur terre, et elle a choisi une maison auprès d'Allah. Quand tout te retient, choisis d'abord Allah. Le reste, Il s'en charge.",
+   "hold": 2.2
+  },
+  {
+   "id": "cta",
+   "text": "Quelle histoire du Coran veux-tu pour le prochain épisode ? Dis-le en commentaire."
+  }
+ ],
+ "ambience": {
+  "wind": {
+   "hook": 0.26,
+   "promise": 0.22,
+   "palace": 0.22,
+   "baby": 0.22,
+   "faith": 0.22,
+   "refuse": 0.28,
+   "dua": 0.3,
+   "word": 0.22,
+   "vision": 0.26,
+   "question": 0.2,
+   "lesson": 0.22,
+   "cta": 0.2,
+   "outro": 0.22
+  }
+ },
+ "pron": {
+  "Asiya": "Â-si-ya",
+  "At-Tahrim": "At-Tah-rîm",
+  "Moussa": "Mou-ssa",
+  "Maryam": "Mar-yam",
+  "Allah": "Al-lah"
+ },
+ "ambience_gain": 0.6,
+ "est_cps": 15.5,
+ "music": {
+  "file": "music.wav",
+  "gain": 0.3,
+  "duck": true
+ },
+ "music_level": {
+  "hook": 0.85,
+  "promise": 0.65,
+  "palace": 0.7,
+  "baby": 0.75,
+  "faith": 0.8,
+  "refuse": 0.8,
+  "dua": 0.95,
+  "word": 0.85,
+  "vision": 1.0,
+  "question": 0.65,
+  "lesson": 1.0,
+  "cta": 0.65,
+  "outro": 0.8
+ }
+}
