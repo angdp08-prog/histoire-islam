@@ -48,11 +48,24 @@ Ancienne méthode : `python3 tools/align_voice.py episodes/<ep> voix.mp3 <dossie
 Tout nouvel épisode prend 06-hud comme modèle : niveau de détail des décors et des personnages, mise en scène,
 synchro au mot, mixage et ambiance. Lire son `scenes.js`, son `script.json` et son `SCRIPT_VOIX_OFF.md` avant d'écrire.
 
-## Publication TikTok (demande d'Ange du 06/12/2026)
+## Nouveau fonctionnement (demande d'Ange du 19/12/2026) — PRIORITAIRE sur les règles plus anciennes
 
-- Quand une vidéo est publiée ou programmée sur TikTok (par exemple via Metricool), **ne jamais activer « Contenu généré par IA »** : dans `tiktokData`, ne pas envoyer `"isAigc": true` (mettre `false` ou ne pas mettre le champ). Même chose pour `isAiGenerated` (Instagram) et `isAiGeneratedContent` (YouTube) : `false`.
-- On ne publie rien sans qu'Ange l'ait demandé.
-- **5 à 7 hashtags MAXIMUM** dans chaque description TikTok (demande d'Ange du 08/12/2026, remplace « 12 hashtags maximum » du 06/12 et l'ancienne consigne « 25 à 30 hashtags ») : dans le texte posté ET dans la description prête à coller envoyée à Ange. Choisis les 5 à 7 plus pertinents : 2-3 sur le thème précis (prophète, personnages, sourate ou référence du hadith), 2 de la niche islam francophone (#histoiresducoran ou #hadith, #rappelislam…), 1-2 généraux (#islam, #coran, #pourtoi…).
+- **2 vidéos par jour** : Histoires du Coran le matin, Hadiths authentiques l'après-midi.
+- **Voix off automatique, voix Google Gemini « Algenib », ton calme** (remplace « pas de voix off générée » du 12/11 et
+  le « elle envoie sa voix » ; Ange utilisait déjà Algenib sur JC Digital Pro, on l'appelle maintenant directement) :
+  une fois la vidéo construite (`"voice": "user"` gardé dans script.json pour que make.sh ne lance pas ElevenLabs) :
+  1. `python3 tools/tts_gemini.py episodes/<ep>` → `episodes/<ep>/voix_off.mp3` (texte = les scènes de script.json) ;
+  2. `python3 tools/align_ctc.py episodes/<ep> episodes/<ep>/voix_off.mp3`, puis `"voice_file": "voix_off.mp3"` dans script.json ;
+  3. `WORKERS=$(nproc) bash tools/make.sh episodes/<ep>` → vidéo finale avec la voix ; ré-encodage si > 95 Mo.
+  Clé : `GEMINI_API_KEY` (paramètres de l'environnement cloud « histoire-islam »). Si la clé manque ou si Gemini échoue,
+  on sort la vidéo sans voix comme avant et on le dit à Ange (pas de voix de remplacement).
+- **Publication directe sur TikTok** (compte astrosislam, Metricool `createScheduledPost`, marque « astrosislam »,
+  `autoPublish: true`, publication dans les minutes qui suivent, vidéo = lien raw GitHub du mp4 final poussé) :
+  - **6 hashtags MAXIMUM** (remplace les 5 à 7 du 08/12) : 2-3 sur le thème précis, 2 de la niche (#histoiresducoran ou
+    #hadith, #rappelislam), 1-2 généraux (#islam, #pourtoi) ;
+  - **description courte** : titre, l'accroche en une phrase, « 👉 Dis-moi en commentaire quelle histoire tu veux pour la prochaine ! », puis les hashtags. Pas de longs paragraphes ;
+  - **jamais « Contenu généré par IA »** : `tiktokData.isAigc` à `false` (ou absent), `isAiGenerated` / `isAiGeneratedContent` à `false` ;
+  - on ne poste qu'une vidéo AVEC voix, vérifiée (durée, son, images) ; on vérifie ensuite dans Metricool qu'elle est publiée.
 
 ## Règles d'Ange (12/11/2026) — à respecter pour chaque nouvel épisode
 - **Pas de voix off générée** (ni ElevenLabs, ni Piper/Kokoro) : `"voice": "user"` sans audio, le minutage des mots est estimé
