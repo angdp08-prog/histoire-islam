@@ -34,6 +34,10 @@ Voix enregistrée / générée ailleurs (un seul fichier, script lu dans l'ordre
 (modèle CTC NeMo multilingue, ONNX, voir l'en-tête du script), cale chaque mot du script sur la voix, accroche chaque
 pause à la ponctuation, découpe une piste par scène et affiche les mots prononcés différemment. Puis `"voice": "user"`
 dans script.json et `make.sh`.
+**Nettoyage automatique de la voix** (demande d'Ange du 19/12/2026) : les voix générées (JC Digital Pro, Gemini) lisent parfois la consigne de style à voix haute
+avant le texte (« French style, calm… read aloud only the transcript below… ») et s'arrêtent parfois au milieu du dernier mot. `align_ctc.py` trouve où commence
+vraiment le script dans la transcription : si c'est après ~1 s, il coupe tout ce qui précède (dans la pause juste avant la première phrase), met un fondu de
+0,15 s sur une fin coupée net, réécrit `<ep>/voix_off.mp3` et recommence le calage sur le fichier propre. Un fichier propre n'est pas modifié. `NO_TRIM=1` désactive.
 Ancienne méthode : `python3 tools/align_voice.py episodes/<ep> voix.mp3 <dossier_audio_de_référence>` aligne la voix mot à mot
 (DTW contre une voix de synthèse du même texte + calage sur les vraies pauses), la découpe par scène et écrit
 `audio/NN_id.mp3/.json`. Mettre `"voice": "user"` dans script.json, puis lancer `make.sh`.

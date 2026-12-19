@@ -71,6 +71,37 @@ for k, tid in enumerate(best):
     prev = tid
 transcript = transcript.replace("▁", " ").strip()
 
+# ---------- 1b. voices generated with a style prompt (JC Digital Pro / Gemini) sometimes READ the prompt aloud before the script
+# (« French style, calm… read aloud only the transcript below… »), and sometimes stop in the middle of the last word.
+# Find where the script really begins in the transcript; if the voice starts later than ~1 s, cut everything before the pause
+# that precedes it, fade out an abrupt ending, rewrite <ep>/voix_off.mp3 and start again on the clean file. NO_TRIM=1 disables it.
+if os.environ.get("NO_TRIM") != "1":
+    head = "".join(norm_chars(cfg["scenes"][0]["text"]))[:36]
+    best_k, best_r = None, 0.0
+    for k in range(0, max(1, int(len(rec_chars) * 0.3))):
+        r = difflib.SequenceMatcher(None, head, "".join(rec_chars[k:k + len(head)]), autojunk=False).ratio()
+        if r > best_r + 1e-9: best_k, best_r = k, r
+        if r > 0.92: break
+    t_head = rec_times[best_k] if best_k is not None and best_r >= 0.7 else 0.0
+    hop_ = int(0.01 * SR); env_ = np.array([np.sqrt((x[k:k + hop_] ** 2).mean() + 1e-12) for k in range(0, len(x) - hop_, hop_)])
+    thr_ = max(1e-4, np.percentile(env_, 95) * 0.05)
+    cut = 0.0
+    if t_head > 1.0:  # the quiet stretch (>= 0.15 s) that ends closest before the first script word
+        i = int(t_head / 0.01) + 20; i = min(i, len(env_) - 1)
+        while i > 0 and env_[i] >= thr_: i -= 1           # back to silence before the onset of the first word
+        j = i
+        while j > 0 and env_[j] < thr_: j -= 1            # start of that silence
+        cut = max(0.0, (i + j) / 2 * 0.01 if (i - j) * 0.01 > 0.3 else i * 0.01 - 0.12)
+    tail_loud = env_[-2:].mean() > max(thr_ * 6, 0.6 * env_[-32:-2].max())                # the file stops in the middle of a word
+    if cut > 0 or tail_loud:
+        dur_ = len(x) / SR; out = os.path.join(ep, "voix_off.mp3"); tmp = out + ".tmp.mp3"
+        af = "afade=t=in:d=0.04" + (f",afade=t=out:st={max(0.0, dur_ - cut - 0.15):.3f}:d=0.15" if tail_loud else "")
+        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cut:.3f}", "-i", voice, "-af", af, "-c:a", "libmp3lame", "-b:a", "192k", tmp])
+        os.replace(tmp, out)
+        print(f"voice cleaned: {cut:.2f} s of spoken prompt removed before the script" if cut > 0 else "voice cleaned:", "(abrupt end faded out)" if tail_loud else "", "->", out)
+        os.environ["NO_TRIM"] = "1"
+        os.execv(sys.executable, [sys.executable, os.path.abspath(__file__), ep, out])
+
 # ---------- 2. script words (same tokens as build_timeline) and their letters
 words = []  # [text, scene_index, first_char_index, n_chars]
 script_chars = []
